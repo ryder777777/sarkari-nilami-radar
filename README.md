@@ -62,6 +62,12 @@ Page free hai — ye bheed laane ke liye hai. Paisa page se nahi, **alert aur ma
 ### Model 1 ki shuruaat: "Sab Sarkari Nilami, Ek Page" (23 Dec 2026 se)
 America me GovAuctions/BidProwl jaisi sites 60 platforms ki nilamiyan ek search me jodti hain. India me usi model ka pehla step live hai: MSTC ke andar **Customs aur Defence** ki nilamiyan ab alag category, alag filter button ("Customs/Defence only") aur roz ki post me alag section ke saath dikhti hain (pehle ye Police/Annya me ghuli hui thin). Sach ye hai: Customs/Defence/PSU zyadatar MSTC ke through hi bechte hain, isliye ye coverage asal hai — lekin "har portal alag se" wala hissa abhi baaki hai. CPPP (central tender portal) aur IREPS (railway) ka search captcha/session se band nikla, isliye unka adapter tabhi judenga jab bina-captcha wala rasta confirm hoga; tab tak koi jhootha "saare sources live" wala dawa nahi chalega. Khatarnak paso me agla target: CPPP adapter, phir bank property (Model 2).
 
+### Log khud kaise aayenge (bina peeche bhage) — 3 niyam
+1. **Logo ka fayda:** poori list free, bina login, roz taaza — isliye dealer khud dusron ko bhejte hain.
+2. **Logo ki madad:** catalogue/registration packages, pehle confirm phir UPI payment, technical problem par refund — bharosa hi sabse bada advertisement hai.
+3. **Logo ki problem solve:** page par step guides + FAQ (catalogue kahan milega, EMD kitna hai, jeetne ke baad kya hota hai). Log Google par yahi sawal dhundhte hain — jawab page par milta hai to log khud aate hain. WhatsApp channel ke description me keywords (MSTC, sarkari nilami, scrap auction, Delhi) rakho, channel search me bhi milega. Roz ki post me forward line hai taaki ek dealer dusre dealer ko bheje.
+Sach: Google aur mukh-se-mukh (forward) dheere badhta hai, guarantee nahi — par ek baar aadat ban gayi to log khud aate rahenge aur peeche bhagna nahi padega.
+
 ### Saboot aur sach
 - **Saboot:** Romania me ek akela aadmi sarkari tender ka data saaf karke [lagbhag €5,000 mahina](https://indie.md/journeys/mihai-datadriven/) kamata hai. Par woh engineer hai, pehla customer 2 mahine baad mila, aur yahan tak pahunchne me lagbhag 3 saal lage.
 - **Rate:** India me tender alert [₹300 mahina](https://tracktender.com/) me bikta hai.

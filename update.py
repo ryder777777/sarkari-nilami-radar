@@ -387,6 +387,8 @@ Need catalogue / registration help? Packages from Rs 499 — details: {PAGE_URL}
 
 📲 The daily list also comes on our WhatsApp channel — join here: {CHANNEL_URL}
 
+Useful? Forward this list to your dealer friends — it is free, unka bhi fayda hoga.
+
 Source: MSTC Limited"""
     (BASE / "aaj-ki-post.txt").write_text(post, encoding="utf-8")
     print("aaj-ki-post.txt likha gaya")

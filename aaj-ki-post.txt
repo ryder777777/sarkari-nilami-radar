@@ -2,10 +2,10 @@
 
 Old material from Police, Power, Roadways, BSNL and other departments is being auctioned. Today's fresh list:
 
-📊 Total open/upcoming auctions: 2545 (20 offices)
+📊 Total open/upcoming auctions: 2749 (20 offices)
 📍 Delhi / Uttarakhand: 111
-🛃 Customs: 27 | 🎖️ Defence: 34
-⏰ Closing in the next 48 hours: 382
+🛃 Customs: 29 | 🎖️ Defence: 35
+⏰ Closing in the next 48 hours: 383
 📅 Closing today: 0
 
 Search your city auctions on the page by typing your city name — the soonest-closing ones are on top.
@@ -26,15 +26,9 @@ Search your city auctions on the page by typing your city name — the soonest-c
 • DEPARTMENT OF MINES & GEOLOGY (4)
   Closes: 24-12-2026 13:00 | Telangana [HYD]
   Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Nalgonda/4/26-27/41712
-• DEPARTMENT OF MINES & GEOLOGY (5)
-  Closes: 24-12-2026 13:00 | Telangana [HYD]
-  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Nalgonda/5/26-27/41713
 • DEPARTMENT OF MINES & GEOLOGY (3)
   Closes: 24-12-2026 13:00 | Telangana [HYD]
   Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Peddapalli/3/26-27/41715
-• DEPARTMENT OF MINES & GEOLOGY (1)
-  Closes: 24-12-2026 13:00 | Telangana [HYD]
-  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Wanaparthy/1/26-27/41719
 • Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
   Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./192/Meerut/26-27/50353
@@ -63,6 +57,14 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./198/Meerut/26-27/50359
   Material: CONTROL PANNEL DOUBLE T/F OLD & DAMEGED SCRAP
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./199/Meerut/26-27/50360
+  Material: Aluminium T/Fs. Coil (Unburnt) Scrap
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./200/Meerut/26-27/50361
+  Material: BRASS SCRAP
 
 📍 DELHI / UTTARAKHAND (first 15):
 • DELHI POLICE WEST DISTRICT (JANAKPURI)
@@ -189,8 +191,8 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Material: SCRAP DIESEL BUS UP77T-1713 MODEL: 2013 UP77T-4352 MODEL: 2014 UP77T-1591 MODEL: 2013 UP77
 • UPSRTC (LUCKNOW)
   Closes: 24-12-2026 15:30 | Uttar Pradesh [LKO]
-  Auction: MSTC/LKO/UPSRTC/267/LUCKNOW/26-27/49477
-  Material: SCRAP DIESEL BUS UP25AT-5437, Model: 2011 UP25AT-5679, Model: 2011 UP25AT-6128, Model: 201
+  Auction: MSTC/LKO/UPSRTC/81/LUCKNOW/26-27/49587
+  Material: SCRAP DIESEL BUS UAV-9178 Date of Commission: 1988 UAJ-9749 Date of Commission: 1985 URN-0
 
 ⚡ POWER / ENERGY (first 5):
 • Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
@@ -269,5 +271,7 @@ How to start: 1) Search your city on the page 2) Check the full catalogue of the
 Need catalogue / registration help? Packages from Rs 499 — details: https://sarkari-nilami-radar.onrender.com/#service
 
 📲 The daily list also comes on our WhatsApp channel — join here: https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l
+
+Useful? Forward this list to your dealer friends — it is free, unka bhi fayda hoga.
 
 Source: MSTC Limited
