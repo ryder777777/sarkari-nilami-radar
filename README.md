@@ -9,6 +9,7 @@ Mirror (GitHub Pages): https://ryder777777.github.io/sarkari-nilami-radar/
 
 - **2,545 nilamiyan** abhi khuli ya aane wali hain (23 Dec 2026 ko MSTC se li gayi list; roz badalti hai), jinme **111 Delhi/Uttarakhand** ki sheher/vibhag naam se mili hain.
 - State (20 MSTC offices), vibhag (Police, Bijli, Roadways, BSNL/Telecom, Railway, Annya) aur sheher se khoj sakte hain, aur har nilami WhatsApp par bhej sakte hain.
+- Delhi/UK ki saari + agle 48 ghanton me band hone wali priority nilamiyon par **maal ke kuch lot, kul lot gintee aur inspection aakhiri tareekh** bhi dikhti hai (roz update.py MSTC lot-detail se laata hai).
 - Chhoti suvidhaein: “Sirf abhi khuli hain / Sirf Delhi-UK / 48 ghante me band” quick-filter, list ka kram (tareekh/sheher/vibhag), card par saaf badge (Aaj band / Kal band / Tareekh nikal gayi), “Sab saaf karo” button, upar wale hisaab par click karke wahi list, aur naye dealer ke liye “Kaise boli lagayein” ke 4 step + aam sawal-jawab (EMD, catalogue, inspection kya hai).
 - Roz ki WhatsApp post apne aap ban jaati hai: `aaj-ki-post.txt`
 
