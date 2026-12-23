@@ -51,6 +51,9 @@
   .sortwrap{display:flex;align-items:center;gap:7px;margin-left:auto;font-size:12px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.5px}
   .sortwrap select{width:auto;padding:8px;font-size:13.5px;text-transform:none;letter-spacing:0}
   @media(max-width:700px){.sortwrap{margin-left:0}}
+  .joinbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:#e9f2ec;border:1px solid #bcd8c6;border-left:3px solid #177245;border-radius:4px;padding:11px 14px;margin:0 0 12px;font-size:14px}
+  .joinbar b{color:#14532d}
+  .joinbar .btn{white-space:nowrap}
   .stat.clickable{cursor:pointer}
   .stat.on{border-top-color:var(--gold);background:#fdf8ec}
   .count{font-weight:700;color:var(--navy);margin:16px 2px 10px;font-size:15px}
@@ -105,7 +108,12 @@
     <div class="stat clickable" id="statSoon" title="Sirf agle 48 ghanton me band hone wali dekho"><b>__NEXT48_COUNT__</b><span>agle 48 ghanton me band hone wali</span></div>
   </div>
 
-    <div class="quickbar">
+    <div class="joinbar">
+    <span><b>Roz subah ka alert:</b> taaza list WhatsApp channel par bina page khole paao.</span>
+    <a class="btn wa" href="https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l" target="_blank" rel="noopener">Channel join karo</a>
+  </div>
+
+  <div class="quickbar">
       <button type="button" class="quick" id="quickOpen">Sirf abhi khuli hain</button>
       <button type="button" class="quick" id="quickDelhi">Sirf Delhi/UK</button>
       <button type="button" class="quick" id="quickSoon">48 ghante me band</button>
@@ -175,7 +183,8 @@
 
     <h3>Free me kya milega?</h3>
     <ul>
-      <li>Roz taaza list — sheher, vibhag aur office se khoj sakte hain.</li>
+      <li><a href="https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l" target="_blank" rel="noopener"><b>WhatsApp channel join karo</b></a> — roz subah taaza list wahin milegi.</li>
+      <li>Roz taaza list is page par — sheher, vibhag aur office se khoj sakte hain.</li>
       <li>Jald band hone wali nilamiyan sabse upar, taaki tareekh miss na ho.</li>
       <li>Delhi/Uttarakhand ki nilamiyan alag se dekh sakte hain.</li>
     </ul>

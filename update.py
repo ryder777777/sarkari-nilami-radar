@@ -34,6 +34,7 @@ BASE = Path(__file__).resolve().parent
 IST = timezone(timedelta(hours=5, minutes=30))
 
 PAGE_URL = "https://sarkari-nilami-radar.onrender.com/"
+CHANNEL_URL = "https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l"
 MSTC_PAGE = "https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx"
 API = "https://www.mstcindia.co.in/mstcwebservice/Service.svc/getScrollMsg/{}"
 
@@ -366,6 +367,8 @@ Apne sheher ki nilami page par sheher ka naam likh kar khojo — jald band hone 
 Dhyaan do: har lot ka poora catalogue aur detail boli se pehle zaroor dekho. Catalogue nikalne me madad chahiye to humein WhatsApp par poochho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
 
 Kaise shuru karein: 1) Page par apna sheher khojo 2) Pasand ki nilami ka catalogue dekho 3) EMD aur band hone ki tareekh confirm karke boli lagao.
+
+📲 Roz ki list WhatsApp channel par bhi aati hai — join karo: {CHANNEL_URL}
 
 Source: MSTC Limited"""
     (BASE / "aaj-ki-post.txt").write_text(post, encoding="utf-8")

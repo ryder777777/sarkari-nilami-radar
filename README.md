@@ -4,6 +4,7 @@ Police, bijli vibhag, roadways aur BSNL apna purana maal MSTC ki website par nil
 
 **Live page (Render):** https://sarkari-nilami-radar.onrender.com/
 Mirror (GitHub Pages): https://ryder777777.github.io/sarkari-nilami-radar/
+**WhatsApp channel:** https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l
 
 ## Kya banaya
 
@@ -79,7 +80,7 @@ Page free hai — ye bheed laane ke liye hai. Paisa page se nahi, **alert aur ma
 ## Agla kadam
 
 1. **Setup (ho gaya ✅):** Page Render par live + GitHub Pages mirror + roz wala GitHub Action + free/paid ki saaf jaankari page par + button lead-ready (number milte hi enquiry seedha tumhare WhatsApp par).
-2. **Aapko sirf ye karna hai:** WhatsApp channel banao → link mujhe bhejo → roz subah `aaj-ki-post.txt` channel/groups me daalo. (Main link har jagah https://sarkari-nilami-radar.onrender.com hi use karo.)
+2. **WhatsApp channel (ho gaya ✅):** https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l — page par “Channel join karo” button laga hai aur roz ki post me bhi link aata hai. Ab roz subah `aaj-ki-post.txt` channel + dealer groups me daalo. (Main link har jagah https://sarkari-nilami-radar.onrender.com hi use karo.)
 3. **Test:** Pehle 100 log free me jodiye. Jab log roz dekhne lagein, tab ₹300 paid alert maangiye. 30 din me 100 log bhi na judein, to niche badlo (sirf Delhi, sirf police vehicles aadi).
 
 ## Source
