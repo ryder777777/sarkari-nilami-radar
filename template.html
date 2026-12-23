@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarkari Nilami Radar — MSTC ki saari nilamiyan ek jagah</title>
+<meta name="description" content="Police, bijli vibhag, roadways aur BSNL ka purana maal MSTC par nilam hota hai. 20 offices ki saari khuli aur aane wali nilamiyan ek Hindi page par khojo, WhatsApp par bhejo.">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f2f5f8;color:#17212b}
+  header{background:#0b2c4a;color:#fff;padding:22px 16px 18px;text-align:center}
+  header .flag{font-size:13px;letter-spacing:2px;color:#ffb25e;font-weight:700}
+  header h1{margin:6px 0 8px;font-size:30px;line-height:1.15}
+  header p{margin:0 auto;max-width:720px;color:#d6e6f5;font-size:15px;line-height:1.5}
+  .wrap{max-width:980px;margin:0 auto;padding:14px 12px 40px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+  @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)} header h1{font-size:25px}}
+  .stat{background:#fff;border:1px solid #dbe4ee;border-top:4px solid #ff9933;border-radius:12px;padding:12px;text-align:center}
+  .stat b{font-size:24px;display:block;color:#0b2c4a}
+  .stat span{font-size:12.5px;color:#5a6b7c}
+  .updated{text-align:center;color:#5a6b7c;font-size:13px;margin:2px 0 12px}
+  .filters{background:#fff;border:1px solid #dbe4ee;border-radius:14px;padding:14px;position:sticky;top:8px;z-index:5;box-shadow:0 4px 18px rgba(11,44,74,.08)}
+  .filters label{font-size:13px;font-weight:700;color:#0b2c4a;display:block;margin:10px 0 4px}
+  .filters label:first-child{margin-top:0}
+  input,select{width:100%;padding:12px;border:1px solid #b9c9d9;border-radius:10px;font-size:16px;background:#fff;color:#17212b}
+  .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+  @media(max-width:700px){.row{grid-template-columns:1fr}}
+  .count{font-weight:700;color:#0b2c4a;margin:16px 2px 10px}
+  .card{background:#fff;border:1px solid #dbe4ee;border-radius:14px;padding:14px;margin:10px 0}
+  .card h3{margin:0 0 6px;font-size:16px;line-height:1.4;color:#0b2c4a;word-break:break-word}
+  .meta{font-size:14px;line-height:1.55;color:#33465a}
+  .meta b{color:#17212b}
+  .badge{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px;margin:6px 4px 0 0;background:#e8eff6;color:#0b2c4a}
+  .badge.urgent{background:#ffe1e1;color:#8f1212}
+  .badge.general{background:#dff5e3;color:#11632b}
+  .badge.rvsf{background:#fff0d6;color:#7a4b00}
+  .badge.haz{background:#ffe9e9;color:#8f1212}
+  .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;border-radius:10px;padding:10px 14px;border:0;cursor:pointer}
+  .wa{background:#1faa55;color:#fff}
+  .mstc{background:#0b2c4a;color:#fff}
+  .more{display:block;width:100%;margin:18px 0;background:#ff9933;color:#231300;font-size:16px}
+  .empty{background:#fff;border:1px dashed #b9c9d9;border-radius:14px;padding:24px;text-align:center;color:#5a6b7c}
+  section.info{background:#fff;border:1px solid #dbe4ee;border-radius:14px;padding:16px 18px;margin:22px 0;line-height:1.65;font-size:14.5px}
+  section.info h2{color:#0b2c4a;font-size:19px;margin:0 0 8px}
+  section.info h3{color:#0b2c4a;font-size:16px;margin:16px 0 6px}
+  section.info ul{margin:6px 0;padding-left:20px}
+  footer{text-align:center;color:#718396;font-size:13px;line-height:1.6;padding:10px 16px 28px}
+  a{color:#0b5cad}
+</style>
+</head>
+<body>
+<header>
+  <div class="flag">🇮🇳 SARKARI NILAMI RADAR</div>
+  <h1>Police, Bijli, Roadways aur BSNL<br>ka purana maal — ab ek jagah</h1>
+  <p>Ye vibhag apna purana maal MSTC ki website par nilam karte hain. Wahan list 20 alag offices me bikhri padi hai. Yahan saari khuli aur aane wali nilamiyan ek page par hain — state, vibhag aur sheher se khojo, aur WhatsApp par bhejo.</p>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>__TOTAL__</b><span>kul khuli / aane wali nilamiyan</span></div>
+    <div class="stat"><b>20</b><span>MSTC offices ki list ek saath</span></div>
+    <div class="stat"><b>__DELHI_UK_COUNT__</b><span>Delhi / Uttarakhand ki nilamiyan</span></div>
+    <div class="stat"><b>__NEXT48_COUNT__</b><span>agle 48 ghanton me band hone wali</span></div>
+  </div>
+  <p class="updated">Aakhiri update: __UPDATED_AT__ (IST) &nbsp;•&nbsp; Source: MSTC Limited</p>
+
+  <div class="filters">
+    <label for="q">Khojo — sheher, vibhag ya auction number likho</label>
+    <input id="q" type="search" placeholder="Jaise: Delhi, BSNL, Police, Karnal, 30725...">
+    <div class="row">
+      <div>
+        <label for="officeSel">Office / State chuno</label>
+        <select id="officeSel"><option value="">Sabhi offices / states</option></select>
+      </div>
+      <div>
+        <label for="catSel">Vibhag chuno</label>
+        <select id="catSel">
+          <option value="">Sabhi vibhag</option>
+          <option>Police / Suraksha</option>
+          <option>Bijli / Energy</option>
+          <option>Roadways / Transport</option>
+          <option>BSNL / Telecom</option>
+          <option>Railway</option>
+          <option>Annya Vibhag / Company</option>
+        </select>
+      </div>
+      <div>
+        <label for="citySel">Sheher chuno</label>
+        <select id="citySel"><option value="">Sabhi sheher</option></select>
+      </div>
+    </div>
+  </div>
+
+  <p class="count" id="resultCount"></p>
+  <div id="list"></div>
+  <button class="btn more" id="moreBtn" type="button">Aur dikhaao</button>
+  <div class="empty" id="emptyBox" style="display:none">Is khoj se koi nilami nahi mili.<br>Sheher ya vibhag badal kar phir try karo.</div>
+
+  <section class="info">
+    <h2>Ye jaankari kahan se aati hai?</h2>
+    <p>MSTC Limited (ek Bharat Sarkar ka enterprise) police, bijli vibhag, roadways, BSNL aur dusre sarkari vibhagon / companies ka purana aur surplus maal online nilam karta hai. Is page ki list MSTC ki <a href="https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx" target="_blank" rel="noopener">Forthcoming e-Auctions</a> list se li gayi hai, jo 20 offices me banti hai.</p>
+    <p>MSTC ki <a href="https://www.mstcindia.co.in/content/Policy.aspx?h=copy" target="_blank" rel="noopener">copyright policy</a> is jaankari ko source likhkar free me istemal karne ki ijazat deti hai — isliye har page par source MSTC Limited likha hai.</p>
+
+    <h3>Dhyaan do — 3 baatein</h3>
+    <ul>
+      <li><b>Maal ki poori list yahan nahi hai.</b> Har lot ka detail (maal kya hai, kitna hai, reserve price, EMD) MSTC par captcha ke peeche wale detail / catalogue page par hota hai. Boli lagane se pehle wahan zaroor dekho.</li>
+      <li><b>Purani gaadiyon wali nilami (RVSF)</b> sirf registered scrapping centre ke liye hai, aam logon ke liye nahi. Page par aisi nilamiyon par <b>RVSF</b> badge laga hai.</li>
+      <li><b>Tareekhein badal sakti hain.</b> Upar di gayi dates MSTC list ke anusar hain. Boli se pehle MSTC par aakhiri tareekh confirm kar lo.</li>
+    </ul>
+
+    <h3>Roz ki post</h3>
+    <p>Isi page se roz ek WhatsApp post apne aap banti hai (<code>aaj-ki-post.txt</code>) — jald band hone wali aur Delhi/Uttarakhand ki nilamiyan usi me aati hain. Page har roz MSTC se apne aap update hota hai, bina haath lagaye.</p>
+  </section>
+</div>
+
+<footer>
+  Sarkari Nilami Radar — jaankari ka source: <b>MSTC Limited</b> (<a href="https://www.mstcindia.co.in" target="_blank" rel="noopener">mstcindia.co.in</a>)<br>
+  Ye page sirf jaankari deta hai. Boli, catalogue aur payment sirf MSTC ki official website par hote hain.<br>
+  Page: __PAGE_URL__
+</footer>
+
+<script>
+var AUCTIONS = __AUCTIONS_JSON__;
+var PAGE_URL = "__PAGE_URL__";
+var MSTC_URL = "https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx";
+var SHOW = 60;
+var filtered = AUCTIONS.slice();
+
+function parseD(s){
+  // format: 04-01-2027::15:00:00
+  if(!s) return null;
+  var m = s.match(/(\d{2})-(\d{2})-(\d{4})::(\d{2}):(\d{2}):(\d{2})/);
+  if(!m) return null;
+  return new Date(+m[3], +m[2]-1, +m[1], +m[4], +m[5], +m[6]);
+}
+function esc(s){
+  return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  });
+}
+function fillSelect(id, values){
+  var sel = document.getElementById(id);
+  values.forEach(function(v){ var o=document.createElement("option"); o.value=v; o.textContent=v; sel.appendChild(o); });
+}
+// Offices aur sheher ki list data se khud banti hai
+(function(){
+  var offices = {}, cities = {};
+  AUCTIONS.forEach(function(a){
+    if(a.office_label) offices[a.office_label]=1;
+    if(a.city) cities[a.city]=1;
+  });
+  fillSelect("officeSel", Object.keys(offices).sort());
+  fillSelect("citySel", Object.keys(cities).sort());
+})();
+
+function applyFilters(){
+  var q = document.getElementById("q").value.trim().toLowerCase();
+  var off = document.getElementById("officeSel").value;
+  var cat = document.getElementById("catSel").value;
+  var city = document.getElementById("citySel").value;
+  filtered = AUCTIONS.filter(function(a){
+    if(off && a.office_label!==off) return false;
+    if(cat && a.cat!==cat) return false;
+    if(city && a.city!==city) return false;
+    if(q){
+      var hay = (a.n+" "+a.p+" "+a.city+" "+a.office_label+" "+a.cat).toLowerCase();
+      if(hay.indexOf(q)===-1) return false;
+    }
+    return true;
+  });
+  SHOW = 60;
+  render();
+}
+function waText(a){
+  var t = "Sarkari Nilami Radar\n"
+    + a.n + "\n"
+    + "Vibhag/Company: " + a.p + "\n"
+    + "Sheher: " + a.city + "\n"
+    + "Office: " + a.office_label + "\n"
+    + "Band hone ki tareekh: " + a.close_disp + "\n"
+    + "MSTC par detail: " + MSTC_URL + "\n"
+    + "Saari nilamiyan: " + PAGE_URL;
+  return encodeURIComponent(t);
+}
+function render(){
+  var list = document.getElementById("list");
+  var now = new Date();
+  var html = "";
+  var slice = filtered.slice(0, SHOW);
+  slice.forEach(function(a){
+    var close = parseD(a.closing);
+    var urgent = close && (close-now) >= 0 && (close-now) <= 48*3600*1000;
+    html += '<div class="card"><h3>'+esc(a.p)+'</h3>'
+      + '<div class="meta">'
+      + '<b>Sheher:</b> '+esc(a.city||"-")+'<br>'
+      + '<b>Office:</b> '+esc(a.office_label)+'<br>'
+      + '<b>Shuru:</b> '+esc(a.open_disp)+' &nbsp;•&nbsp; <b>Band:</b> '+esc(a.close_disp)+'<br>'
+      + '<b>Auction No:</b> '+esc(a.n)
+      + '</div>'
+      + '<div>'
+      + (urgent?'<span class="badge urgent">⏰ 48 ghante me band</span>':'')
+      + (a.cat?'<span class="badge">'+esc(a.cat)+'</span>':'')
+      + (a.general==="Yes"?'<span class="badge general">General Lots ✅</span>':'')
+      + (a.rvsf==="Yes"?'<span class="badge rvsf">RVSF — sirf registered scrapping centre</span>':'')
+      + (a.haz==="Yes"?'<span class="badge haz">Hazardous Waste</span>':'')
+      + '</div>'
+      + '<div class="actions">'
+      + '<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text='+waText(a)+'">WhatsApp par bhejo</a>'
+      + '<a class="btn mstc" target="_blank" rel="noopener" href="'+MSTC_URL+'">MSTC par detail dekho</a>'
+      + '</div></div>';
+  });
+  list.innerHTML = html;
+  document.getElementById("resultCount").textContent = filtered.length + " nilamiyan mili" + (filtered.length>SHOW ? " (pehle "+SHOW+" dikhai ja rahi hain)" : "");
+  document.getElementById("emptyBox").style.display = filtered.length ? "none" : "block";
+  document.getElementById("moreBtn").style.display = filtered.length>SHOW ? "block" : "none";
+}
+document.getElementById("q").addEventListener("input", applyFilters);
+document.getElementById("officeSel").addEventListener("change", applyFilters);
+document.getElementById("catSel").addEventListener("change", applyFilters);
+document.getElementById("citySel").addEventListener("change", applyFilters);
+document.getElementById("moreBtn").addEventListener("click", function(){ SHOW += 60; render(); });
+applyFilters();
+</script>
+</body>
+</html>

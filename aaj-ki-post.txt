@@ -1,0 +1,177 @@
+🚨 Aaj ki Sarkari Nilami — 23 Dec 2026
+
+Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nilam ho rahi hain. Aaj ki taaza list:
+
+📊 Kul khuli/aane wali nilamiyan: 2545 (20 MSTC offices)
+📍 Delhi / Uttarakhand: 111
+⏰ Agle 48 ghanton me band hone wali: 385
+📅 Aaj band hone wali: 3
+
+⏰ JALD BAND HONE WALI (pehle 15):
+• GUJARAT STATE ROAD TRANPORT CORPORATION (AHMEDABAD)
+  Band: 23-12-2026 19:00 | Gujarat [VAD]
+  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANPORT CORPORATION/553/AHMEDABAD/26-27/50013
+• GUJARAT STATE ROAD TRANPORT CORPORATION (AHMEDABAD)
+  Band: 23-12-2026 19:30 | Gujarat [VAD]
+  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANPORT CORPORATION/554/AHMEDABAD/26-27/50014
+• GUJARAT STATE ROAD TRANPORT CORPORATION (AHMEDABAD)
+  Band: 23-12-2026 20:00 | Gujarat [VAD]
+  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANPORT CORPORATION/555/AHMEDABAD/26-27/50015
+• DISTRICT FOREST OFFICER,THIRUVARUR (Near Collectorate Camp Office)
+  Band: 24-12-2026 12:00 | Southern Region (Chennai, Tamil Nadu) [SRO]
+  Auction: MSTC/SRO/DISTRICT FOREST OFFICER,THIRUVARUR/38/Near Collectorate Camp Office/26-27/46965
+• GOVERNMENT TIMBER DEPOT KUPPADY (KUPPADY)
+  Band: 24-12-2026 12:00 | Kerala [TVC]
+  Auction: MSTC/TVC/GOVERNMENT TIMBER DEPOT KUPPADY/24/KUPPADY/26-27/48517
+• ARCELORMITTAL NIPPON STEEL INDIA PRIVATE LIMITED (KIRANDUL)
+  Band: 24-12-2026 13:00 | Odisha [BBR]
+  Auction: MSTC/BBR/ARCELORMITTAL NIPPON STEEL INDIA PRIVATE LIMITED/1/KIRANDUL/26-27/50695
+• DIRECTORATE OF GEOLOGY AND MINING MP (BHOPAL)
+  Band: 24-12-2026 13:00 | Madhya Pradesh [BPL]
+  Auction: MSTC/BPL/DIRECTORATE OF GEOLOGY AND MINING MP/57/BHOPAL/26-27/50793
+• DEPARTMENT OF MINES & GEOLOGY (4)
+  Band: 24-12-2026 13:00 | Telangana [HYD]
+  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Nalgonda/4/26-27/41712
+• DEPARTMENT OF MINES & GEOLOGY (5)
+  Band: 24-12-2026 13:00 | Telangana [HYD]
+  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Nalgonda/5/26-27/41713
+• DEPARTMENT OF MINES & GEOLOGY (3)
+  Band: 24-12-2026 13:00 | Telangana [HYD]
+  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Peddapalli/3/26-27/41715
+• DEPARTMENT OF MINES & GEOLOGY (1)
+  Band: 24-12-2026 13:00 | Telangana [HYD]
+  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Wanaparthy/1/26-27/41719
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./192/Meerut/26-27/50353
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./193/Meerut/26-27/50354
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./194/Meerut/26-27/50355
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./195/Meerut/26-27/50356
+
+📍 DELHI / UTTARAKHAND (pehle 15):
+• DELHI POLICE WEST DISTRICT (JANAKPURI)
+  Band: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/DELHI POLICE WEST DISTRICT/4/JANAKPURI/26-27/48778
+• DHL EXPRESS (INDIA) PRIVATE LIMITED (DELHI)
+  Band: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/DHL EXPRESS (INDIA) PRIVATE LIMITED/7/DELHI/26-27/49317
+• UTTAR PRADESH POWER TRANSMISSION CORPORATION LIMITED (DELHI SAHARANPUR ROAD)
+  Band: 24-12-2026 15:30 | Uttar Pradesh [LKO]
+  Auction: MSTC/LKO/UTTAR PRADESH POWER TRANSMISSION CORPORATION LIMITED/18/DELHI SAHARANPUR ROAD/26-27/48153
+• UTTAR PRADESH POWER TRANSMISSION CORPORATION LIMITED (DELHI SAHARANPUR ROAD)
+  Band: 24-12-2026 15:30 | Uttar Pradesh [LKO]
+  Auction: MSTC/LKO/UTTAR PRADESH POWER TRANSMISSION CORPORATION LIMITED/19/DELHI SAHARANPUR ROAD/26-27/48160
+• S S P HARIDWAR (Reserve Police Line Haridwar)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/S S P HARIDWAR/3/Reserve Police Line Haridwar/25-26/58649
+• ARTO OFFICE (HARIDWAR)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/ARTO OFFICE/5/HARIDWAR/26-27/32009
+• ARTO OFFICE (HARIDWAR)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/ARTO OFFICE/6/HARIDWAR/26-27/32014
+• CHIEF MEDICAL OFFICER (TALLITAL NAINITAL)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/CHIEF MEDICAL OFFICER/2/TALLITAL NAINITAL/26-27/46827
+• Assistant Regional Transport Office Vikasnagar (Vikasnagar Dehradun)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Assistant Regional Transport Office Vikasnagar/22/Vikasnagar Dehradun/26-27/47003
+• CENTRAL POLICE CANTEEN UTTARKASHI (UTTARKASHI)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/CENTRAL POLICE CANTEEN UTTARKASHI/8/UTTARKASHI/26-27/47006
+• ARTO TEHRI (BAURARI)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/ARTO TEHRI/16/BAURARI/26-27/47012
+• Central Ground Water Board, Uttaranchal Region, Dehradun (Balliwala Chowk)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Central Ground Water Board, Uttaranchal Region, Dehradun/14/Balliwala Chowk/26-27/47013
+• REVENUE DEPARTMENT DISTT SOUTH EAST DELHI (D M OFFICE SOUTH EAST)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/REVENUE DEPARTMENT DISTT SOUTH EAST DELHI/14/D M OFFICE SOUTH EAST/26-27/48722
+• SUPERINTENDENT OF POLICE CBI, DEHRADUN (DEHRADUN)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/SUPERINTENDENT OF POLICE CBI, DEHRADUN/6/DEHRADUN/26-27/48723
+• SENIOR SUPERINTENDENT OF POLICE PAURI (PAURI GARHWAL)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/SENIOR SUPERINTENDENT OF POLICE PAURI/2/PAURI GARHWAL/26-27/48724
+
+🚔 POLICE / SURAKSHA (pehle 5):
+• Directorate General Fire Service Civil Defence Home Guards (FRO R K PURAM)
+  Band: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Directorate General Fire Service Civil Defence Home Guards/1/FRO R K PURAM/26-27/48519
+• DELHI POLICE WEST DISTRICT (JANAKPURI)
+  Band: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/DELHI POLICE WEST DISTRICT/4/JANAKPURI/26-27/48778
+• DIG(PROV), DTE.GEN. ITB POLICE (CGO COMPLEX)
+  Band: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/DIG(PROV), DTE.GEN. ITB POLICE /2/CGO COMPLEX /26-27/50194
+• DIGP GC CRPF (KHATKHATI)
+  Band: 24-12-2026 15:30 | North East (Assam aadi) [GHY]
+  Auction: MSTC/GHY/DIGP GC CRPF/10/KHATKHATI/26-27/48125
+• DIGP GC CRPF (KHATKHATI)
+  Band: 24-12-2026 15:30 | North East (Assam aadi) [GHY]
+  Auction: MSTC/GHY/DIGP GC CRPF/11/KHATKHATI/26-27/48466
+
+📞 BSNL / TELECOM (pehle 5):
+• BSNL , NIZAMABAD (Opp. to Nirmala Hyruday High School)
+  Band: 24-12-2026 15:00 | Telangana [HYD]
+  Auction: MSTC/HYD/BSNL , NIZAMABAD/12/Opp. to Nirmala Hyruday High School/26-27/48295
+• BSNL , NIZAMABAD (Opp. to Nirmala Hyruday High School)
+  Band: 24-12-2026 15:00 | Telangana [HYD]
+  Auction: MSTC/HYD/BSNL , NIZAMABAD/13/Opp. to Nirmala Hyruday High School/26-27/48312
+• BSNL , NIZAMABAD (Opp. to Nirmala Hyruday High School)
+  Band: 24-12-2026 15:00 | Telangana [HYD]
+  Auction: MSTC/HYD/BSNL , NIZAMABAD/14/Opp. to Nirmala Hyruday High School/26-27/49161
+• GMTD, BSNL, BHOPAL (Bhopal)
+  Band: 24-12-2026 16:00 | Madhya Pradesh [BPL]
+  Auction: MSTC/BPL/GMTD, BSNL, BHOPAL/62/Bhopal/26-27/48232
+• BSNL, Jind (Haryana) (Old Hansi Road, Jind)
+  Band: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/BSNL, Jind (Haryana)/8/Old Hansi Road, Jind/26-27/49799
+
+🚌 ROADWAYS / TRANSPORT (pehle 5):
+• GUJARAT STATE ROAD TRANSPORT CORPORATION (AHMEDABAD)
+  Band: 24-12-2026 15:00 | Gujarat [VAD]
+  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANSPORT CORPORATION/69/AHMEDABAD/26-27/50294
+• UPSRTC (LUCKNOW)
+  Band: 24-12-2026 15:30 | Uttar Pradesh [LKO]
+  Auction: MSTC/LKO/UPSRTC/80/LUCKNOW/26-27/48568
+• UPSRTC (LUCKNOW)
+  Band: 24-12-2026 15:30 | Uttar Pradesh [LKO]
+  Auction: MSTC/LKO/UPSRTC/265/LUCKNOW/26-27/49467
+• UPSRTC (LUCKNOW)
+  Band: 24-12-2026 15:30 | Uttar Pradesh [LKO]
+  Auction: MSTC/LKO/UPSRTC/266/LUCKNOW/26-27/49470
+• UPSRTC (LUCKNOW)
+  Band: 24-12-2026 15:30 | Uttar Pradesh [LKO]
+  Auction: MSTC/LKO/UPSRTC/267/LUCKNOW/26-27/49477
+
+⚡ BIJLI / ENERGY (pehle 5):
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./192/Meerut/26-27/50353
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./193/Meerut/26-27/50354
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./194/Meerut/26-27/50355
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./195/Meerut/26-27/50356
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./196/Meerut/26-27/50357
+
+👉 Saari nilamiyan khojo (state, vibhag, sheher se): https://ryder777777.github.io/unnamed/
+👉 MSTC par detail/catalogue dekho: https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx
+
+Dhyaan do: maal ki poori list aur catalogue MSTC par hai — boli se pehle wahan zaroor dekho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
+
+Source: MSTC Limited

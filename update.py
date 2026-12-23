@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Sarkari Nilami Radar — update.py
+================================
+MSTC Limited ki 20 offices ki "Forthcoming e-Auctions" list uthata hai,
+ek Hindi index.html page banata hai, aur aaj-ki-post.txt me roz ki
+WhatsApp post taiyar karta hai.
+
+Source: MSTC Limited — https://www.mstcindia.co.in
+MSTC ki copyright policy is data ko source likhkar free istemal karne
+ki ijazat deti hai: https://www.mstcindia.co.in/content/Policy.aspx?h=copy
+
+Kaise chalaye:
+    python3 update.py
+
+Sirf Python standard library chahiye (requests install karne ki zaroorat nahi).
+Output files (is script ke folder me):
+    index.html       — jo page browser me khulta hai
+    aaj-ki-post.txt  — aaj ki WhatsApp post
+    data.json        — saari nilamiyan machine-readable format me
+"""
+
+import json
+import re
+import time
+import urllib.request
+import urllib.error
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+IST = timezone(timedelta(hours=5, minutes=30))
+
+PAGE_URL = "https://ryder777777.github.io/unnamed/"
+MSTC_PAGE = "https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx"
+API = "https://www.mstcindia.co.in/mstcwebservice/Service.svc/getScrollMsg/{}"
+
+# MSTC ke 20 offices (wahi list jo MSTC ki website istemal karti hai)
+OFFICES = ["HO", "BBR", "BPL", "BLR", "CDG", "ERO", "GHY", "HYD", "JPR",
+           "LKO", "NRO", "RNC", "RPR", "SRO", "TVC", "VAD", "BZA", "VZG",
+           "WRO", "PTN"]
+
+# Office code -> (State/Region ka naam khoj ke liye)
+OFFICE_STATE = {
+    "HO": "Head Office (Kolkata)",
+    "BBR": "Odisha",
+    "BPL": "Madhya Pradesh",
+    "BLR": "Karnataka",
+    "CDG": "Chandigarh / Punjab / Haryana / HP / J&K",
+    "ERO": "Eastern Region (Kolkata, West Bengal)",
+    "GHY": "North East (Assam aadi)",
+    "HYD": "Telangana",
+    "JPR": "Rajasthan",
+    "LKO": "Uttar Pradesh",
+    "NRO": "Delhi / Uttarakhand / Northern Region",
+    "RNC": "Jharkhand",
+    "RPR": "Chhattisgarh",
+    "SRO": "Southern Region (Chennai, Tamil Nadu)",
+    "TVC": "Kerala",
+    "VAD": "Gujarat",
+    "BZA": "Vijayawada / Andhra Pradesh",
+    "VZG": "Andhra Pradesh",
+    "WRO": "Western Region (Mumbai, Maharashtra)",
+    "PTN": "Bihar",
+}
+
+UK_CITIES = [
+    "DEHRADUN", "HARIDWAR", "ROORKEE", "HALDWANI", "NAINITAL", "PANTNAGAR",
+    "RISHIKESH", "PAURI", "TEHRI", "UTTARKASHI", "CHAMOLI", "ALMORA",
+    "PITHORAGARH", "SRINAGAR (UTTARAKHAND)", "KASHIPUR", "RUDRAPUR",
+    "MUNI KI RETI", "GAIRSAIN", "BAGESHWAR", "CHAMPAWAT", "UTTARAKHAND",
+]
+
+
+def classify(principal, full_text):
+    """Vibhag/company ke naam se category banao (khoj filter ke liye)."""
+    t = (principal + " " + full_text).upper()
+    if any(k in t for k in ["BSNL", "MTNL", "BHARAT SANCHAR", "MAHANAGAR TELEPHONE",
+                            "TELECOM", "SANCHAR NIGAM"]):
+        return "BSNL / Telecom"
+    if any(k in t for k in ["ROADWAYS", "TRANSPORT", "DTC", "UPSRTC", "HRTC",
+                            "RSRTC", "GSRTC", "KSRTC", "BMTC", "BEST",
+                            "STATE TRANSPORT", "BUS DEPOT"]):
+        return "Roadways / Transport"
+    if any(k in t for k in ["POLICE", "EXCISE", "CUSTOMS", "NARCOTICS", "NCB",
+                            "CRPF", "BSF", "ITBP", "ARMY", "DEFENCE", "COURT",
+                            "JAIL", "HOME GUARD"]):
+        return "Police / Suraksha"
+    if any(k in t for k in ["POWER", "ELECTRIC", "VIDYUT", "NTPC", "NHPC", "GRID",
+                            "DISCOM", "BIJLI", "UHBVN", "DHBVN", "BESCOM", "KSEB",
+                            "MSEB", "TANGEDCO", "ENERGY", "THERMAL", "POWERGRID"]):
+        return "Bijli / Energy"
+    if "RAIL" in t or "IRCTC" in t:
+        return "Railway"
+    return "Annya Vibhag / Company"
+
+
+def is_delhi_uk(item):
+    hay = (item["n"] + " " + item["p"] + " " + item["city"]).upper()
+    if "DELHI" in hay or "UTTARAKHAND" in hay:
+        return True
+    return any(c in hay for c in UK_CITIES)
+
+
+def parse_dt(s):
+    """'04-01-2027::15:00:00' -> datetime (IST)"""
+    try:
+        return datetime.strptime(s, "%d-%m-%Y::%H:%M:%S").replace(tzinfo=IST)
+    except Exception:
+        return None
+
+
+def disp_dt(s):
+    dt = parse_dt(s)
+    if not dt:
+        return s or "-"
+    return dt.strftime("%d-%m-%Y %H:%M")
+
+
+def fetch_office(code, retries=2):
+    url = API.format(code)
+    last_err = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(
+                url,
+                headers={"User-Agent": "Mozilla/5.0 (SarkariNilamiRadar update.py)",
+                         "Accept": "application/json"},
+            )
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = json.loads(r.read().decode("utf-8", "ignore"))
+            if data:
+                return data[0]
+            return None
+        except Exception as e:
+            last_err = e
+            time.sleep(2 * (attempt + 1))
+    print(f"  ! {code}: fetch fail ({last_err})")
+    return None
+
+
+def parse_auction(a, office_code, office_name):
+    text = (a.get("text") or "").replace("\\/", "/")
+    parts = [p.strip() for p in text.split("/") if p.strip() != ""]
+    # Format aam taur par: MSTC / REGION / PRINCIPAL / LOT REF / SHEHER / SAAL / NUMBER
+    principal = parts[2] if len(parts) > 2 else "?"
+    city = parts[4] if len(parts) > 4 else ""
+    state = OFFICE_STATE.get(office_code, office_code)
+    item = {
+        "id": str(a.get("id", "")),
+        "n": text,
+        "p": principal,
+        "city": city,
+        "office_code": office_code,
+        "office_name": office_name,
+        "office_label": f"{state} [{office_code}]",
+        "state": state,
+        "opening": a.get("opening", ""),
+        "closing": a.get("Closing", ""),
+        "open_disp": disp_dt(a.get("opening", "")),
+        "close_disp": disp_dt(a.get("Closing", "")),
+        "general": a.get("GeneralLots", ""),
+        "rvsf": a.get("RVSFLots", ""),
+        "haz": a.get("HazardousWaste", ""),
+    }
+    item["cat"] = classify(principal, text)
+    item["_close_dt"] = parse_dt(item["closing"])
+    item["_delhi_uk"] = is_delhi_uk(item)
+    return item
+
+
+def main():
+    now = datetime.now(IST)
+    print(f"Sarkari Nilami Radar update — {now:%d-%m-%Y %H:%M} IST")
+    auctions = []
+    for code in OFFICES:
+        d = fetch_office(code)
+        if not d:
+            print(f"  {code}: koi data nahi")
+            continue
+        office_name = d.get("OFFICE", code)
+        lst = d.get("auction", []) or []
+        for a in lst:
+            auctions.append(parse_auction(a, code, office_name))
+        print(f"  {code}: {len(lst)} nilamiyan")
+
+    if not auctions:
+        raise SystemExit("ERROR: MSTC se ek bhi nilami nahi mili. Internet / MSTC site check karo.")
+
+    # Jald band hone wali (aane wali tareekh) pehle, phir guzri hui tareekh wali
+    def sort_key(x):
+        dt = x["_close_dt"]
+        if dt is None:
+            return (2, 0)
+        if dt >= now:
+            return (0, dt.timestamp())
+        return (1, -dt.timestamp())
+    auctions.sort(key=sort_key)
+
+    total = len(auctions)
+    delhi_uk = [a for a in auctions if a["_delhi_uk"]]
+    next48 = [a for a in auctions if a["_close_dt"] and now <= a["_close_dt"] <= now + timedelta(hours=48)]
+    today_close = [a for a in auctions if a["_close_dt"] and a["_close_dt"].date() == now.date()
+                   and a["_close_dt"] >= now]
+
+    print(f"Kul: {total} | Delhi/UK: {len(delhi_uk)} | 48 ghante me band: {len(next48)}")
+
+    # ---------- data.json ----------
+    clean = []
+    for a in auctions:
+        c = {k: v for k, v in a.items() if not k.startswith("_")}
+        clean.append(c)
+    (BASE / "data.json").write_text(
+        json.dumps({"updated_at": now.strftime("%d-%m-%Y %H:%M IST"),
+                    "source": "MSTC Limited " + MSTC_PAGE,
+                    "total": total, "auctions": clean},
+                   ensure_ascii=False, indent=1),
+        encoding="utf-8")
+
+    # ---------- index.html (template se) ----------
+    tpl_path = BASE / "template.html"
+    if not tpl_path.exists():
+        raise SystemExit("ERROR: template.html nahi mila (update.py ke saath hona chahiye)")
+    tpl = tpl_path.read_text(encoding="utf-8")
+    auctions_json = json.dumps(clean, ensure_ascii=False).replace("</", "<\\/")
+    html = (tpl
+            .replace("__TOTAL__", str(total))
+            .replace("__DELHI_UK_COUNT__", str(len(delhi_uk)))
+            .replace("__NEXT48_COUNT__", str(len(next48)))
+            .replace("__UPDATED_AT__", now.strftime("%d %b %Y, %I:%M %p").replace("AM", "AM").replace("PM", "PM"))
+            .replace("__PAGE_URL__", PAGE_URL)
+            .replace("__AUCTIONS_JSON__", auctions_json))
+    (BASE / "index.html").write_text(html, encoding="utf-8")
+    print("index.html likha gaya")
+
+    # ---------- aaj-ki-post.txt (roz ki WhatsApp post) ----------
+    def line(a):
+        return (f"• {a['p']} ({a['city'] or '-'})\n"
+                f"  Band: {a['close_disp']} | {a['office_label']}\n"
+                f"  Auction: {a['n']}")
+
+    def section(title, items, limit):
+        out = [title]
+        if not items:
+            out.append("(koi nahi)")
+        for a in items[:limit]:
+            out.append(line(a))
+        return "\n".join(out)
+
+    by_cat = {}
+    for a in auctions:
+        by_cat.setdefault(a["cat"], []).append(a)
+
+    post = f"""🚨 Aaj ki Sarkari Nilami — {now:%d %b %Y}
+
+Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nilam ho rahi hain. Aaj ki taaza list:
+
+📊 Kul khuli/aane wali nilamiyan: {total} (20 MSTC offices)
+📍 Delhi / Uttarakhand: {len(delhi_uk)}
+⏰ Agle 48 ghanton me band hone wali: {len(next48)}
+📅 Aaj band hone wali: {len(today_close)}
+
+{section("⏰ JALD BAND HONE WALI (pehle 15):", next48, 15)}
+
+{section("📍 DELHI / UTTARAKHAND (pehle 15):", delhi_uk, 15)}
+
+{section("🚔 POLICE / SURAKSHA (pehle 5):", by_cat.get("Police / Suraksha", []), 5)}
+
+{section("📞 BSNL / TELECOM (pehle 5):", by_cat.get("BSNL / Telecom", []), 5)}
+
+{section("🚌 ROADWAYS / TRANSPORT (pehle 5):", by_cat.get("Roadways / Transport", []), 5)}
+
+{section("⚡ BIJLI / ENERGY (pehle 5):", by_cat.get("Bijli / Energy", []), 5)}
+
+👉 Saari nilamiyan khojo (state, vibhag, sheher se): {PAGE_URL}
+👉 MSTC par detail/catalogue dekho: {MSTC_PAGE}
+
+Dhyaan do: maal ki poori list aur catalogue MSTC par hai — boli se pehle wahan zaroor dekho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
+
+Source: MSTC Limited"""
+    (BASE / "aaj-ki-post.txt").write_text(post, encoding="utf-8")
+    print("aaj-ki-post.txt likha gaya")
+    print("\nHo gaya ✅")
+
+
+if __name__ == "__main__":
+    main()
