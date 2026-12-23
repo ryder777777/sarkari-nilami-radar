@@ -221,6 +221,7 @@ def main():
     clean = []
     for a in auctions:
         c = {k: v for k, v in a.items() if not k.startswith("_")}
+        c["du"] = bool(a["_delhi_uk"])  # Delhi/Uttarakhand quick-filter ke liye
         clean.append(c)
     (BASE / "data.json").write_text(
         json.dumps({"updated_at": now.strftime("%d-%m-%Y %H:%M IST"),
@@ -272,6 +273,8 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein nilam ho rah
 ⏰ Agle 48 ghanton me band hone wali: {len(next48)}
 📅 Aaj band hone wali: {len(today_close)}
 
+Apne sheher ki nilami page par sheher ka naam likh kar khojo — jald band hone wali sabse upar milengi.
+
 {section("⏰ JALD BAND HONE WALI (pehle 15):", next48, 15)}
 
 {section("📍 DELHI / UTTARAKHAND (pehle 15):", delhi_uk, 15)}
@@ -287,6 +290,8 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein nilam ho rah
 👉 Poori list page par khojo (state, vibhag, sheher se): {PAGE_URL}
 
 Dhyaan do: har lot ka poora catalogue aur detail boli se pehle zaroor dekho. Catalogue nikalne me madad chahiye to humein WhatsApp par poochho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
+
+Kaise shuru karein: 1) Page par apna sheher khojo 2) Pasand ki nilami ka catalogue dekho 3) EMD aur band hone ki tareekh confirm karke boli lagao.
 
 Source: MSTC Limited"""
     (BASE / "aaj-ki-post.txt").write_text(post, encoding="utf-8")

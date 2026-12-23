@@ -7,6 +7,8 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein nilam ho rah
 ⏰ Agle 48 ghanton me band hone wali: 384
 📅 Aaj band hone wali: 2
 
+Apne sheher ki nilami page par sheher ka naam likh kar khojo — jald band hone wali sabse upar milengi.
+
 ⏰ JALD BAND HONE WALI (pehle 15):
 • GUJARAT STATE ROAD TRANPORT CORPORATION (AHMEDABAD)
   Band: 23-12-2026 19:30 | Gujarat [VAD]
@@ -172,5 +174,7 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein nilam ho rah
 👉 Poori list page par khojo (state, vibhag, sheher se): https://sarkari-nilami-radar.onrender.com/
 
 Dhyaan do: har lot ka poora catalogue aur detail boli se pehle zaroor dekho. Catalogue nikalne me madad chahiye to humein WhatsApp par poochho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
+
+Kaise shuru karein: 1) Page par apna sheher khojo 2) Pasand ki nilami ka catalogue dekho 3) EMD aur band hone ki tareekh confirm karke boli lagao.
 
 Source: MSTC Limited
