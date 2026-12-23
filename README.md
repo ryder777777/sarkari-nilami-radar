@@ -40,12 +40,28 @@ python3 update.py
 
 Sirf Python ki standard library chahiye, kuch install nahi karna padta.
 
-## Isse paisa kaise banega
+## Sahi tareeke se paisa kaise banega
 
+Page free hai — ye bheed laane ke liye hai. Paisa page se nahi, **alert aur madad (service)** se aayega. Seedha plan:
+
+### Pehle ye ek kaam karna hai (2 minute, phone se)
+1. WhatsApp kholo → neeche **Updates** tab dabao → **Channels** me `+` dabakar channel banao.
+2. Naam rakho: **Sarkari Nilami Radar**.
+3. Channel ka link copy karke yahan bhejo — main page ke har button ko usi link/number se jod dunga, taaki saari enquiry seedha tumhare paas aaye. (Channel ki jagah apna WhatsApp business number bhi chalega.)
+
+### Roz ka kaam (30 minute)
+- Subah `aaj-ki-post.txt` ko channel + scrap/kabaadi WhatsApp groups + status par daalo.
+- Jo log poochhein, unko free me catalogue nikalne me madad karo — pehle bharosa, paisa baad me.
+
+### Kamai ke 2 raste
+1. **Paid alert — ₹300/mahina:** apne sheher ki roz subah personal list + band hone se pehle reminder + catalogue madad. Hisaab: 10 paid = ₹3,000, 100 paid = ₹30,000/mahina. Ye target hai, guarantee nahi — pehle 1-2 mahine ₹0 bhi ho sakta hai.
+2. **Service — ₹500–2,000 per kaam:** registration, catalogue, EMD process me madad. Ye paid alert se pehle aa sakta hai.
+
+### Saboot aur sach
 - **Saboot:** Romania me ek akela aadmi sarkari tender ka data saaf karke [lagbhag €5,000 mahina](https://indie.md/journeys/mihai-datadriven/) kamata hai. Par woh engineer hai, pehla customer 2 mahine baad mila, aur yahan tak pahunchne me lagbhag 3 saal lage.
 - **Rate:** India me tender alert [₹300 mahina](https://tracktender.com/) me bikta hai.
-- **Hisaab:** 100 customer × ₹300 = ₹30,000 mahina, yaani ₹1,000 roz.
-- **Sach:** pehle 1-2 mahine zero ho sakta hai. [BidSahi](https://bidsahi.com/) yahi data pehle se dikhata hai, isliye aapka farak Hindi, apna ilaka aur WhatsApp hoga.
+- **Sach:** [BidSahi](https://bidsahi.com/) yahi data pehle se dikhata hai, isliye aapka farak Hindi, apna ilaka (Delhi/UK) aur WhatsApp par personal madad hoga — yahi bechna hai, data nahi.
+- **Na karein:** “lot pakka milega” jaisa jhootha vaada, ya bina kaam advance lena. Bharosa gaya to sab gaya.
 
 ## Abhi kya kami hai
 
@@ -60,9 +76,9 @@ Sirf Python ki standard library chahiye, kuch install nahi karna padta.
 
 ## Agla kadam
 
-1. **Main (setup):** Page free me online daalne aur roz apne aap update hone ka setup — **ho gaya** ✅ (Render par live + GitHub Pages mirror + roz wala GitHub Action).
-2. **Aap:** Ek free WhatsApp channel banayenge, phir channel ka link kabaadi aur scrap dealer groups me daalenge. (Main link Render wala https://sarkari-nilami-radar.onrender.com hi har jagah use karo.)
-3. **Test:** Pehle 100 log free me jodiye. Jab log roz dekhne lagein, tab ₹300 maangiye. 100 log bhi na judein, to idea badal denge.
+1. **Setup (ho gaya ✅):** Page Render par live + GitHub Pages mirror + roz wala GitHub Action + free/paid ki saaf jaankari page par + button lead-ready (number milte hi enquiry seedha tumhare WhatsApp par).
+2. **Aapko sirf ye karna hai:** WhatsApp channel banao → link mujhe bhejo → roz subah `aaj-ki-post.txt` channel/groups me daalo. (Main link har jagah https://sarkari-nilami-radar.onrender.com hi use karo.)
+3. **Test:** Pehle 100 log free me jodiye. Jab log roz dekhne lagein, tab ₹300 paid alert maangiye. 30 din me 100 log bhi na judein, to niche badlo (sirf Delhi, sirf police vehicles aadi).
 
 ## Source
 

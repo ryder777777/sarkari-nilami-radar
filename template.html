@@ -126,8 +126,20 @@
       <li><b>Tareekhein badal sakti hain.</b> Boli lagane se pehle aakhiri tareekh aur saari shartein ek baar confirm kar lein.</li>
     </ul>
 
-    <h3>Roz ka alert</h3>
-    <p>Yahi list roz subah nayi ho jaati hai — jald band hone wali aur Delhi/Uttarakhand ki nilamiyan sabse upar dikhti hain. Page ko bookmark karke roz dekhein, taaki koi acchi nilami aur uski tareekh miss na ho. Dealer doston ko bhi ye page WhatsApp par bhejein.</p>
+    <h3>Free me kya milega?</h3>
+    <ul>
+      <li>Roz taaza list — sheher, vibhag aur office se khoj sakte hain.</li>
+      <li>Jald band hone wali nilamiyan sabse upar, taaki tareekh miss na ho.</li>
+      <li>Delhi/Uttarakhand ki nilamiyan alag se dekh sakte hain.</li>
+    </ul>
+
+    <h3>Paid alert (₹300/mahina) me kya milega?</h3>
+    <ul>
+      <li>Apne sheher ki nilamiyan roz subah WhatsApp par, bina page khole.</li>
+      <li>Band hone se pehle reminder — koi acchi nilami haath se nahi jayegi.</li>
+      <li>Catalogue nikalne me madad, aur inspection tareekh ki yaad.</li>
+    </ul>
+    <p>Paid alert jald shuru hoga. Abhi free me jud jao — jo log roz dekhte hain, unko sabse pehle ye offer milega. Page ko bookmark karke roz dekhein, aur dealer doston ko bhi WhatsApp par bhejein.</p>
   </section>
 </div>
 
@@ -140,6 +152,9 @@
 <script>
 var AUCTIONS = __AUCTIONS_JSON__;
 var PAGE_URL = "__PAGE_URL__";
+// Apna WhatsApp business number milte hi yahan daal dena (sirf number, bina +91 ke lamba format me jaise 919876543210).
+// Number set hote hi har card ka button seedha usi number par enquiry bhejega.
+var WHATSAPP_NUMBER = "";
 var SHOW = 60;
 var filtered = AUCTIONS.slice();
 
@@ -198,6 +213,17 @@ function waText(a){
     + "Poori list aur detail: " + PAGE_URL;
   return encodeURIComponent(t);
 }
+function waLink(a){
+  if(WHATSAPP_NUMBER){
+    var lead = "Namaste, mujhe is nilami ka catalogue/detail chahiye:\n"
+      + a.n + "\n"
+      + "Vibhag/Company: " + a.p + "\n"
+      + "Sheher: " + a.city + "\n"
+      + "Band hone ki tareekh: " + a.close_disp;
+    return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lead);
+  }
+  return "https://wa.me/?text=" + waText(a);
+}
 function render(){
   var list = document.getElementById("list");
   var now = new Date();
@@ -220,7 +246,7 @@ function render(){
       + (a.haz==="Yes"?'<span class="badge haz">Hazardous Waste</span>':'')
       + '</div>'
       + '<div class="actions">'
-      + '<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text='+waText(a)+'">WhatsApp par bhejo</a>'
+      + '<a class="btn wa" target="_blank" rel="noopener" href="'+waLink(a)+'">'+(WHATSAPP_NUMBER ? "Detail ke liye WhatsApp karo" : "WhatsApp par bhejo")+'</a>'
       + '</div></div>';
   });
   list.innerHTML = html;
