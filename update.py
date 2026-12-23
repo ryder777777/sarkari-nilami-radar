@@ -119,6 +119,68 @@ def disp_dt(s):
     return dt.strftime("%d-%m-%Y %H:%M")
 
 
+PRIORITY_CATS = {"Police / Suraksha", "BSNL / Telecom", "Roadways / Transport", "Bijli / Energy"}
+LOT_URL = "https://www.mstcindia.co.in/TenderEntry/Lot_Item_Details_AucID.aspx?ARID={}"
+
+
+def fetch_lot(item):
+    """Ek auction ka lot-detail page lao: maal ke kuch lot, kul lot gintee, inspection tareekh."""
+    try:
+        req = urllib.request.Request(LOT_URL.format(item["id"]),
+                                     headers={"User-Agent": "Mozilla/5.0", "Accept": "text/html"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            h = r.read().decode("utf-8", "ignore")
+    except Exception:
+        return {}
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", h, flags=re.S)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = re.sub(r"\s+", " ", t)
+    lots = []
+    for m in re.finditer(r"Lot Name:\s*(.{15,260})", t):
+        s = re.split(r"\s+(?:AS PER\b|Note\s*:|Lot Desc\b|Quantity\b|GST\b)", m.group(1))[0].strip()
+        s = re.sub(r"\s+", " ", s)
+        words = s.split()
+        for i in range(1, len(words) // 2 + 1):  # naam do baar aaya ho to ek baar rakho
+            if words[:i] == words[i:2 * i]:
+                s = " ".join(words[:i] + words[2 * i:])
+                break
+        s = s.strip()[:115].strip()
+        if s and s not in lots:
+            lots.append(s)
+        if len(lots) >= 3:
+            break
+    insp = re.search(r"Inspection Closing Date\s*(\d{2}-\d{2}-\d{4})", t)
+    out = {}
+    if lots:
+        out["lots"] = lots
+        out["lot_count"] = t.count("Lot No:")
+    if insp:
+        out["insp"] = insp.group(1)
+    return out
+
+
+def enrich_lots(auctions, now):
+    """Delhi/UK ki saari + agle 48 ghanton me band hone wali priority-vibhag ki nilamiyon ka maal jodo."""
+    selected = []
+    for a in auctions:
+        c = a["_close_dt"]
+        soon = c is not None and now <= c <= now + timedelta(hours=48)
+        if a["_delhi_uk"] or (soon and a["cat"] in PRIORITY_CATS):
+            selected.append(a)
+    selected = selected[:350]
+    if not selected:
+        return
+    print(f"  maal detail la raha hoon: {len(selected)} nilamiyan...")
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        results = list(ex.map(fetch_lot, selected))
+    ok = 0
+    for a, r in zip(selected, results):
+        if r:
+            a.update(r)
+            ok += 1
+    print(f"  maal detail mila: {ok}/{len(selected)} nilamiyon par")
+
+
 def fetch_office(code, retries=2):
     url = API.format(code)
     last_err = None
@@ -164,6 +226,9 @@ def parse_auction(a, office_code, office_name):
         "general": a.get("GeneralLots", ""),
         "rvsf": a.get("RVSFLots", ""),
         "haz": a.get("HazardousWaste", ""),
+        "lots": [],
+        "lot_count": 0,
+        "insp": "",
     }
     item["cat"] = classify(principal, text)
     item["_close_dt"] = parse_dt(item["closing"])
@@ -198,6 +263,8 @@ def main():
 
     if not auctions:
         raise SystemExit("ERROR: MSTC se ek bhi nilami nahi mili. Internet / MSTC site check karo.")
+
+    enrich_lots(auctions, now)
 
     # Jald band hone wali (aane wali tareekh) pehle, phir guzri hui tareekh wali
     def sort_key(x):
@@ -235,7 +302,11 @@ def main():
     if not tpl_path.exists():
         raise SystemExit("ERROR: template.html nahi mila (update.py ke saath hona chahiye)")
     tpl = tpl_path.read_text(encoding="utf-8")
-    auctions_json = json.dumps(clean, ensure_ascii=False).replace("</", "<\\/")
+    # Page me sirf wahi fields jo dikhane/khojne ke kaam aate hain — phone par page halka rahega.
+    SLIM_KEYS = ["n", "p", "city", "office_label", "cat", "closing", "open_disp", "close_disp",
+                 "rvsf", "haz", "du", "lots", "lot_count", "insp"]
+    slim = [{k: c[k] for k in SLIM_KEYS if k in c and c[k] not in ("", [], 0)} for c in clean]
+    auctions_json = json.dumps(slim, ensure_ascii=False).replace("</", "<\\/")
     html = (tpl
             .replace("__TOTAL__", str(total))
             .replace("__DELHI_UK_COUNT__", str(len(delhi_uk)))
@@ -248,9 +319,12 @@ def main():
 
     # ---------- aaj-ki-post.txt (roz ki WhatsApp post) ----------
     def line(a):
-        return (f"• {a['p']} ({a['city'] or '-'})\n"
-                f"  Band: {a['close_disp']} | {a['office_label']}\n"
-                f"  Auction: {a['n']}")
+        s = (f"• {a['p']} ({a['city'] or '-'})\n"
+             f"  Band: {a['close_disp']} | {a['office_label']}\n"
+             f"  Auction: {a['n']}")
+        if a.get("lots"):
+            s += f"\n  Maal: {a['lots'][0][:90]}"
+        return s
 
     def section(title, items, limit):
         out = [title]

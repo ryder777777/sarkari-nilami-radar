@@ -35,7 +35,16 @@
   input:focus,select:focus{outline:2px solid #9db8d2;outline-offset:0;border-color:var(--navy)}
   .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
   @media(max-width:700px){.row{grid-template-columns:1fr}.filters{position:static}}
-  .quickbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;border-top:1px solid #cbd6e2;padding-top:12px}
+  .quickbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:10px}
+  .lots{margin-top:9px;font-size:13.5px;line-height:1.55;background:#f7f9fb;border:1px solid var(--line);border-radius:4px;padding:8px 10px;color:#33475b}
+  .ano{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;letter-spacing:.2px}
+  @media(max-width:640px){
+    header .head-inner{padding:14px 14px 12px}
+    header h1{font-size:21px}
+    header p{font-size:13px}
+    .stat{padding:8px 6px}.stat b{font-size:20px}
+    .wrap{padding-top:10px}
+  }
   .quick{background:#fff;border:1px solid var(--navy);color:var(--navy);font-weight:700;font-size:13px;border-radius:4px;padding:9px 12px;cursor:pointer;min-height:40px}
   .quick.on{background:var(--navy);color:#fff}
   .quick.reset{border-color:#9fb0c3;color:var(--muted)}
@@ -96,6 +105,19 @@
     <div class="stat clickable" id="statSoon" title="Sirf agle 48 ghanton me band hone wali dekho"><b>__NEXT48_COUNT__</b><span>agle 48 ghanton me band hone wali</span></div>
   </div>
 
+    <div class="quickbar">
+      <button type="button" class="quick" id="quickOpen">Sirf abhi khuli hain</button>
+      <button type="button" class="quick" id="quickDelhi">Sirf Delhi/UK</button>
+      <button type="button" class="quick" id="quickSoon">48 ghante me band</button>
+      <button type="button" class="quick reset resetAll" id="resetBtn">Sab saaf karo</button>
+      <span class="sortwrap"><label for="sortSel" style="margin:0">Kram:</label>
+        <select id="sortSel" aria-label="List ka kram chuno">
+          <option value="closing">Pehle band hone wali</option>
+          <option value="city">Sheher A-Z</option>
+          <option value="cat">Vibhag A-Z</option>
+        </select>
+      </span>
+    </div>
   <div class="filters">
     <label for="q">Khojo — sheher, vibhag ya auction number likho</label>
     <input id="q" type="search" inputmode="search" autocomplete="off" aria-label="Khojo — sheher, vibhag ya auction number" placeholder="Jaise: Delhi, BSNL, Police, Karnal, 30725...">
@@ -121,19 +143,6 @@
         <select id="citySel"><option value="">Sabhi sheher</option></select>
       </div>
     </div>
-    <div class="quickbar">
-      <button type="button" class="quick" id="quickOpen">Sirf abhi khuli hain</button>
-      <button type="button" class="quick" id="quickDelhi">Sirf Delhi/UK</button>
-      <button type="button" class="quick" id="quickSoon">48 ghante me band</button>
-      <button type="button" class="quick reset resetAll" id="resetBtn">Sab saaf karo</button>
-      <span class="sortwrap"><label for="sortSel" style="margin:0">Kram:</label>
-        <select id="sortSel" aria-label="List ka kram chuno">
-          <option value="closing">Pehle band hone wali</option>
-          <option value="city">Sheher A-Z</option>
-          <option value="cat">Vibhag A-Z</option>
-        </select>
-      </span>
-    </div>
   </div>
 
   <p class="count" id="resultCount"></p>
@@ -144,7 +153,7 @@
   <section class="info">
     <h2>Dhyaan dein — 3 baatein</h2>
     <ul>
-      <li><b>Har lot ka poora detail catalogue me hota hai</b> — maal kya hai, kitna hai, reserve price aur EMD ki jaankari wahi milti hai. Boli lagane se pehle catalogue zaroor dekhein. Catalogue nikalne me madad chahiye to humein WhatsApp par poochhein.</li>
+      <li><b>Kuch nilamiyon par maal ke kuch lot upar dikhaye hain</b> — poori lot list, reserve price aur EMD ki jaankari catalogue me hoti hai. Boli lagane se pehle catalogue zaroor dekhein. Catalogue nikalne me madad chahiye to humein WhatsApp par poochhein.</li>
       <li><b>Purani gaadiyon wali nilami (RVSF)</b> sirf registered scrapping centre ke liye hai, aam logon ke liye nahi. Page par aisi nilamiyon par <b>RVSF</b> badge laga hai.</li>
       <li><b>Tareekhein badal sakti hain.</b> Boli lagane se pehle aakhiri tareekh aur saari shartein ek baar confirm kar lein.</li>
     </ul>
@@ -193,7 +202,7 @@ var PAGE_URL = "__PAGE_URL__";
 // Apna WhatsApp business number milte hi yahan daal dena (sirf number, bina +91 ke lamba format me jaise 919876543210).
 // Number set hote hi har card ka button seedha usi number par enquiry bhejega.
 var WHATSAPP_NUMBER = "";
-var SHOW = 60;
+var SHOW = 30;
 var filtered = AUCTIONS.slice();
 
 function parseD(s){
@@ -217,10 +226,10 @@ function fillSelect(id, values){
   var offices = {}, cities = {};
   AUCTIONS.forEach(function(a){
     if(a.office_label) offices[a.office_label]=1;
-    if(a.city) cities[a.city]=1;
+    if(a.city) cities[a.city]=(cities[a.city]||0)+1;
   });
   fillSelect("officeSel", Object.keys(offices).sort());
-  fillSelect("citySel", Object.keys(cities).sort());
+  fillSelect("citySel", Object.keys(cities).filter(function(c){return cities[c]>=3;}).sort()); // kam nilamiyan wale sheher upar khoj box se milenge
 })();
 
 function isOn(id){ return document.getElementById(id).classList.contains("on"); }
@@ -243,8 +252,11 @@ function applyFilters(){
       if(soonOnly && !((c-now)>=0 && (c-now)<=48*3600*1000)) return false;
     }
     if(q){
-      var hay = (a.n+" "+a.p+" "+a.city+" "+a.office_label+" "+a.cat).toLowerCase();
-      if(hay.indexOf(q)===-1) return false;
+      var hay = (a.n+" "+a.p+" "+a.city+" "+a.office_label+" "+a.cat+" "+(a.lots?a.lots.join(" "):"")).toLowerCase();
+      var aliases = {"gurgaon":["gurugram"],"gurugram":["gurgaon"],"bangalore":["bengaluru"],"bengaluru":["bangalore"],"poona":["pune"],"pune":["poona"],"madras":["chennai"],"calcutta":["kolkata"],"bombay":["mumbai"],"bijli":["power","vidyut","electric"]};
+      var hit = hay.indexOf(q)!==-1;
+      if(!hit && aliases[q]){ for(var ai=0; ai<aliases[q].length; ai++){ if(hay.indexOf(aliases[q][ai])!==-1){ hit=true; break; } } }
+      if(!hit) return false;
     }
     return true;
   });
@@ -256,7 +268,7 @@ function applyFilters(){
   }
   document.getElementById("statDelhi").classList.toggle("on", duOnly);
   document.getElementById("statSoon").classList.toggle("on", soonOnly);
-  SHOW = 60;
+  SHOW = 30;
   render();
 }
 function resetAll(){
@@ -305,13 +317,21 @@ function render(){
       else if(diff <= 48*3600*1000) relBadge = '<span class="badge urgent">Kal band hone wali</span>';
       else if(diff <= 7*24*3600*1000) relBadge = '<span class="badge">'+Math.ceil(diff/(24*3600*1000))+' din me band</span>';
     }
+    var lotsHtml = "";
+    if(a.lots && a.lots.length){
+      lotsHtml = '<div class="lots"><b>Maal (kuch lot):</b> ' + a.lots.map(esc).join(" • ")
+        + ((a.lot_count && a.lot_count>a.lots.length) ? ' <span style="color:var(--muted)">(kul '+a.lot_count+' lot — poori list catalogue me)</span>' : '')
+        + (a.insp ? '<br><b>Inspection aakhiri tareekh:</b> '+esc(a.insp) : '')
+        + '</div>';
+    }
     html += '<div class="card"><h3>'+esc(a.p)+'</h3>'
       + '<div class="meta">'
       + '<b>Sheher:</b> '+esc(a.city||"-")+'<br>'
       + '<b>Office:</b> '+esc(a.office_label)+'<br>'
       + '<b>Shuru:</b> '+esc(a.open_disp)+' &nbsp;•&nbsp; <b>Band:</b> '+esc(a.close_disp)+'<br>'
-      + '<b>Auction No:</b> '+esc(a.n)
+      + '<b>Auction No:</b> <span class="ano">'+esc(a.n)+'</span>'
       + '</div>'
+      + lotsHtml
       + '<div>'
       + relBadge
       + (a.cat?'<span class="badge">'+esc(a.cat)+'</span>':'')
@@ -337,7 +357,7 @@ document.getElementById("q").addEventListener("input", applyFilters);
 document.getElementById("officeSel").addEventListener("change", applyFilters);
 document.getElementById("catSel").addEventListener("change", applyFilters);
 document.getElementById("citySel").addEventListener("change", applyFilters);
-document.getElementById("moreBtn").addEventListener("click", function(){ SHOW += 60; render(); });
+document.getElementById("moreBtn").addEventListener("click", function(){ SHOW += 30; render(); });
 document.getElementById("sortSel").addEventListener("change", applyFilters);
 ["quickOpen","quickDelhi","quickSoon"].forEach(function(id){
   document.getElementById(id).addEventListener("click", function(){
