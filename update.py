@@ -265,9 +265,9 @@ def main():
 
     post = f"""🚨 Aaj ki Sarkari Nilami — {now:%d %b %Y}
 
-Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nilam ho rahi hain. Aaj ki taaza list:
+Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein nilam ho rahi hain. Aaj ki taaza list:
 
-📊 Kul khuli/aane wali nilamiyan: {total} (20 MSTC offices)
+📊 Kul khuli/aane wali nilamiyan: {total} (20 offices)
 📍 Delhi / Uttarakhand: {len(delhi_uk)}
 ⏰ Agle 48 ghanton me band hone wali: {len(next48)}
 📅 Aaj band hone wali: {len(today_close)}
@@ -284,10 +284,9 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nil
 
 {section("⚡ BIJLI / ENERGY (pehle 5):", by_cat.get("Bijli / Energy", []), 5)}
 
-👉 Saari nilamiyan khojo (state, vibhag, sheher se): {PAGE_URL}
-👉 MSTC par detail/catalogue dekho: {MSTC_PAGE}
+👉 Poori list page par khojo (state, vibhag, sheher se): {PAGE_URL}
 
-Dhyaan do: maal ki poori list aur catalogue MSTC par hai — boli se pehle wahan zaroor dekho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
+Dhyaan do: har lot ka poora catalogue aur detail boli se pehle zaroor dekho. Catalogue nikalne me madad chahiye to humein WhatsApp par poochho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
 
 Source: MSTC Limited"""
     (BASE / "aaj-ki-post.txt").write_text(post, encoding="utf-8")

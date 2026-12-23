@@ -1,8 +1,8 @@
 🚨 Aaj ki Sarkari Nilami — 23 Dec 2026
 
-Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nilam ho rahi hain. Aaj ki taaza list:
+Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein nilam ho rahi hain. Aaj ki taaza list:
 
-📊 Kul khuli/aane wali nilamiyan: 2545 (20 MSTC offices)
+📊 Kul khuli/aane wali nilamiyan: 2545 (20 offices)
 📍 Delhi / Uttarakhand: 111
 ⏰ Agle 48 ghanton me band hone wali: 384
 📅 Aaj band hone wali: 2
@@ -169,9 +169,8 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nil
   Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./196/Meerut/26-27/50357
 
-👉 Saari nilamiyan khojo (state, vibhag, sheher se): https://sarkari-nilami-radar.onrender.com/
-👉 MSTC par detail/catalogue dekho: https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx
+👉 Poori list page par khojo (state, vibhag, sheher se): https://sarkari-nilami-radar.onrender.com/
 
-Dhyaan do: maal ki poori list aur catalogue MSTC par hai — boli se pehle wahan zaroor dekho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
+Dhyaan do: har lot ka poora catalogue aur detail boli se pehle zaroor dekho. Catalogue nikalne me madad chahiye to humein WhatsApp par poochho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
 
 Source: MSTC Limited

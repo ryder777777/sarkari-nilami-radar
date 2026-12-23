@@ -67,7 +67,7 @@
   <div class="head-inner">
     <div class="kicker">Sarkari Nilami Radar</div>
     <h1>Police, Bijli, Roadways aur BSNL ka purana maal — ab ek jagah</h1>
-    <p>Ye vibhag apna purana maal MSTC ki website par nilam karte hain. Wahan list 20 alag offices me bikhri padi hai. Yahan saari khuli aur aane wali nilamiyan ek page par hain — state, vibhag aur sheher se khojo, aur WhatsApp par bhejo.</p>
+    <p>Roz subah taaza sarkari nilamiyan ek hi jagah — apne sheher aur vibhag ki list dekho, band hone ki tareekh miss mat karo, aur dealer doston ko WhatsApp par bhejo.</p>
   </div>
 </header>
 <div class="subbar">
@@ -81,7 +81,7 @@
 <div class="wrap">
   <div class="stats">
     <div class="stat"><b>__TOTAL__</b><span>kul khuli / aane wali nilamiyan</span></div>
-    <div class="stat"><b>20</b><span>MSTC offices ki list ek saath</span></div>
+    <div class="stat"><b>20</b><span>offices ki list ek saath</span></div>
     <div class="stat"><b>__DELHI_UK_COUNT__</b><span>Delhi / Uttarakhand ki nilamiyan</span></div>
     <div class="stat"><b>__NEXT48_COUNT__</b><span>agle 48 ghanton me band hone wali</span></div>
   </div>
@@ -121,13 +121,13 @@
   <section class="info">
     <h2>Dhyaan dein — 3 baatein</h2>
     <ul>
-      <li><b>Maal ki poori list yahan nahi hai.</b> Har lot ka detail (maal kya hai, kitna hai, reserve price, EMD) MSTC par captcha ke peeche wale detail / catalogue page par hota hai. Boli lagane se pehle wahan zaroor dekho.</li>
+      <li><b>Har lot ka poora detail catalogue me hota hai</b> — maal kya hai, kitna hai, reserve price aur EMD ki jaankari wahi milti hai. Boli lagane se pehle catalogue zaroor dekhein. Catalogue nikalne me madad chahiye to humein WhatsApp par poochhein.</li>
       <li><b>Purani gaadiyon wali nilami (RVSF)</b> sirf registered scrapping centre ke liye hai, aam logon ke liye nahi. Page par aisi nilamiyon par <b>RVSF</b> badge laga hai.</li>
-      <li><b>Tareekhein badal sakti hain.</b> Upar di gayi dates MSTC list ke anusar hain. Boli se pehle MSTC par aakhiri tareekh confirm kar lo.</li>
+      <li><b>Tareekhein badal sakti hain.</b> Boli lagane se pehle aakhiri tareekh aur saari shartein ek baar confirm kar lein.</li>
     </ul>
 
-    <h3>Roz ki post</h3>
-    <p>Isi page se roz ek WhatsApp post apne aap banti hai (<code>aaj-ki-post.txt</code>) — jald band hone wali aur Delhi/Uttarakhand ki nilamiyan usi me aati hain. Page har roz MSTC se apne aap update hota hai, bina haath lagaye.</p>
+    <h3>Roz ka alert</h3>
+    <p>Yahi list roz subah nayi ho jaati hai — jald band hone wali aur Delhi/Uttarakhand ki nilamiyan sabse upar dikhti hain. Page ko bookmark karke roz dekhein, taaki koi acchi nilami aur uski tareekh miss na ho. Dealer doston ko bhi ye page WhatsApp par bhejein.</p>
   </section>
 </div>
 
@@ -140,7 +140,6 @@
 <script>
 var AUCTIONS = __AUCTIONS_JSON__;
 var PAGE_URL = "__PAGE_URL__";
-var MSTC_URL = "https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx";
 var SHOW = 60;
 var filtered = AUCTIONS.slice();
 
@@ -196,8 +195,7 @@ function waText(a){
     + "Sheher: " + a.city + "\n"
     + "Office: " + a.office_label + "\n"
     + "Band hone ki tareekh: " + a.close_disp + "\n"
-    + "MSTC par detail: " + MSTC_URL + "\n"
-    + "Saari nilamiyan: " + PAGE_URL;
+    + "Poori list aur detail: " + PAGE_URL;
   return encodeURIComponent(t);
 }
 function render(){
@@ -223,7 +221,6 @@ function render(){
       + '</div>'
       + '<div class="actions">'
       + '<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text='+waText(a)+'">WhatsApp par bhejo</a>'
-      + '<a class="btn mstc" target="_blank" rel="noopener" href="'+MSTC_URL+'">MSTC par detail dekho</a>'
       + '</div></div>';
   });
   list.innerHTML = html;
