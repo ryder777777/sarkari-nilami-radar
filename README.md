@@ -49,7 +49,7 @@ Page free hai — ye bheed laane ke liye hai. Paisa page se nahi, **alert aur ma
 
 ### Pehle ye ek kaam karna hai (2 minute, phone se)
 1. ✅ Channel ban gaya: https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l
-2. ✅ Enquiry ka rasta sirf channel hai — owner ne apna personal number page par nahi rakha. Package buttons channel kholte hain; card button share-mode hai (dealer doston ko bhejta hai, bheed badhti hai).
+2. ✅ Chat-only earning: owner ka WhatsApp number sirf chat ke liye joda hai (calling nahi) — har card ki enquiry aur teeno service package seedha usi number par ready message ke saath jaate hain. Channel free list ke liye hai.
 
 ### Roz ka kaam (30 minute)
 - Subah `aaj-ki-post.txt` ko channel + scrap/kabaadi WhatsApp groups + status par daalo.
