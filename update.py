@@ -321,16 +321,16 @@ def main():
     # ---------- aaj-ki-post.txt (roz ki WhatsApp post) ----------
     def line(a):
         s = (f"• {a['p']} ({a['city'] or '-'})\n"
-             f"  Band: {a['close_disp']} | {a['office_label']}\n"
+             f"  Closes: {a['close_disp']} | {a['office_label']}\n"
              f"  Auction: {a['n']}")
         if a.get("lots"):
-            s += f"\n  Maal: {a['lots'][0][:90]}"
+            s += f"\n  Material: {a['lots'][0][:90]}"
         return s
 
     def section(title, items, limit):
         out = [title]
         if not items:
-            out.append("(koi nahi)")
+            out.append("(none)")
         for a in items[:limit]:
             out.append(line(a))
         return "\n".join(out)
@@ -339,36 +339,36 @@ def main():
     for a in auctions:
         by_cat.setdefault(a["cat"], []).append(a)
 
-    post = f"""🚨 Aaj ki Sarkari Nilami — {now:%d %b %Y}
+    post = f"""🚨 Today's Government Auctions — {now:%d %b %Y}
 
-Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein nilam ho rahi hain. Aaj ki taaza list:
+Old material from Police, Power, Roadways, BSNL and other departments is being auctioned. Today's fresh list:
 
-📊 Kul khuli/aane wali nilamiyan: {total} (20 offices)
+📊 Total open/upcoming auctions: {total} (20 offices)
 📍 Delhi / Uttarakhand: {len(delhi_uk)}
-⏰ Agle 48 ghanton me band hone wali: {len(next48)}
-📅 Aaj band hone wali: {len(today_close)}
+⏰ Closing in the next 48 hours: {len(next48)}
+📅 Closing today: {len(today_close)}
 
-Apne sheher ki nilami page par sheher ka naam likh kar khojo — jald band hone wali sabse upar milengi.
+Search your city auctions on the page by typing your city name — the soonest-closing ones are on top.
 
-{section("⏰ JALD BAND HONE WALI (pehle 15):", next48, 15)}
+{section("⏰ CLOSING SOONEST (first 15):", next48, 15)}
 
-{section("📍 DELHI / UTTARAKHAND (pehle 15):", delhi_uk, 15)}
+{section("📍 DELHI / UTTARAKHAND (first 15):", delhi_uk, 15)}
 
-{section("🚔 POLICE / SURAKSHA (pehle 5):", by_cat.get("Police / Suraksha", []), 5)}
+{section("🚔 POLICE / SECURITY (first 5):", by_cat.get("Police / Suraksha", []), 5)}
 
-{section("📞 BSNL / TELECOM (pehle 5):", by_cat.get("BSNL / Telecom", []), 5)}
+{section("📞 BSNL / TELECOM (first 5):", by_cat.get("BSNL / Telecom", []), 5)}
 
-{section("🚌 ROADWAYS / TRANSPORT (pehle 5):", by_cat.get("Roadways / Transport", []), 5)}
+{section("🚌 ROADWAYS / TRANSPORT (first 5):", by_cat.get("Roadways / Transport", []), 5)}
 
-{section("⚡ BIJLI / ENERGY (pehle 5):", by_cat.get("Bijli / Energy", []), 5)}
+{section("⚡ POWER / ENERGY (first 5):", by_cat.get("Bijli / Energy", []), 5)}
 
-👉 Poori list page par khojo (state, vibhag, sheher se): {PAGE_URL}
+👉 Search the full list on the page (by state, department, city): {PAGE_URL}
 
-Dhyaan do: har lot ka poora catalogue aur detail boli se pehle zaroor dekho. Catalogue nikalne me madad chahiye to humein WhatsApp par poochho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.
+Please note: always check the full catalogue and details of a lot before bidding. Need help finding the catalogue? Message us on WhatsApp. Vehicle-scrap (RVSF) auctions are only for registered scrapping centres.
 
-Kaise shuru karein: 1) Page par apna sheher khojo 2) Pasand ki nilami ka catalogue dekho 3) EMD aur band hone ki tareekh confirm karke boli lagao.
+How to start: 1) Search your city on the page 2) Check the full catalogue of the lot you like 3) Confirm EMD and closing date, then bid.
 
-📲 Roz ki list WhatsApp channel par bhi aati hai — join karo: {CHANNEL_URL}
+📲 The daily list also comes on our WhatsApp channel — join here: {CHANNEL_URL}
 
 Source: MSTC Limited"""
     (BASE / "aaj-ki-post.txt").write_text(post, encoding="utf-8")

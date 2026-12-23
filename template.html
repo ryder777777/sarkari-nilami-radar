@@ -1,24 +1,24 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#12365a">
-<title>Sarkari Nilami Radar — MSTC ki saari nilamiyan ek jagah</title>
-<meta name="description" content="Police, bijli vibhag, roadways aur BSNL ka purana maal MSTC par nilam hota hai. 20 offices ki saari khuli aur aane wali nilamiyan ek Hindi page par khojo, WhatsApp par bhejo.">
+<meta name="theme-color" content="#ffffff">
+<title>Sarkari Nilami Radar — All MSTC government auctions in one place</title>
+<meta name="description" content="Police, power, roadways and BSNL surplus material is auctioned on MSTC. Search all open and upcoming auctions from 20 offices by state, department and city, and share them on WhatsApp.">
 <style>
   :root{
     --navy:#12365a; --navy-dark:#0d2a47; --gold:#c9972f;
-    --ink:#1c2b3a; --muted:#5b6b7a; --line:#d8dfe7; --bg:#f3f5f7; --panel:#edf1f5;
+    --ink:#1c2b3a; --muted:#5b6b7a; --line:#d8dfe7; --bg:#f7f8fa; --panel:#eef2f6;
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:Arial,Helvetica,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5}
   .tricolour{height:4px;background:linear-gradient(90deg,#e08a1e 0 33.3%,#e8e8e8 33.3% 66.6%,#2e7d32 66.6% 100%)}
-  header{background:var(--navy-dark);color:#fff;border-bottom:3px solid var(--gold)}
+  header{background:#ffffff;color:var(--ink);border-bottom:3px solid var(--gold)}
   .head-inner{max-width:980px;margin:0 auto;padding:20px 16px}
-  header .kicker{font-size:12px;letter-spacing:2.5px;color:#e5c878;font-weight:700;text-transform:uppercase}
-  header h1{margin:6px 0 8px;font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:700;line-height:1.25}
-  header p{margin:0;max-width:760px;color:#c7d6e6;font-size:14px;line-height:1.6}
+  header .kicker{font-size:12px;letter-spacing:2.5px;color:#97751f;font-weight:700;text-transform:uppercase}
+  header h1{margin:6px 0 8px;font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:700;line-height:1.25;color:var(--navy-dark)}
+  header p{margin:0;max-width:760px;color:#43566a;font-size:14px;line-height:1.6}
   .subbar{background:#fff;border-bottom:1px solid var(--line)}
   .subbar-inner{max-width:980px;margin:0 auto;padding:8px 16px;font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px}
   .subbar-inner b{color:var(--navy)}
@@ -77,9 +77,9 @@
   section.info h2{font-family:Georgia,'Times New Roman',serif;color:var(--navy-dark);font-size:19px;margin:0 0 8px}
   section.info h3{color:var(--navy);font-size:15px;margin:16px 0 6px}
   section.info ul{margin:6px 0;padding-left:20px}
-  footer{background:var(--navy-dark);color:#a9bfd4;font-size:12.5px;line-height:1.65;padding:20px 16px 24px;text-align:center}
-  footer b{color:#fff}
-  footer a{color:#e5c878}
+  footer{background:#e9eef3;color:#43566a;border-top:1px solid var(--line);font-size:12.5px;line-height:1.65;padding:20px 16px 24px;text-align:center}
+  footer b{color:var(--navy-dark)}
+  footer a{color:#17548a}
   a{color:#17548a}
 </style>
 </head>
@@ -88,120 +88,120 @@
 <header>
   <div class="head-inner">
     <div class="kicker">Sarkari Nilami Radar</div>
-    <h1>Police, Bijli, Roadways aur BSNL ka purana maal — ab ek jagah</h1>
-    <p>Roz subah taaza sarkari nilamiyan ek hi jagah — apne sheher aur vibhag ki list dekho, band hone ki tareekh miss mat karo, aur dealer doston ko WhatsApp par bhejo.</p>
+    <h1>Police, Power, Roadways and BSNL surplus material — now in one place</h1>
+    <p>Fresh government auctions every morning in one place — search your city and department, never miss a closing date, and share with dealer friends on WhatsApp.</p>
   </div>
 </header>
 <div class="subbar">
   <div class="subbar-inner">
     <span><b>Source:</b> MSTC Limited</span>
-    <span><b>Aakhiri update:</b> __UPDATED_AT__ (IST)</span>
-    <span>Roz apne aap update hota hai</span>
+    <span><b>Last updated:</b> __UPDATED_AT__ (IST)</span>
+    <span>Automatically updated daily</span>
   </div>
 </div>
 
 <div class="wrap">
   <div class="stats">
-    <div class="stat"><b>__TOTAL__</b><span>kul khuli / aane wali nilamiyan</span></div>
-    <div class="stat"><b>20</b><span>offices ki list ek saath</span></div>
-    <div class="stat clickable" id="statDelhi" title="Sirf Delhi/Uttarakhand ki list dekho"><b>__DELHI_UK_COUNT__</b><span>Delhi / Uttarakhand ki nilamiyan</span></div>
-    <div class="stat clickable" id="statSoon" title="Sirf agle 48 ghanton me band hone wali dekho"><b>__NEXT48_COUNT__</b><span>agle 48 ghanton me band hone wali</span></div>
+    <div class="stat"><b>__TOTAL__</b><span>open / upcoming auctions</span></div>
+    <div class="stat"><b>20</b><span>offices listed together</span></div>
+    <div class="stat clickable" id="statDelhi" title="Show only Delhi/Uttarakhand auctions"><b>__DELHI_UK_COUNT__</b><span>Delhi / Uttarakhand auctions</span></div>
+    <div class="stat clickable" id="statSoon" title="Show only auctions closing in the next 48 hours"><b>__NEXT48_COUNT__</b><span>closing in the next 48 hours</span></div>
   </div>
 
     <div class="joinbar">
-    <span><b>Roz subah ka alert:</b> taaza list WhatsApp channel par bina page khole paao.</span>
-    <a class="btn wa" href="https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l" target="_blank" rel="noopener">Channel join karo</a>
+    <span><b>Daily morning alert:</b> get the fresh list on WhatsApp without opening this page.</span>
+    <a class="btn wa" href="https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l" target="_blank" rel="noopener">Join channel</a>
   </div>
 
   <div class="quickbar">
-      <button type="button" class="quick" id="quickOpen">Sirf abhi khuli hain</button>
-      <button type="button" class="quick" id="quickDelhi">Sirf Delhi/UK</button>
-      <button type="button" class="quick" id="quickSoon">48 ghante me band</button>
-      <button type="button" class="quick reset resetAll" id="resetBtn">Sab saaf karo</button>
-      <span class="sortwrap"><label for="sortSel" style="margin:0">Kram:</label>
-        <select id="sortSel" aria-label="List ka kram chuno">
-          <option value="closing">Pehle band hone wali</option>
-          <option value="city">Sheher A-Z</option>
-          <option value="cat">Vibhag A-Z</option>
+      <button type="button" class="quick" id="quickOpen">Currently open only</button>
+      <button type="button" class="quick" id="quickDelhi">Delhi/UK only</button>
+      <button type="button" class="quick" id="quickSoon">Closing in 48 hours</button>
+      <button type="button" class="quick reset resetAll" id="resetBtn">Clear all</button>
+      <span class="sortwrap"><label for="sortSel" style="margin:0">Sort:</label>
+        <select id="sortSel" aria-label="Choose list ordering">
+          <option value="closing">Closing soonest first</option>
+          <option value="city">City A-Z</option>
+          <option value="cat">Department A-Z</option>
         </select>
       </span>
     </div>
   <div class="filters">
-    <label for="q">Khojo — sheher, vibhag ya auction number likho</label>
-    <input id="q" type="search" inputmode="search" autocomplete="off" aria-label="Khojo — sheher, vibhag ya auction number" placeholder="Jaise: Delhi, BSNL, Police, Karnal, 30725...">
+    <label for="q">Search — enter city, department or auction number</label>
+    <input id="q" type="search" inputmode="search" autocomplete="off" aria-label="Search — city, department or auction number" placeholder="e.g. Delhi, BSNL, Police, Karnal, 30725...">
     <div class="row">
       <div>
-        <label for="officeSel">Office / State chuno</label>
-        <select id="officeSel"><option value="">Sabhi offices / states</option></select>
+        <label for="officeSel">Office / State</label>
+        <select id="officeSel"><option value="">All offices / states</option></select>
       </div>
       <div>
-        <label for="catSel">Vibhag chuno</label>
+        <label for="catSel">Department</label>
         <select id="catSel">
-          <option value="">Sabhi vibhag</option>
-          <option>Police / Suraksha</option>
-          <option>Bijli / Energy</option>
+          <option value="">All departments</option>
+          <option>Police / Security</option>
+          <option>Power / Energy</option>
           <option>Roadways / Transport</option>
           <option>BSNL / Telecom</option>
           <option>Railway</option>
-          <option>Annya Vibhag / Company</option>
+          <option>Other Dept. / Company</option>
         </select>
       </div>
       <div>
-        <label for="citySel">Sheher chuno</label>
-        <select id="citySel"><option value="">Sabhi sheher</option></select>
+        <label for="citySel">City</label>
+        <select id="citySel"><option value="">All cities</option></select>
       </div>
     </div>
   </div>
 
   <p class="count" id="resultCount"></p>
   <div id="list"></div>
-  <button class="btn more" id="moreBtn" type="button">Aur dikhaao</button>
-  <div class="empty" id="emptyBox" style="display:none">Is khoj se koi nilami nahi mili.<br>Sheher ya vibhag badal kar phir try karo.<br><br><button type="button" class="btn mstc resetAll">Sab saaf karke poori list dekho</button></div>
+  <button class="btn more" id="moreBtn" type="button">Show more</button>
+  <div class="empty" id="emptyBox" style="display:none">No auctions found for this search.<br>Try a different city or department.<br><br><button type="button" class="btn mstc resetAll">Clear all and show the full list</button></div>
 
   <section class="info">
-    <h2>Dhyaan dein — 3 baatein</h2>
+    <h2>Please note — 3 things</h2>
     <ul>
-      <li><b>Kuch nilamiyon par maal ke kuch lot upar dikhaye hain</b> — poori lot list, reserve price aur EMD ki jaankari catalogue me hoti hai. Boli lagane se pehle catalogue zaroor dekhein. Catalogue nikalne me madad chahiye to humein WhatsApp par poochhein.</li>
-      <li><b>Purani gaadiyon wali nilami (RVSF)</b> sirf registered scrapping centre ke liye hai, aam logon ke liye nahi. Page par aisi nilamiyon par <b>RVSF</b> badge laga hai.</li>
-      <li><b>Tareekhein badal sakti hain.</b> Boli lagane se pehle aakhiri tareekh aur saari shartein ek baar confirm kar lein.</li>
+      <li><b>Some auctions show a few lots above</b> — the full lot list, reserve price and EMD details are in the catalogue. Always check the catalogue before bidding. Need help finding it? Ask us on WhatsApp.</li>
+      <li><b>Old-vehicle auctions (RVSF)</b> are only for registered scrapping centres, not for the general public. Such auctions carry an <b>RVSF</b> badge on this page.</li>
+      <li><b>Dates can change.</b> Confirm the final closing date and all terms once before you bid.</li>
     </ul>
 
-    <h3>Kaise boli lagayein? (4 asaan step)</h3>
+    <h3>How to bid (4 easy steps)</h3>
     <ol style="margin:6px 0;padding-left:22px">
-      <li>Upar apna <b>sheher ya vibhag</b> likh kar apni pasand ki nilami khojo.</li>
-      <li>Us lot ka <b>poora catalogue</b> dekho — maal kitna hai, kahan hai, EMD kitna lagega.</li>
-      <li>Ho sake to <b>inspection tareekh</b> par jaakar maal apni aankh se dekho.</li>
-      <li><b>Band hone ki tareekh se pehle</b> saari shartein confirm karke boli lagao.</li>
+      <li>Search above by your <b>city or department</b> to find auctions you want.</li>
+      <li>Check the <b>full catalogue</b> of that lot — what the material is, how much, where it is, and the EMD amount.</li>
+      <li>If possible, visit on the <b>inspection date</b> and see the material yourself.</li>
+      <li><b>Before the closing date</b>, confirm all terms and place your bid.</li>
     </ol>
-    <p>Catalogue nikalne ya kaunsi nilami sahi rahegi — isme samajh na aaye to card par WhatsApp button se poochho, hum madad karenge.</p>
+    <p>If you are unsure how to get the catalogue or which auction suits you, use the WhatsApp button on any card — we will help.</p>
 
-    <h3>Aksar poochhe jaane wale sawal</h3>
-    <p><b>Kya aam aadmi boli laga sakta hai?</b> Haan, aam taur par koi bhi registered buyer boli laga sakta hai. Lekin purani gaadiyon wali (RVSF) nilami sirf registered scrapping centre ke liye hoti hai — uspar page par badge laga dikhega.</p>
-    <p><b>EMD kya hota hai?</b> EMD matlab jamaana — boli lagane se pehle jo rakam jama hoti hai. Jeetne par wo maal ki keemat me jud jati hai, na jeetne par wapas mil jati hai (shartein catalogue me likhi hoti hain).</p>
-    <p><b>Catalogue kya hota hai?</b> Har nilami ki poori list — maal kya hai, kitna hai, kahan rakha hai aur uski shartein. Bina catalogue dekhe boli mat lagao.</p>
-    <p><b>Inspection kya hota hai?</b> Nilami se pehle maal khud jaakar dekhne ki tareekh. Door se andaza lagakar paisa mat lagao — pehle dekh lo, phir bolo.</p>
+    <h3>Frequently asked questions</h3>
+    <p><b>Can anyone bid?</b> Yes, generally any registered buyer can bid. But old-vehicle (RVSF) auctions are only for registered scrapping centres — look for the badge on this page.</p>
+    <p><b>What is EMD?</b> EMD is a deposit you pay before bidding. If you win, it is adjusted against the material price; if you do not win, it is returned (terms are in the catalogue).</p>
+    <p><b>What is a catalogue?</b> The full list for an auction — what the material is, its quantity, where it is kept, and the terms. Never bid without checking it.</p>
+    <p><b>What is inspection?</b> The date before the auction when you can go and see the material yourself. Do not bid on a guess from far away — see first, then bid.</p>
 
-    <h3>Free me kya milega?</h3>
+    <h3>What you get free</h3>
     <ul>
-      <li><a href="https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l" target="_blank" rel="noopener"><b>WhatsApp channel join karo</b></a> — roz subah taaza list wahin milegi.</li>
-      <li>Roz taaza list is page par — sheher, vibhag aur office se khoj sakte hain.</li>
-      <li>Jald band hone wali nilamiyan sabse upar, taaki tareekh miss na ho.</li>
-      <li>Delhi/Uttarakhand ki nilamiyan alag se dekh sakte hain.</li>
+      <li><a href="https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l" target="_blank" rel="noopener"><b>Join the WhatsApp channel</b></a> — the fresh list arrives there every morning.</li>
+      <li>A fresh list on this page daily — search by city, department and office.</li>
+      <li>Soonest-closing auctions on top, so you never miss a date.</li>
+      <li>Delhi/Uttarakhand auctions listed separately.</li>
     </ul>
 
-    <h3>Paid alert (₹300/mahina) me kya milega?</h3>
+    <h3>Paid alert (₹300/month) includes</h3>
     <ul>
-      <li>Apne sheher ki nilamiyan roz subah WhatsApp par, bina page khole.</li>
-      <li>Band hone se pehle reminder — koi acchi nilami haath se nahi jayegi.</li>
-      <li>Catalogue nikalne me madad, aur inspection tareekh ki yaad.</li>
+      <li>Your city auctions on WhatsApp every morning, without opening this page.</li>
+      <li>A reminder before closing — no good auction will slip away.</li>
+      <li>Help finding the catalogue, and a reminder for your inspection date.</li>
     </ul>
-    <p>Paid alert jald shuru hoga. Abhi free me jud jao — jo log roz dekhte hain, unko sabse pehle ye offer milega. Page ko bookmark karke roz dekhein, aur dealer doston ko bhi WhatsApp par bhejein.</p>
+    <p>Paid alerts start soon. Join free for now — regular readers get the first offer. Bookmark this page and check daily, and share it with dealer friends on WhatsApp.</p>
   </section>
 </div>
 
 <footer>
-  Sarkari Nilami Radar — jaankari ka source: <b>MSTC Limited</b> (<a href="https://www.mstcindia.co.in" target="_blank" rel="noopener">mstcindia.co.in</a>) • <a href="https://www.mstcindia.co.in/content/Policy.aspx?h=copy" target="_blank" rel="noopener">Copyright policy</a><br>
-  Ye page sirf jaankari deta hai aur MSTC ki official website nahi hai. Boli, catalogue aur payment sirf MSTC ki official website par hote hain.<br>
+  Sarkari Nilami Radar — information source: <b>MSTC Limited</b> (<a href="https://www.mstcindia.co.in" target="_blank" rel="noopener">mstcindia.co.in</a>) • <a href="https://www.mstcindia.co.in/content/Policy.aspx?h=copy" target="_blank" rel="noopener">Copyright policy</a><br>
+  This page provides information only and is not the official MSTC website. Bidding, catalogues and payment happen only on the official MSTC website.<br>
   Page: __PAGE_URL__
 </footer>
 
@@ -226,6 +226,7 @@ function esc(s){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
   });
 }
+function catLabel(c){return {"Police / Suraksha":"Police / Security","Bijli / Energy":"Power / Energy","Roadways / Transport":"Roadways / Transport","BSNL / Telecom":"BSNL / Telecom","Railway":"Railway","Annya Vibhag / Company":"Other Dept. / Company"}[c]||c;}
 function fillSelect(id, values){
   var sel = document.getElementById(id);
   values.forEach(function(v){ var o=document.createElement("option"); o.value=v; o.textContent=v; sel.appendChild(o); });
@@ -293,20 +294,20 @@ function resetAll(){
 function waText(a){
   var t = "Sarkari Nilami Radar\n"
     + a.n + "\n"
-    + "Vibhag/Company: " + a.p + "\n"
-    + "Sheher: " + a.city + "\n"
+    + "Department/Company: " + a.p + "\n"
+    + "City: " + a.city + "\n"
     + "Office: " + a.office_label + "\n"
-    + "Band hone ki tareekh: " + a.close_disp + "\n"
-    + "Poori list aur detail: " + PAGE_URL;
+    + "Closing date: " + a.close_disp + "\n"
+    + "Full list and details: " + PAGE_URL;
   return encodeURIComponent(t);
 }
 function waLink(a){
   if(WHATSAPP_NUMBER){
-    var lead = "Namaste, mujhe is nilami ka catalogue/detail chahiye:\n"
+    var lead = "Hello, I need the catalogue/details for this auction:\n"
       + a.n + "\n"
-      + "Vibhag/Company: " + a.p + "\n"
-      + "Sheher: " + a.city + "\n"
-      + "Band hone ki tareekh: " + a.close_disp;
+      + "Department/Company: " + a.p + "\n"
+      + "City: " + a.city + "\n"
+      + "Closing date: " + a.close_disp;
     return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lead);
   }
   return "https://wa.me/?text=" + waText(a);
@@ -321,44 +322,44 @@ function render(){
     var diff = close ? (close-now) : null;
     var relBadge = "";
     if(diff !== null){
-      if(diff < 0) relBadge = '<span class="badge expired">Tareekh nikal gayi</span>';
-      else if(diff <= 24*3600*1000) relBadge = '<span class="badge urgent">Aaj band hone wali</span>';
-      else if(diff <= 48*3600*1000) relBadge = '<span class="badge urgent">Kal band hone wali</span>';
-      else if(diff <= 7*24*3600*1000) relBadge = '<span class="badge">'+Math.ceil(diff/(24*3600*1000))+' din me band</span>';
+      if(diff < 0) relBadge = '<span class="badge expired">Closing date passed</span>';
+      else if(diff <= 24*3600*1000) relBadge = '<span class="badge urgent">Closing today</span>';
+      else if(diff <= 48*3600*1000) relBadge = '<span class="badge urgent">Closing tomorrow</span>';
+      else if(diff <= 7*24*3600*1000) relBadge = '<span class="badge">'+Math.ceil(diff/(24*3600*1000))+' days</span>';
     }
     var lotsHtml = "";
     if(a.lots && a.lots.length){
-      lotsHtml = '<div class="lots"><b>Maal (kuch lot):</b> ' + a.lots.map(esc).join(" • ")
-        + ((a.lot_count && a.lot_count>a.lots.length) ? ' <span style="color:var(--muted)">(kul '+a.lot_count+' lot — poori list catalogue me)</span>' : '')
-        + (a.insp ? '<br><b>Inspection aakhiri tareekh:</b> '+esc(a.insp) : '')
+      lotsHtml = '<div class="lots"><b>Material (some lots):</b> ' + a.lots.map(esc).join(" • ")
+        + ((a.lot_count && a.lot_count>a.lots.length) ? ' <span style="color:var(--muted)">(total '+a.lot_count+' lots — full list in catalogue)</span>' : '')
+        + (a.insp ? '<br><b>Inspection closes:</b> '+esc(a.insp) : '')
         + '</div>';
     }
     html += '<div class="card"><h3>'+esc(a.p)+'</h3>'
       + '<div class="meta">'
-      + '<b>Sheher:</b> '+esc(a.city||"-")+'<br>'
+      + '<b>City:</b> '+esc(a.city||"-")+'<br>'
       + '<b>Office:</b> '+esc(a.office_label)+'<br>'
-      + '<b>Shuru:</b> '+esc(a.open_disp)+' &nbsp;•&nbsp; <b>Band:</b> '+esc(a.close_disp)+'<br>'
+      + '<b>Opens:</b> '+esc(a.open_disp)+' &nbsp;•&nbsp; <b>Closes:</b> '+esc(a.close_disp)+'<br>'
       + '<b>Auction No:</b> <span class="ano">'+esc(a.n)+'</span>'
       + '</div>'
       + lotsHtml
       + '<div>'
       + relBadge
-      + (a.cat?'<span class="badge">'+esc(a.cat)+'</span>':'')
-      + (a.rvsf==="Yes"?'<span class="badge rvsf">RVSF — sirf registered scrapping centre</span>':'')
+      + (a.cat?'<span class="badge">'+esc(catLabel(a.cat))+'</span>':'')
+      + (a.rvsf==="Yes"?'<span class="badge rvsf">RVSF — registered scrapping centres only</span>':'')
       + (a.haz==="Yes"?'<span class="badge haz">Hazardous Waste</span>':'')
       + '</div>'
       + '<div class="actions">'
-      + '<a class="btn wa" target="_blank" rel="noopener" href="'+waLink(a)+'">'+(WHATSAPP_NUMBER ? "Detail ke liye WhatsApp karo" : "WhatsApp par bhejo")+'</a>'
+      + '<a class="btn wa" target="_blank" rel="noopener" href="'+waLink(a)+'">'+(WHATSAPP_NUMBER ? "Ask for details on WhatsApp" : "Share on WhatsApp")+'</a>'
       + '</div></div>';
   });
   list.innerHTML = html;
   var active = [];
-  if(isOn("quickOpen")) active.push("sirf abhi khuli");
+  if(isOn("quickOpen")) active.push("currently open only");
   if(isOn("quickDelhi")) active.push("Delhi/UK");
-  if(isOn("quickSoon")) active.push("48 ghante me band");
-  var _cat = document.getElementById("catSel").value; if(_cat) active.push(_cat);
-  var _city = document.getElementById("citySel").value; if(_city) active.push("sheher: "+_city);
-  document.getElementById("resultCount").textContent = filtered.length + " nilamiyan mili" + (active.length ? " ("+active.join(", ")+")" : "") + (filtered.length>SHOW ? " — pehle "+SHOW+" dikhai ja rahi hain, neeche ‘Aur dikhaao’ dabao" : "");
+  if(isOn("quickSoon")) active.push("closing in 48 hours");
+  var _cat = document.getElementById("catSel").value; if(_cat) active.push(catLabel(_cat));
+  var _city = document.getElementById("citySel").value; if(_city) active.push("city: "+_city);
+  document.getElementById("resultCount").textContent = filtered.length + " auctions found" + (active.length ? " ("+active.join(", ")+")" : "") + (filtered.length>SHOW ? " — showing first "+SHOW+", tap ‘Show more’ below" : "");
   document.getElementById("emptyBox").style.display = filtered.length ? "none" : "block";
   document.getElementById("moreBtn").style.display = filtered.length>SHOW ? "block" : "none";
 }
