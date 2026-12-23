@@ -35,6 +35,7 @@ IST = timezone(timedelta(hours=5, minutes=30))
 
 PAGE_URL = "https://sarkari-nilami-radar.onrender.com/"
 CHANNEL_URL = "https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l"
+WHATSAPP_LINK = "https://wa.me/918595658758"
 MSTC_PAGE = "https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx"
 API = "https://www.mstcindia.co.in/mstcwebservice/Service.svc/getScrollMsg/{}"
 
@@ -364,7 +365,7 @@ Search your city auctions on the page by typing your city name — the soonest-c
 
 👉 Search the full list on the page (by state, department, city): {PAGE_URL}
 
-Please note: always check the full catalogue and details of a lot before bidding. Need help finding the catalogue? Message us on WhatsApp. Vehicle-scrap (RVSF) auctions are only for registered scrapping centres.
+Please note: always check the full catalogue and details of a lot before bidding. Need help finding the catalogue? Message us on WhatsApp: {WHATSAPP_LINK} Vehicle-scrap (RVSF) auctions are only for registered scrapping centres.
 
 How to start: 1) Search your city on the page 2) Check the full catalogue of the lot you like 3) Confirm EMD and closing date, then bid.
 

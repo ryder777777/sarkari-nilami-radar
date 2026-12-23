@@ -4,15 +4,12 @@ Old material from Police, Power, Roadways, BSNL and other departments is being a
 
 📊 Total open/upcoming auctions: 2545 (20 offices)
 📍 Delhi / Uttarakhand: 111
-⏰ Closing in the next 48 hours: 383
-📅 Closing today: 1
+⏰ Closing in the next 48 hours: 382
+📅 Closing today: 0
 
 Search your city auctions on the page by typing your city name — the soonest-closing ones are on top.
 
 ⏰ CLOSING SOONEST (first 15):
-• GUJARAT STATE ROAD TRANPORT CORPORATION (AHMEDABAD)
-  Closes: 23-12-2026 20:00 | Gujarat [VAD]
-  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANPORT CORPORATION/555/AHMEDABAD/26-27/50015
 • DISTRICT FOREST OFFICER,THIRUVARUR (Near Collectorate Camp Office)
   Closes: 24-12-2026 12:00 | Southern Region (Chennai, Tamil Nadu) [SRO]
   Auction: MSTC/SRO/DISTRICT FOREST OFFICER,THIRUVARUR/38/Near Collectorate Camp Office/26-27/46965
@@ -61,6 +58,10 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./197/Meerut/26-27/50358
   Material: Spot Billing Machine (Damage) Scrap
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./198/Meerut/26-27/50359
+  Material: CONTROL PANNEL DOUBLE T/F OLD & DAMEGED SCRAP
 
 📍 DELHI / UTTARAKHAND (first 15):
 • DELHI POLICE WEST DISTRICT (JANAKPURI)
@@ -214,7 +215,7 @@ Search your city auctions on the page by typing your city name — the soonest-c
 
 👉 Search the full list on the page (by state, department, city): https://sarkari-nilami-radar.onrender.com/
 
-Please note: always check the full catalogue and details of a lot before bidding. Need help finding the catalogue? Message us on WhatsApp. Vehicle-scrap (RVSF) auctions are only for registered scrapping centres.
+Please note: always check the full catalogue and details of a lot before bidding. Need help finding the catalogue? Message us on WhatsApp: https://wa.me/918595658758 Vehicle-scrap (RVSF) auctions are only for registered scrapping centres.
 
 How to start: 1) Search your city on the page 2) Check the full catalogue of the lot you like 3) Confirm EMD and closing date, then bid.
 
