@@ -369,7 +369,7 @@ Please note: always check the full catalogue and details of a lot before bidding
 
 How to start: 1) Search your city on the page 2) Check the full catalogue of the lot you like 3) Confirm EMD and closing date, then bid.
 
-Need catalogue / registration help? See service packages here: {PAGE_URL}#service
+Need catalogue / registration help? Packages from Rs 499 — details: {PAGE_URL}#service
 
 📲 The daily list also comes on our WhatsApp channel — join here: {CHANNEL_URL}
 
