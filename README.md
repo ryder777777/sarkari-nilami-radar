@@ -49,7 +49,7 @@ Page free hai — ye bheed laane ke liye hai. Paisa page se nahi, **alert aur ma
 
 ### Pehle ye ek kaam karna hai (2 minute, phone se)
 1. ✅ Channel ban gaya: https://whatsapp.com/channel/0029VbExoGW7IUYcKrLgWa0l
-2. ✅ Apna WhatsApp number (+91 85956 58758) bhi page par jud gaya — har card ki enquiry aur teeno service package seedha usi number par jaate hain.
+2. ✅ Enquiry ka rasta sirf channel hai — owner ne apna personal number page par nahi rakha. Package buttons channel kholte hain; card button share-mode hai (dealer doston ko bhejta hai, bheed badhti hai).
 
 ### Roz ka kaam (30 minute)
 - Subah `aaj-ki-post.txt` ko channel + scrap/kabaadi WhatsApp groups + status par daalo.
