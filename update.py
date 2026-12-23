@@ -26,6 +26,7 @@ import re
 import time
 import urllib.request
 import urllib.error
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -174,8 +175,13 @@ def main():
     now = datetime.now(IST)
     print(f"Sarkari Nilami Radar update — {now:%d-%m-%Y %H:%M} IST")
     auctions = []
+    # 20 offices ek saath (parallel) mango — varna har office ka intezaar
+    # milakar bahut der lagti hai, khaas taur par GitHub Actions par.
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        futures = {code: ex.submit(fetch_office, code) for code in OFFICES}
+        fetched = {code: futures[code].result() for code in OFFICES}
     for code in OFFICES:
-        d = fetch_office(code)
+        d = fetched.get(code)
         if not d:
             print(f"  {code}: koi data nahi")
             continue

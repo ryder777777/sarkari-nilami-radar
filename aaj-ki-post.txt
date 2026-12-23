@@ -2,9 +2,9 @@
 
 Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nilam ho rahi hain. Aaj ki taaza list:
 
-📊 Kul khuli/aane wali nilamiyan: 2348 (20 MSTC offices)
+📊 Kul khuli/aane wali nilamiyan: 2545 (20 MSTC offices)
 📍 Delhi / Uttarakhand: 111
-⏰ Agle 48 ghanton me band hone wali: 348
+⏰ Agle 48 ghanton me band hone wali: 385
 📅 Aaj band hone wali: 3
 
 ⏰ JALD BAND HONE WALI (pehle 15):
@@ -20,6 +20,9 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nil
 • DISTRICT FOREST OFFICER,THIRUVARUR (Near Collectorate Camp Office)
   Band: 24-12-2026 12:00 | Southern Region (Chennai, Tamil Nadu) [SRO]
   Auction: MSTC/SRO/DISTRICT FOREST OFFICER,THIRUVARUR/38/Near Collectorate Camp Office/26-27/46965
+• GOVERNMENT TIMBER DEPOT KUPPADY (KUPPADY)
+  Band: 24-12-2026 12:00 | Kerala [TVC]
+  Auction: MSTC/TVC/GOVERNMENT TIMBER DEPOT KUPPADY/24/KUPPADY/26-27/48517
 • ARCELORMITTAL NIPPON STEEL INDIA PRIVATE LIMITED (KIRANDUL)
   Band: 24-12-2026 13:00 | Odisha [BBR]
   Auction: MSTC/BBR/ARCELORMITTAL NIPPON STEEL INDIA PRIVATE LIMITED/1/KIRANDUL/26-27/50695
@@ -50,9 +53,6 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nil
 • Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
   Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./195/Meerut/26-27/50356
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./196/Meerut/26-27/50357
 
 📍 DELHI / UTTARAKHAND (pehle 15):
 • DELHI POLICE WEST DISTRICT (JANAKPURI)
