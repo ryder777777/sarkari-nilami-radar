@@ -180,6 +180,11 @@ def main():
     with ThreadPoolExecutor(max_workers=10) as ex:
         futures = {code: ex.submit(fetch_office, code) for code in OFFICES}
         fetched = {code: futures[code].result() for code in OFFICES}
+    # Koi office bilkul na mile to adhoori list commit mat karo —
+    # purana page hi live rahega, agli baar phir try hoga.
+    failed = [c for c in OFFICES if fetched.get(c) is None]
+    if failed:
+        raise SystemExit(f"ERROR: ye offices nahi mile: {failed}. Purana page barkarar rahega.")
     for code in OFFICES:
         d = fetched.get(code)
         if not d:
