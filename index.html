@@ -3,57 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b2239">
 <title>Sarkari Nilami Radar — MSTC ki saari nilamiyan ek jagah</title>
 <meta name="description" content="Police, bijli vibhag, roadways aur BSNL ka purana maal MSTC par nilam hota hai. 20 offices ki saari khuli aur aane wali nilamiyan ek Hindi page par khojo, WhatsApp par bhejo.">
 <style>
+  :root{
+    --ink:#14202e; --navy:#0b2239; --navy2:#123a5f; --saffron:#ff9933; --green:#138808;
+    --muted:#5a6b7c; --line:#d7e1ec; --card:#ffffff;
+    --police:#1d4ed8; --bijli:#b45309; --roadways:#dc2626; --bsnl:#0f766e; --railway:#7c3aed; --anya:#64748b;
+  }
   *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f2f5f8;color:#17212b}
-  header{background:#0b2c4a;color:#fff;padding:22px 16px 18px;text-align:center}
-  header .flag{font-size:13px;letter-spacing:2px;color:#ffb25e;font-weight:700}
-  header h1{margin:6px 0 8px;font-size:30px;line-height:1.15}
-  header p{margin:0 auto;max-width:720px;color:#d6e6f5;font-size:15px;line-height:1.5}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);
+    background:#edf1f5;
+    background-image:linear-gradient(rgba(11,34,57,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(11,34,57,.045) 1px,transparent 1px);
+    background-size:26px 26px;}
+  .tricolor{height:7px;background:linear-gradient(90deg,#ff9933 0 33.3%,#f8f8f8 33.3% 66.6%,#138808 66.6% 100%)}
+  header{position:relative;overflow:hidden;background:linear-gradient(135deg,#081a2e 0%,var(--navy) 45%,var(--navy2) 75%,#0e5136 130%);color:#fff;padding:26px 16px 22px;text-align:center}
+  .radar{position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;pointer-events:none;opacity:.8;
+    border:2px solid rgba(255,255,255,.22);
+    background:repeating-radial-gradient(circle,transparent 0 36px,rgba(255,255,255,.13) 36px 37px),conic-gradient(from 0deg,rgba(74,255,170,.32),transparent 26%);
+    animation:spin 8s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){.radar{animation:none}.live-dot{animation:none}}
+  header .inner{position:relative;z-index:1}
+  header .flag{font-size:13px;letter-spacing:3px;color:#ffb25e;font-weight:800}
+  header h1{margin:8px 0 10px;font-size:31px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+  header h1 .hl{color:#ffb25e}
+  header p{margin:0 auto;max-width:730px;color:#d3e4f5;font-size:15px;line-height:1.55}
+  .live{display:inline-flex;align-items:center;gap:7px;margin-top:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:1px;border-radius:999px;padding:6px 14px}
+  .live-dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:pulse 1.8s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.65)}70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
   .wrap{max-width:980px;margin:0 auto;padding:14px 12px 40px}
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
   @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)} header h1{font-size:25px}}
-  .stat{background:#fff;border:1px solid #dbe4ee;border-top:4px solid #ff9933;border-radius:12px;padding:12px;text-align:center}
-  .stat b{font-size:24px;display:block;color:#0b2c4a}
-  .stat span{font-size:12.5px;color:#5a6b7c}
-  .updated{text-align:center;color:#5a6b7c;font-size:13px;margin:2px 0 12px}
-  .filters{background:#fff;border:1px solid #dbe4ee;border-radius:14px;padding:14px;position:sticky;top:8px;z-index:5;box-shadow:0 4px 18px rgba(11,44,74,.08)}
-  .filters label{font-size:13px;font-weight:700;color:#0b2c4a;display:block;margin:10px 0 4px}
+  .stat{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--saffron);border-radius:14px;padding:13px 10px;text-align:center;box-shadow:0 3px 10px rgba(11,34,57,.06)}
+  .stat:nth-child(2){border-top-color:#2f7de1}
+  .stat:nth-child(3){border-top-color:var(--green)}
+  .stat:nth-child(4){border-top-color:#dc2626}
+  .stat b{font-size:25px;display:block;color:var(--navy)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  .updated{text-align:center;color:var(--muted);font-size:13px;margin:2px 0 12px}
+  .filters{background:linear-gradient(135deg,var(--navy),var(--navy2));border:1px solid #1d4a73;border-radius:16px;padding:15px;position:sticky;top:8px;z-index:5;box-shadow:0 10px 26px rgba(11,34,57,.28)}
+  .filters label{font-size:13px;font-weight:800;color:#ffd9a3;display:block;margin:11px 0 5px;letter-spacing:.4px}
   .filters label:first-child{margin-top:0}
-  input,select{width:100%;padding:12px;border:1px solid #b9c9d9;border-radius:10px;font-size:16px;background:#fff;color:#17212b}
+  input,select{width:100%;padding:12px;border:2px solid transparent;border-radius:11px;font-size:16px;background:#fff;color:var(--ink)}
+  input:focus,select:focus{outline:none;border-color:var(--saffron)}
   .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
   @media(max-width:700px){.row{grid-template-columns:1fr}}
-  .count{font-weight:700;color:#0b2c4a;margin:16px 2px 10px}
-  .card{background:#fff;border:1px solid #dbe4ee;border-radius:14px;padding:14px;margin:10px 0}
-  .card h3{margin:0 0 6px;font-size:16px;line-height:1.4;color:#0b2c4a;word-break:break-word}
-  .meta{font-size:14px;line-height:1.55;color:#33465a}
-  .meta b{color:#17212b}
-  .badge{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px;margin:6px 4px 0 0;background:#e8eff6;color:#0b2c4a}
-  .badge.urgent{background:#ffe1e1;color:#8f1212}
+  .count{font-weight:800;color:var(--navy);margin:17px 2px 10px;font-size:16px}
+  .count::before{content:"📋 "}
+  .card{background:var(--card);border:1px solid var(--line);border-left:7px solid var(--anya);border-radius:14px;padding:15px 15px 15px 16px;margin:11px 0;box-shadow:0 3px 12px rgba(11,34,57,.07)}
+  .card.cat-police{border-left-color:var(--police)}
+  .card.cat-bijli{border-left-color:#f59e0b}
+  .card.cat-roadways{border-left-color:var(--roadways)}
+  .card.cat-bsnl{border-left-color:var(--bsnl)}
+  .card.cat-railway{border-left-color:var(--railway)}
+  .card h3{margin:0 0 6px;font-size:17px;line-height:1.4;color:var(--navy);word-break:break-word}
+  .meta{font-size:14px;line-height:1.6;color:#33465a}
+  .meta b{color:var(--ink)}
+  .badge{display:inline-block;font-size:11.5px;font-weight:800;border-radius:999px;padding:4px 10px;margin:7px 4px 0 0;background:#e8eff6;color:var(--navy)}
+  .badge.urgent{background:#dc2626;color:#fff}
   .badge.general{background:#dff5e3;color:#11632b}
   .badge.rvsf{background:#fff0d6;color:#7a4b00}
   .badge.haz{background:#ffe9e9;color:#8f1212}
-  .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-  .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;border-radius:10px;padding:10px 14px;border:0;cursor:pointer}
-  .wa{background:#1faa55;color:#fff}
-  .mstc{background:#0b2c4a;color:#fff}
-  .more{display:block;width:100%;margin:18px 0;background:#ff9933;color:#231300;font-size:16px}
-  .empty{background:#fff;border:1px dashed #b9c9d9;border-radius:14px;padding:24px;text-align:center;color:#5a6b7c}
-  section.info{background:#fff;border:1px solid #dbe4ee;border-radius:14px;padding:16px 18px;margin:22px 0;line-height:1.65;font-size:14.5px}
-  section.info h2{color:#0b2c4a;font-size:19px;margin:0 0 8px}
-  section.info h3{color:#0b2c4a;font-size:16px;margin:16px 0 6px}
+  .badge.catbadge.police{background:#dbeafe;color:#1e40af}
+  .badge.catbadge.bijli{background:#fef3c7;color:#92400e}
+  .badge.catbadge.roadways{background:#fee2e2;color:#991b1b}
+  .badge.catbadge.bsnl{background:#ccfbf1;color:#115e59}
+  .badge.catbadge.railway{background:#ede9fe;color:#5b21b6}
+  .badge.catbadge.anya{background:#e2e8f0;color:#475569}
+  .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+  .btn{display:inline-block;text-decoration:none;font-weight:800;font-size:14px;border-radius:11px;padding:11px 15px;border:0;cursor:pointer}
+  .btn.wa{background:linear-gradient(135deg,#25c05f,#128c4a);color:#fff;box-shadow:0 3px 8px rgba(18,140,74,.35)}
+  .btn.mstc{background:var(--navy);color:#ffd9a3}
+  .btn.wa:active,.btn.mstc:active{transform:translateY(1px)}
+  .more{display:block;width:100%;margin:18px 0;background:linear-gradient(135deg,#ffa94d,var(--saffron));color:#231300;font-size:16px;box-shadow:0 4px 12px rgba(217,119,6,.35)}
+  .empty{background:#fff;border:2px dashed #b9c9d9;border-radius:14px;padding:24px;text-align:center;color:var(--muted)}
+  section.info{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--navy2);border-radius:14px;padding:17px 19px;margin:22px 0;line-height:1.65;font-size:14.5px;box-shadow:0 3px 12px rgba(11,34,57,.06)}
+  section.info h2{color:var(--navy);font-size:19px;margin:0 0 8px}
+  section.info h3{color:var(--navy2);font-size:16px;margin:16px 0 6px}
   section.info ul{margin:6px 0;padding-left:20px}
-  footer{text-align:center;color:#718396;font-size:13px;line-height:1.6;padding:10px 16px 28px}
+  footer{background:var(--navy);color:#a9c4de;text-align:center;font-size:13px;line-height:1.65;padding:22px 16px 28px}
+  footer b{color:#fff}
+  footer a{color:#ffb25e}
   a{color:#0b5cad}
 </style>
 </head>
 <body>
+<div class="tricolor" aria-hidden="true"></div>
 <header>
-  <div class="flag">🇮🇳 SARKARI NILAMI RADAR</div>
-  <h1>Police, Bijli, Roadways aur BSNL<br>ka purana maal — ab ek jagah</h1>
-  <p>Ye vibhag apna purana maal MSTC ki website par nilam karte hain. Wahan list 20 alag offices me bikhri padi hai. Yahan saari khuli aur aane wali nilamiyan ek page par hain — state, vibhag aur sheher se khojo, aur WhatsApp par bhejo.</p>
+  <div class="radar" aria-hidden="true"></div>
+  <div class="inner">
+    <div class="flag">🇮🇳 SARKARI NILAMI RADAR</div>
+    <h1>Police, Bijli, Roadways aur BSNL<br>ka purana maal — <span class="hl">ab ek jagah</span></h1>
+    <p>Ye vibhag apna purana maal MSTC ki website par nilam karte hain. Wahan list 20 alag offices me bikhri padi hai. Yahan saari khuli aur aane wali nilamiyan ek page par hain — state, vibhag aur sheher se khojo, aur WhatsApp par bhejo.</p>
+    <span class="live"><span class="live-dot"></span> LIVE • MSTC SE SEEDHA</span>
+  </div>
 </header>
 
 <div class="wrap">
@@ -63,10 +108,10 @@
     <div class="stat"><b>111</b><span>Delhi / Uttarakhand ki nilamiyan</span></div>
     <div class="stat"><b>384</b><span>agle 48 ghanton me band hone wali</span></div>
   </div>
-  <p class="updated">Aakhiri update: 23 Dec 2026, 07:07 PM (IST) &nbsp;•&nbsp; Source: MSTC Limited</p>
+  <p class="updated">Aakhiri update: 23 Dec 2026, 07:09 PM (IST) &nbsp;•&nbsp; Source: MSTC Limited</p>
 
   <div class="filters">
-    <label for="q">Khojo — sheher, vibhag ya auction number likho</label>
+    <label for="q">🔍 Khojo — sheher, vibhag ya auction number likho</label>
     <input id="q" type="search" placeholder="Jaise: Delhi, BSNL, Police, Karnal, 30725...">
     <div class="row">
       <div>
@@ -139,6 +184,9 @@ function esc(s){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
   });
 }
+function catCls(c){
+  return {"Police / Suraksha":"police","Bijli / Energy":"bijli","Roadways / Transport":"roadways","BSNL / Telecom":"bsnl","Railway":"railway"}[c] || "anya";
+}
 function fillSelect(id, values){
   var sel = document.getElementById(id);
   values.forEach(function(v){ var o=document.createElement("option"); o.value=v; o.textContent=v; sel.appendChild(o); });
@@ -191,7 +239,8 @@ function render(){
   slice.forEach(function(a){
     var close = parseD(a.closing);
     var urgent = close && (close-now) >= 0 && (close-now) <= 48*3600*1000;
-    html += '<div class="card"><h3>'+esc(a.p)+'</h3>'
+    var cc = catCls(a.cat);
+    html += '<div class="card cat-'+cc+'"><h3>'+esc(a.p)+'</h3>'
       + '<div class="meta">'
       + '<b>Sheher:</b> '+esc(a.city||"-")+'<br>'
       + '<b>Office:</b> '+esc(a.office_label)+'<br>'
@@ -200,7 +249,7 @@ function render(){
       + '</div>'
       + '<div>'
       + (urgent?'<span class="badge urgent">⏰ 48 ghante me band</span>':'')
-      + (a.cat?'<span class="badge">'+esc(a.cat)+'</span>':'')
+      + (a.cat?'<span class="badge catbadge '+cc+'">'+esc(a.cat)+'</span>':'')
       + (a.general==="Yes"?'<span class="badge general">General Lots ✅</span>':'')
       + (a.rvsf==="Yes"?'<span class="badge rvsf">RVSF — sirf registered scrapping centre</span>':'')
       + (a.haz==="Yes"?'<span class="badge haz">Hazardous Waste</span>':'')
