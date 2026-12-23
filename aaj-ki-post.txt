@@ -4,13 +4,10 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nil
 
 📊 Kul khuli/aane wali nilamiyan: 2545 (20 MSTC offices)
 📍 Delhi / Uttarakhand: 111
-⏰ Agle 48 ghanton me band hone wali: 385
-📅 Aaj band hone wali: 3
+⏰ Agle 48 ghanton me band hone wali: 384
+📅 Aaj band hone wali: 2
 
 ⏰ JALD BAND HONE WALI (pehle 15):
-• GUJARAT STATE ROAD TRANPORT CORPORATION (AHMEDABAD)
-  Band: 23-12-2026 19:00 | Gujarat [VAD]
-  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANPORT CORPORATION/553/AHMEDABAD/26-27/50013
 • GUJARAT STATE ROAD TRANPORT CORPORATION (AHMEDABAD)
   Band: 23-12-2026 19:30 | Gujarat [VAD]
   Auction: MSTC/VAD/GUJARAT STATE ROAD TRANPORT CORPORATION/554/AHMEDABAD/26-27/50014
@@ -53,6 +50,9 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nil
 • Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
   Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./195/Meerut/26-27/50356
+• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
+  Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./196/Meerut/26-27/50357
 
 📍 DELHI / UTTARAKHAND (pehle 15):
 • DELHI POLICE WEST DISTRICT (JANAKPURI)
@@ -169,7 +169,7 @@ Police, bijli, roadways, BSNL aur dusre vibhagon ki purani cheezein MSTC par nil
   Band: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./196/Meerut/26-27/50357
 
-👉 Saari nilamiyan khojo (state, vibhag, sheher se): https://ryder777777.github.io/unnamed/
+👉 Saari nilamiyan khojo (state, vibhag, sheher se): https://ryder777777.github.io/sarkari-nilami-radar/
 👉 MSTC par detail/catalogue dekho: https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx
 
 Dhyaan do: maal ki poori list aur catalogue MSTC par hai — boli se pehle wahan zaroor dekho. Purani gaadiyon (RVSF) wali nilami sirf registered scrapping centre ke liye hai.

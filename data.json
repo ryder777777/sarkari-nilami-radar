@@ -1,26 +1,8 @@
 {
- "updated_at": "23-12-2026 18:59 IST",
+ "updated_at": "23-12-2026 19:03 IST",
  "source": "MSTC Limited https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx",
  "total": 2545,
  "auctions": [
-  {
-   "id": "621617",
-   "n": "MSTC/VAD/GUJARAT STATE ROAD TRANPORT CORPORATION/553/AHMEDABAD/26-27/50013",
-   "p": "GUJARAT STATE ROAD TRANPORT CORPORATION",
-   "city": "AHMEDABAD",
-   "office_code": "VAD",
-   "office_name": "GUJARAT REGIONAL OFFICE",
-   "office_label": "Gujarat [VAD]",
-   "state": "Gujarat",
-   "opening": "23-12-2026::17:00:00",
-   "closing": "23-12-2026::19:00:00",
-   "open_disp": "23-12-2026 17:00",
-   "close_disp": "23-12-2026 19:00",
-   "general": "Yes",
-   "rvsf": "No",
-   "haz": "No",
-   "cat": "Annya Vibhag / Company"
-  },
   {
    "id": "621618",
    "n": "MSTC/VAD/GUJARAT STATE ROAD TRANPORT CORPORATION/554/AHMEDABAD/26-27/50014",
@@ -40556,6 +40538,24 @@
    "rvsf": "No",
    "haz": "No",
    "cat": "Roadways / Transport"
+  },
+  {
+   "id": "621617",
+   "n": "MSTC/VAD/GUJARAT STATE ROAD TRANPORT CORPORATION/553/AHMEDABAD/26-27/50013",
+   "p": "GUJARAT STATE ROAD TRANPORT CORPORATION",
+   "city": "AHMEDABAD",
+   "office_code": "VAD",
+   "office_name": "GUJARAT REGIONAL OFFICE",
+   "office_label": "Gujarat [VAD]",
+   "state": "Gujarat",
+   "opening": "23-12-2026::17:00:00",
+   "closing": "23-12-2026::19:00:00",
+   "open_disp": "23-12-2026 17:00",
+   "close_disp": "23-12-2026 19:00",
+   "general": "Yes",
+   "rvsf": "No",
+   "haz": "No",
+   "cat": "Annya Vibhag / Company"
   },
   {
    "id": "621616",
