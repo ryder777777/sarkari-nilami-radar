@@ -4,6 +4,7 @@ Old material from Police, Power, Roadways, BSNL and other departments is being a
 
 📊 Total open/upcoming auctions: 2545 (20 offices)
 📍 Delhi / Uttarakhand: 111
+🛃 Customs: 27 | 🎖️ Defence: 34
 ⏰ Closing in the next 48 hours: 382
 📅 Closing today: 0
 
@@ -126,10 +127,6 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Material: ELV, Old, Used, Waste & Scrap Vehicle TATA INDIGO, Reg No-UK07GA0803 ELV, Old, Used, Waste
 
 🚔 POLICE / SECURITY (first 5):
-• Directorate General Fire Service Civil Defence Home Guards (FRO R K PURAM)
-  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Directorate General Fire Service Civil Defence Home Guards/1/FRO R K PURAM/26-27/48519
-  Material: Condemned furniture items Items, As Per Lot Annexure Condemned furniture Items on as is wh
 • DELHI POLICE WEST DISTRICT (JANAKPURI)
   Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/DELHI POLICE WEST DISTRICT/4/JANAKPURI/26-27/48778
@@ -146,6 +143,10 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Closes: 24-12-2026 15:30 | North East (Assam aadi) [GHY]
   Auction: MSTC/GHY/DIGP GC CRPF/11/KHATKHATI/26-27/48466
   Material: TATA TRUCK (DETAILS
+• Geological Survey of India NER (Opp Police Stn Laitumukhra)
+  Closes: 24-12-2026 15:30 | North East (Assam aadi) [GHY]
+  Auction: MSTC/GHY/Geological Survey of India NER/9/Opp Police Stn Laitumukhra/26-27/50025
+  Material: UNSERVICEABLE IT STORE ITEM OF SU (UPS, CPU, SCANNER, IP PHONE AND OTHERS) DETAILS
 
 📞 BSNL / TELECOM (first 5):
 • BSNL , NIZAMABAD (Opp. to Nirmala Hyruday High School)
@@ -212,6 +213,52 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./196/Meerut/26-27/50357
   Material: 11 KV CT-PT DAMAGED Scrap
+
+🛃 CUSTOMS (first 5):
+• Assistant Commissioner Customs Division Guwahati (Guwahati)
+  Closes: 24-12-2026 15:30 | North East (Assam aadi) [GHY]
+  Auction: MSTC/GHY/Assistant Commissioner Customs Division Guwahati/31/Guwahati/26-27/49905
+  Material: Portable Wireless Speaker GRE No 18/2020-21 1.Portable Speaker (Large)-395 Nos 2. Portable
+• Assistant Commissioner Customs Division Guwahati (Guwahati)
+  Closes: 24-12-2026 15:30 | North East (Assam aadi) [GHY]
+  Auction: MSTC/GHY/Assistant Commissioner Customs Division Guwahati/32/Guwahati/26-27/49910
+  Material: Mobile Tempered Glass and Silicon Back Cover (DETAILS
+• Assistant Commissioner Customs Division Guwahati (Guwahati)
+  Closes: 24-12-2026 15:30 | North East (Assam aadi) [GHY]
+  Auction: MSTC/GHY/Assistant Commissioner Customs Division Guwahati/34/Guwahati/26-27/49924
+  Material: Force Traveller 4020 Bus Reg No- TR-01-V-1243 Condition- May be condemned as per MVI 1 LOT
+• COMMISSIONER OF CUSTOMS (P) PATNA (Patna)
+  Closes: 24-12-2026 16:00 | Bihar [PTN]
+  Auction: MSTC/PTN/COMMISSIONER OF CUSTOMS (P) PATNA/33/Patna/26-27/49975
+  Material: Miscellaneous Items CLICK HERE FOR ITEMS DETAILS Location:- Custom (P) division, Forbesgan
+• OFFICE OF THE COMMISSIONER, CUSTOMS COMMISSIONERATE, INDORE (VILLAGE-PIPLYAKUMAR, NIPANIYA)
+  Closes: 24-12-2026 16:30 | Madhya Pradesh [BPL]
+  Auction: MSTC/BPL/OFFICE OF THE COMMISSIONER, CUSTOMS COMMISSIONERATE, INDORE/1/VILLAGE-PIPLYAKUMAR, NIPANIYA/26-27/48065
+  Material: Seized/Confiscated Ashok Leyland Truck - RJ 11 GA 7736-Photos attached Seized/Confiscated 
+
+🎖️ DEFENCE (first 5):
+• Directorate General Fire Service Civil Defence Home Guards (FRO R K PURAM)
+  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Directorate General Fire Service Civil Defence Home Guards/1/FRO R K PURAM/26-27/48519
+  Material: Condemned furniture items Items, As Per Lot Annexure Condemned furniture Items on as is wh
+• Defence Institute of Biodefence Technologies (Mysuru)
+  Closes: 24-12-2026 16:30 | Karnataka [BLR]
+  Auction: MSTC/BLR/Defence Institute of Biodefence Technologies/1/Mysuru/26-27/48482
+  Material: MACHINERIES AND MS SCRAP -14000 Kgs Contact Details: - Contact Person :- Mahadeva, Senior 
+• 373 (I) SUPPLY PLATOON (ARMY CAMP)
+  Closes: 24-12-2026 16:30 | Karnataka [BLR]
+  Auction: MSTC/BLR/373 (I) SUPPLY PLATOON/4/ARMY CAMP/26-27/49641
+  Material: Bag 1MD , Jute Bag 50 Kg SA etc Bag 1MD BT SA, Bag 1MD BT RA, Bag 1MD BT US, Jute Bag 50 K
+• 12 ROU (JAISALMER MILITARY STATION)
+  Closes: 24-12-2026 17:00 | Rajasthan [JPR]
+  Auction: MSTC/JPR/12 ROU/22/JAISALMER MILITARY STATION/26-27/50324
+  Material: Solid Tyre (Boggie Wheel BMP) Total Qty-1295Kgs 1 LOT As Applicable / As Applicable Salvag
+• 12 ROU (JAISALMER MILITARY STATION)
+  Closes: 24-12-2026 17:00 | Rajasthan [JPR]
+  Auction: MSTC/JPR/12 ROU/22/JAISALMER MILITARY STATION/26-27/50325
+  Material: Maruty Gypsy Hard Top 413W MPFI Qty-1 Veh BA No-09B 101511P Eng No-G13BBN553876 Chassis No
+
+
 
 👉 Search the full list on the page (by state, department, city): https://sarkari-nilami-radar.onrender.com/
 

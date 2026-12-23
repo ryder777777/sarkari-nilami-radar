@@ -1,5 +1,5 @@
 {
- "updated_at": "23-12-2026 20:09 IST",
+ "updated_at": "23-12-2026 20:26 IST",
  "source": "MSTC Limited https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx",
  "total": 2545,
  "auctions": [
@@ -1167,7 +1167,7 @@
    ],
    "lot_count": 1,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -1875,7 +1875,7 @@
    ],
    "lot_count": 1,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -1899,7 +1899,7 @@
    ],
    "lot_count": 1,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -1923,7 +1923,7 @@
    ],
    "lot_count": 1,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -5396,7 +5396,7 @@
    ],
    "lot_count": 1,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -5442,7 +5442,7 @@
    ],
    "lot_count": 1,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -5676,7 +5676,7 @@
    ],
    "lot_count": 1,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -5723,7 +5723,7 @@
    ],
    "lot_count": 3,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -7113,10 +7113,14 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "lots": [
+    "Solid Tyre (Boggie Wheel BMP) Total Qty-1295Kgs 1 LOT As Applicable / As Applicable Salvage Disposal Point (SDP), J",
+    "Plastic Scrap Total Qty-2500Kgs 1 LOT As Applicable / As Applicable Salvage Disposal Point (SDP), Jaisalmer. State",
+    "Boot DMS O/S Scrap Total Qty-3000Kgs 1 LOT As Applicable / As Applicable Salvage Disposal Point (SDP), Jaisalmer. S"
+   ],
+   "lot_count": 29,
+   "insp": "23-12-2026",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -7135,10 +7139,14 @@
    "general": "No",
    "rvsf": "Yes",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "lots": [
+    "Maruty Gypsy Hard Top 413W MPFI Qty-1 Veh BA No-09B 101511P Eng No-G13BBN553876 Chassis No-MA5EGF41S00243171 1 LOT",
+    "Maruty Gypsy Hard Top 413W MPFI Qty-1 Veh BA No-08B 100600H Eng No-G13BBN440103 Chassis No-MA5EGF41500240886G8 1 LO",
+    "Maruty Gypsy Soft Top 413W MPFI Qty-1 Veh BA No-04B 087496M Eng No-G13BBN579952 Chassis No-MG-71-IN223132 1 LOT As"
+   ],
+   "lot_count": 49,
+   "insp": "23-12-2026",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -8164,10 +8172,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "lots": [
+    "Transformer 300 KVA ETS OFM No.: 3590, 3591 Date of Installation at OFM: 01.09.1996 2 NO As Applicable / 18% Backsi",
+    "1000 KVA Transformer OFM No.: 963, 964 Date of Installation at OFM: 01.12.1943 2 NO As Applicable / 18% SS/3, ORDNA"
+   ],
+   "lot_count": 3,
+   "insp": "17-12-2026",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -8571,7 +8582,7 @@
    ],
    "lot_count": 2,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -8595,7 +8606,7 @@
    ],
    "lot_count": 1,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -8667,7 +8678,7 @@
    ],
    "lot_count": 1,
    "insp": "23-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -8735,7 +8746,7 @@
    ],
    "lot_count": 1,
    "insp": "24-12-2026",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -10007,7 +10018,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -10361,7 +10372,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -17949,7 +17960,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -20239,7 +20250,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -20899,7 +20910,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -23407,7 +23418,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -23429,7 +23440,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -23627,7 +23638,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -23979,7 +23990,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -27362,7 +27373,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -27604,7 +27615,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -27648,7 +27659,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -31564,7 +31575,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -32048,7 +32059,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -32070,7 +32081,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -32092,7 +32103,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -32114,7 +32125,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -32136,7 +32147,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -32158,7 +32169,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -33440,7 +33451,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -33462,7 +33473,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -33484,7 +33495,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -33640,7 +33651,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -34784,7 +34795,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -36216,7 +36227,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -36238,7 +36249,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -36260,7 +36271,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -36920,7 +36931,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -37514,7 +37525,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -38997,7 +39008,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -40581,7 +40592,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -40603,7 +40614,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -40625,7 +40636,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -41131,7 +41142,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -41427,7 +41438,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -41867,7 +41878,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -44432,7 +44443,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -46720,7 +46731,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -48584,7 +48595,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -49314,7 +49325,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -50282,7 +50293,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -50304,7 +50315,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -52814,7 +52825,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Defence",
    "du": false
   },
   {
@@ -52858,7 +52869,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -54190,7 +54201,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Police / Suraksha",
+   "cat": "Customs",
    "du": false
   },
   {
@@ -56533,7 +56544,7 @@
    "lots": [],
    "lot_count": 0,
    "insp": "",
-   "cat": "Annya Vibhag / Company",
+   "cat": "Defence",
    "du": false
   },
   {

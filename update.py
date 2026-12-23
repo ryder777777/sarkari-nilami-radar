@@ -86,8 +86,13 @@ def classify(principal, full_text):
                             "RSRTC", "GSRTC", "KSRTC", "BMTC", "BEST",
                             "STATE TRANSPORT", "BUS DEPOT"]):
         return "Roadways / Transport"
-    if any(k in t for k in ["POLICE", "EXCISE", "CUSTOMS", "NARCOTICS", "NCB",
-                            "CRPF", "BSF", "ITBP", "ARMY", "DEFENCE", "COURT",
+    if "CUSTOMS" in t:
+        return "Customs"
+    if any(k in t for k in ["DEFENCE", "DRDO", "ORDNANCE", "MILITARY", "ARMY",
+                            "NAVY", "AIR FORCE", "DEFENSE"]):
+        return "Defence"
+    if any(k in t for k in ["POLICE", "EXCISE", "NARCOTICS", "NCB",
+                            "CRPF", "BSF", "ITBP", "COURT",
                             "JAIL", "HOME GUARD"]):
         return "Police / Suraksha"
     if any(k in t for k in ["POWER", "ELECTRIC", "VIDYUT", "NTPC", "NHPC", "GRID",
@@ -121,7 +126,7 @@ def disp_dt(s):
     return dt.strftime("%d-%m-%Y %H:%M")
 
 
-PRIORITY_CATS = {"Police / Suraksha", "BSNL / Telecom", "Roadways / Transport", "Bijli / Energy"}
+PRIORITY_CATS = {"Police / Suraksha", "BSNL / Telecom", "Roadways / Transport", "Bijli / Energy", "Customs", "Defence"}
 LOT_URL = "https://www.mstcindia.co.in/TenderEntry/Lot_Item_Details_AucID.aspx?ARID={}"
 
 
@@ -340,12 +345,19 @@ def main():
     for a in auctions:
         by_cat.setdefault(a["cat"], []).append(a)
 
+    extra_sections = ""
+    if by_cat.get("Customs"):
+        extra_sections += section("🛃 CUSTOMS (first 5):", by_cat["Customs"], 5) + "\n\n"
+    if by_cat.get("Defence"):
+        extra_sections += section("🎖️ DEFENCE (first 5):", by_cat["Defence"], 5) + "\n\n"
+
     post = f"""🚨 Today's Government Auctions — {now:%d %b %Y}
 
 Old material from Police, Power, Roadways, BSNL and other departments is being auctioned. Today's fresh list:
 
 📊 Total open/upcoming auctions: {total} (20 offices)
 📍 Delhi / Uttarakhand: {len(delhi_uk)}
+🛃 Customs: {len(by_cat.get("Customs", []))} | 🎖️ Defence: {len(by_cat.get("Defence", []))}
 ⏰ Closing in the next 48 hours: {len(next48)}
 📅 Closing today: {len(today_close)}
 
@@ -362,6 +374,8 @@ Search your city auctions on the page by typing your city name — the soonest-c
 {section("🚌 ROADWAYS / TRANSPORT (first 5):", by_cat.get("Roadways / Transport", []), 5)}
 
 {section("⚡ POWER / ENERGY (first 5):", by_cat.get("Bijli / Energy", []), 5)}
+
+{extra_sections}
 
 👉 Search the full list on the page (by state, department, city): {PAGE_URL}
 

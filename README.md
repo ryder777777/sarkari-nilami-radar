@@ -9,7 +9,7 @@ Mirror (GitHub Pages): https://ryder777777.github.io/sarkari-nilami-radar/
 ## Kya banaya
 
 - **2,545 nilamiyan** abhi khuli ya aane wali hain (23 Dec 2026 ko MSTC se li gayi list; roz badalti hai), jinme **111 Delhi/Uttarakhand** ki sheher/vibhag naam se mili hain.
-- State (20 MSTC offices), vibhag (Police, Bijli, Roadways, BSNL/Telecom, Railway, Annya) aur sheher se khoj sakte hain, aur har card se seedha apne WhatsApp par enquiry bhej sakte hain.
+- State (20 MSTC offices), vibhag (Police, Bijli, Roadways, BSNL/Telecom, Railway, Customs, Defence, Annya) aur sheher se khoj sakte hain, aur har card se seedha apne WhatsApp par enquiry bhej sakte hain.
 - Delhi/UK ki saari + agle 48 ghanton me band hone wali priority nilamiyon par **maal ke kuch lot, kul lot gintee aur inspection aakhiri tareekh** bhi dikhti hai (roz update.py MSTC lot-detail se laata hai).
 - Chhoti suvidhaein: “Sirf abhi khuli hain / Sirf Delhi-UK / 48 ghante me band” quick-filter, list ka kram (tareekh/sheher/vibhag), card par saaf badge (Aaj band / Kal band / Tareekh nikal gayi), “Sab saaf karo” button, upar wale hisaab par click karke wahi list, aur naye dealer ke liye “Kaise boli lagayein” ke 4 step + aam sawal-jawab (EMD, catalogue, inspection kya hai).
 - Roz ki WhatsApp post apne aap ban jaati hai: `aaj-ki-post.txt`
@@ -58,6 +58,9 @@ Page free hai — ye bheed laane ke liye hai. Paisa page se nahi, **alert aur ma
 ### Kamai ke 2 raste
 1. **Paid alert — ₹300/mahina:** apne sheher ki roz subah personal list + band hone se pehle reminder + catalogue madad. Hisaab: 10 paid = ₹3,000, 100 paid = ₹30,000/mahina. Ye target hai, guarantee nahi — pehle 1-2 mahine ₹0 bhi ho sakta hai.
 2. **Service package (page par live):** Catalogue Help ₹499, Registration Help ₹999, Full Bid Help ₹1,999. **Bharose ka nियम:** pehle number bhejkar confirm (help mumkin hai ya nahi), payment uske baad UPI se; technical problem se madad na mile to service fee refund. Ye paid alert se pehle aata hai.
+
+### Model 1 ki shuruaat: "Sab Sarkari Nilami, Ek Page" (23 Dec 2026 se)
+America me GovAuctions/BidProwl jaisi sites 60 platforms ki nilamiyan ek search me jodti hain. India me usi model ka pehla step live hai: MSTC ke andar **Customs aur Defence** ki nilamiyan ab alag category, alag filter button ("Customs/Defence only") aur roz ki post me alag section ke saath dikhti hain (pehle ye Police/Annya me ghuli hui thin). Sach ye hai: Customs/Defence/PSU zyadatar MSTC ke through hi bechte hain, isliye ye coverage asal hai — lekin "har portal alag se" wala hissa abhi baaki hai. CPPP (central tender portal) aur IREPS (railway) ka search captcha/session se band nikla, isliye unka adapter tabhi judenga jab bina-captcha wala rasta confirm hoga; tab tak koi jhootha "saare sources live" wala dawa nahi chalega. Khatarnak paso me agla target: CPPP adapter, phir bank property (Model 2).
 
 ### Saboot aur sach
 - **Saboot:** Romania me ek akela aadmi sarkari tender ka data saaf karke [lagbhag €5,000 mahina](https://indie.md/journeys/mihai-datadriven/) kamata hai. Par woh engineer hai, pehla customer 2 mahine baad mila, aur yahan tak pahunchne me lagbhag 3 saal lage.
