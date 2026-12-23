@@ -33,7 +33,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 IST = timezone(timedelta(hours=5, minutes=30))
 
-PAGE_URL = "https://ryder777777.github.io/sarkari-nilami-radar/"
+PAGE_URL = "https://sarkari-nilami-radar.onrender.com/"
 MSTC_PAGE = "https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx"
 API = "https://www.mstcindia.co.in/mstcwebservice/Service.svc/getScrollMsg/{}"
 

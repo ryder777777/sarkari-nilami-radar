@@ -2,7 +2,8 @@
 
 Police, bijli vibhag, roadways aur BSNL apna purana maal MSTC ki website par nilam karte hain. Wahan list 20 alag offices me bikhri padi hai. Yeh repo use ek Hindi page me jod deta hai.
 
-**Live page (GitHub Pages):** https://ryder777777.github.io/sarkari-nilami-radar/
+**Live page (Render):** https://sarkari-nilami-radar.onrender.com/
+Mirror (GitHub Pages): https://ryder777777.github.io/sarkari-nilami-radar/
 
 ## Kya banaya
 
