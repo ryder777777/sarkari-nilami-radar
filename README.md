@@ -26,7 +26,11 @@ MSTC ki [copyright policy](https://www.mstcindia.co.in/content/Policy.aspx?h=cop
 
 ## Roz apne aap update kaise hota hai
 
-GitHub Action (`.github/workflows/update.yml`) har roz `update.py` chalata hai aur badli hui files repo me commit kar deta hai — laptop ki zaroorat nahi, sirf phone se bhi sab chalega. Chaahto to GitHub par repo ke **Actions** tab se "Run workflow" dabakar kabhi bhi manually bhi update kar sakte ho.
+GitHub Action (`.github/workflows/update.yml`) har roz `update.py` chalata hai aur badli hui files repo me commit kar deta hai — laptop ki zaroorat nahi, sirf phone se bhi sab chalega. Commit hote hi **Render** (main site) aur **GitHub Pages** (mirror) dono apne aap naya deploy kar dete hain. Chaahto to GitHub par repo ke **Actions** tab se "Run workflow" dabakar kabhi bhi manually bhi update kar sakte ho.
+
+Deploy setup:
+- Render: Static Site `sarkari-nilami-radar` — https://sarkari-nilami-radar.onrender.com (repo `main` branch, publish path `.`, build command khali, auto-deploy ON)
+- Render dashboard: https://dashboard.render.com/static/srv-dclst1u1egvs73d60bvg
 
 Manually chalane ke liye (kabhi laptop ho to):
 
@@ -56,8 +60,8 @@ Sirf Python ki standard library chahiye, kuch install nahi karna padta.
 
 ## Agla kadam
 
-1. **Main (setup):** Page free me online daalne aur roz apne aap update hone ka setup — **ho gaya** ✅ (GitHub Pages + GitHub Action).
-2. **Aap:** Ek free WhatsApp channel banayenge, phir channel ka link kabaadi aur scrap dealer groups me daalenge. (Hosting account ki zaroorat page ke liye nahi padi — GitHub Pages free hai.)
+1. **Main (setup):** Page free me online daalne aur roz apne aap update hone ka setup — **ho gaya** ✅ (Render par live + GitHub Pages mirror + roz wala GitHub Action).
+2. **Aap:** Ek free WhatsApp channel banayenge, phir channel ka link kabaadi aur scrap dealer groups me daalenge. (Main link Render wala https://sarkari-nilami-radar.onrender.com hi har jagah use karo.)
 3. **Test:** Pehle 100 log free me jodiye. Jab log roz dekhne lagein, tab ₹300 maangiye. 100 log bhi na judein, to idea badal denge.
 
 ## Source
