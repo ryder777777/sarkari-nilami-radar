@@ -2,79 +2,73 @@
 
 Old material from Police, Power, Roadways, BSNL and other departments is being auctioned. Today's fresh list:
 
-📊 Total open/upcoming auctions: 2456 (20 offices)
-📍 Delhi / Uttarakhand: 101
-🛃 Customs: 26 | 🎖️ Defence: 32
-⏰ Closing in the next 48 hours: 383
-📅 Closing today: 378
+📊 Total open/upcoming auctions: 2621 (20 offices)
+📍 Delhi / Uttarakhand: 103
+🛃 Customs: 26 | 🎖️ Defence: 38
+⏰ Closing in the next 48 hours: 344
+📅 Closing today: 340
 
 Search your city auctions on the page by typing your city name — the soonest-closing ones are on top.
 
 ⏰ CLOSING SOONEST (first 15):
-• DISTRICT FOREST OFFICER,THIRUVARUR (Near Collectorate Camp Office)
-  Closes: 24-12-2026 12:00 | Southern Region (Chennai, Tamil Nadu) [SRO]
-  Auction: MSTC/SRO/DISTRICT FOREST OFFICER,THIRUVARUR/38/Near Collectorate Camp Office/26-27/46965
-• GOVERNMENT TIMBER DEPOT KUPPADY (KUPPADY)
-  Closes: 24-12-2026 12:00 | Kerala [TVC]
-  Auction: MSTC/TVC/GOVERNMENT TIMBER DEPOT KUPPADY/24/KUPPADY/26-27/48517
-• ARCELORMITTAL NIPPON STEEL INDIA PRIVATE LIMITED (KIRANDUL)
-  Closes: 24-12-2026 13:00 | Odisha [BBR]
-  Auction: MSTC/BBR/ARCELORMITTAL NIPPON STEEL INDIA PRIVATE LIMITED/1/KIRANDUL/26-27/50695
-• DIRECTORATE OF GEOLOGY AND MINING MP (BHOPAL)
-  Closes: 24-12-2026 13:00 | Madhya Pradesh [BPL]
-  Auction: MSTC/BPL/DIRECTORATE OF GEOLOGY AND MINING MP/57/BHOPAL/26-27/50793
-• DEPARTMENT OF MINES & GEOLOGY (4)
-  Closes: 24-12-2026 13:00 | Telangana [HYD]
-  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Nalgonda/4/26-27/41712
-• DEPARTMENT OF MINES & GEOLOGY (3)
-  Closes: 24-12-2026 13:00 | Telangana [HYD]
-  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Peddapalli/3/26-27/41715
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./192/Meerut/26-27/50353
-  Material: ST Pole Scrap
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./193/Meerut/26-27/50354
-  Material: Steel GI/GS Wire Scrap/Earth Wire Scrap
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./194/Meerut/26-27/50355
-  Material: Aluminium Cable (Armoured) Scrap
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./195/Meerut/26-27/50356
-  Material: a. KWH ELECT. METER WITHOUT PLASTIC BOX (E-Waste)
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./196/Meerut/26-27/50357
-  Material: 11 KV CT-PT DAMAGED Scrap
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./197/Meerut/26-27/50358
-  Material: Spot Billing Machine (Damage) Scrap
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./198/Meerut/26-27/50359
-  Material: CONTROL PANNEL DOUBLE T/F OLD & DAMEGED SCRAP
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./199/Meerut/26-27/50360
-  Material: Aluminium T/Fs. Coil (Unburnt) Scrap
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./200/Meerut/26-27/50361
-  Material: BRASS SCRAP
+• BHAKHRA BEAS MANAGEMENT BOARD (Main Store, BBMB (PW), Near Pong Power House)
+  Closes: 24-12-2026 15:00 | Chandigarh / Punjab / Haryana / HP / J&K [CDG]
+  Auction: MSTC/CDG/BHAKHRA BEAS MANAGEMENT BOARD /3/Main Store, BBMB (PW), Near Pong Power House/26-27/46612
+  Material: COPPER WIRE SCRAP WITH INSULATION Qty: 240 KG Location: Main Store PPH BBMB(PW) Sansarpur 
+• HPCL MITTAL ENERGY LIMITED (Bathinda)
+  Closes: 24-12-2026 15:00 | Chandigarh / Punjab / Haryana / HP / J&K [CDG]
+  Auction: MSTC/CDG/HPCL MITTAL ENERGY LIMITED/74/Bathinda/26-27/47735
+  Material: PP POWDER PETCHEM SAP Code:- 4000001187 HSN Code:- 39029000 Estimated QTY(±20%):- 100 MT A
+• Depot Manager Punbus (Ferozpur)
+  Closes: 24-12-2026 15:00 | Chandigarh / Punjab / Haryana / HP / J&K [CDG]
+  Auction: MSTC/CDG/Depot Manager Punbus/1/Ferozpur/26-27/50142
+• CENTRAL INSTITUTE OF TOOL DESIGN (HYDERABAD)
+  Closes: 24-12-2026 15:00 | Telangana [HYD]
+  Auction: MSTC/HYD/CENTRAL INSTITUTE OF TOOL DESIGN/9/HYDERABAD/26-27/48182
+• BSNL , NIZAMABAD (Opp. to Nirmala Hyruday High School)
+  Closes: 24-12-2026 15:00 | Telangana [HYD]
+  Auction: MSTC/HYD/BSNL , NIZAMABAD/12/Opp. to Nirmala Hyruday High School/26-27/48295
+  Material: Scrapped UG PIJF Copper cables available at Nirmal TE of Adilabad OA Scrapped UG PIJF Copp
+• BSNL , NIZAMABAD (Opp. to Nirmala Hyruday High School)
+  Closes: 24-12-2026 15:00 | Telangana [HYD]
+  Auction: MSTC/HYD/BSNL , NIZAMABAD/13/Opp. to Nirmala Hyruday High School/26-27/48312
+  Material: Scrapped Battery sets available at Bhainsa Grs of Adilabad OA 1 LOT As Applicable / 18% As
+• BSNL , NIZAMABAD (Opp. to Nirmala Hyruday High School)
+  Closes: 24-12-2026 15:00 | Telangana [HYD]
+  Auction: MSTC/HYD/BSNL , NIZAMABAD/14/Opp. to Nirmala Hyruday High School/26-27/49161
+  Material: Scrapped UG PIJF Copper cables Ducted/Buried/Recovered Scrapped UG PIJF Copper cables(Duct
+• NATIONAL INVESTIGATION AGENCY (MADHAPUR)
+  Closes: 24-12-2026 15:00 | Telangana [HYD]
+  Auction: MSTC/HYD/NATIONAL INVESTIGATION AGENCY/6/MADHAPUR/26-27/49362
+• LIFE INSURANCE CORPORATION OF INDIA (BEHIND INDIRA PARK,HYD)
+  Closes: 24-12-2026 15:00 | Telangana [HYD]
+  Auction: MSTC/HYD/LIFE INSURANCE CORPORATION OF INDIA/4/BEHIND INDIRA PARK,HYD/26-27/49390
+• DEPUTY DIRECTOR AGRICULTURE JHANSI (CIVIL LINES, JHANSI)
+  Closes: 24-12-2026 15:00 | Uttar Pradesh [LKO]
+  Auction: MSTC/LKO/DEPUTY DIRECTOR AGRICULTURE JHANSI/2/CIVIL LINES, JHANSI/26-27/50311
+• Oil Industry Safety Directorate (8th Floor, OIDB Bhawan)
+  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Oil Industry Safety Directorate/1/8th Floor, OIDB Bhawan/26-27/41385
+• Central Board of Secondary Education (1st and 2nd Floor, C1 Building, Tower - A, Gurugram Technolo)
+  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Central Board of Secondary Education/1/1st and 2nd Floor, C1 Building, Tower - A, Gurugram Technolo/26-27/48385
+• Directorate General Fire Service Civil Defence Home Guards (FRO R K PURAM)
+  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Directorate General Fire Service Civil Defence Home Guards/1/FRO R K PURAM/26-27/48519
+  Material: Condemned furniture items Items, As Per Lot Annexure Condemned furniture Items on as is wh
+• DELHI POLICE WEST DISTRICT (JANAKPURI)
+  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/DELHI POLICE WEST DISTRICT/4/JANAKPURI/26-27/48778
+  Material: 05 Nos Seized and Confiscated ELVs Police Impounded Vehicles As Per Lot Annexure 05 Nos of
+• Central Board of Secondary Education (Patparganj)
+  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Central Board of Secondary Education/2/Patparganj /26-27/49128
 
 📍 DELHI / UTTARAKHAND (first 15):
 • DELHI POLICE WEST DISTRICT (JANAKPURI)
   Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/DELHI POLICE WEST DISTRICT/4/JANAKPURI/26-27/48778
   Material: 05 Nos Seized and Confiscated ELVs Police Impounded Vehicles As Per Lot Annexure 05 Nos of
-• DHL EXPRESS (INDIA) PRIVATE LIMITED (DELHI)
-  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/DHL EXPRESS (INDIA) PRIVATE LIMITED/7/DELHI/26-27/49317
-  Material: Miscellaneous Items & other Items, Click Here For Detailed Sale List. PENDANT WITH STONE- 
 • UTTAR PRADESH POWER TRANSMISSION CORPORATION LIMITED (DELHI SAHARANPUR ROAD)
   Closes: 24-12-2026 15:30 | Uttar Pradesh [LKO]
   Auction: MSTC/LKO/UTTAR PRADESH POWER TRANSMISSION CORPORATION LIMITED/18/DELHI SAHARANPUR ROAD/26-27/48153
@@ -127,6 +121,10 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Closes: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/SENIOR SUPERINTENDENT OF POLICE PAURI/2/PAURI GARHWAL/26-27/48724
   Material: ELV, Old, Used, Waste & Scrap Vehicle TATA INDIGO, Reg No-UK07GA0803 ELV, Old, Used, Waste
+• COMMANDANT 55 BN SSB PITHORAGARH (UK) (Pithoragarh)
+  Closes: 24-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/COMMANDANT 55 BN SSB PITHORAGARH (UK)/3/Pithoragarh/26-27/49737
+  Material: e-Waste Scrap Items, As Per Lot Annexure. e-Waste Scrap Items As Per Lot Annexure. CLICK F
 
 🚔 POLICE / SECURITY (first 5):
 • DELHI POLICE WEST DISTRICT (JANAKPURI)
@@ -195,26 +193,26 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Material: SCRAP DIESEL BUS UAV-9178 Date of Commission: 1988 UAJ-9749 Date of Commission: 1985 URN-0
 
 ⚡ POWER / ENERGY (first 5):
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./192/Meerut/26-27/50353
-  Material: ST Pole Scrap
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./193/Meerut/26-27/50354
-  Material: Steel GI/GS Wire Scrap/Earth Wire Scrap
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./194/Meerut/26-27/50355
-  Material: Aluminium Cable (Armoured) Scrap
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./195/Meerut/26-27/50356
-  Material: a. KWH ELECT. METER WITHOUT PLASTIC BOX (E-Waste)
-• Paschimanchal Vidyut Vitran Nigam Ltd. (Meerut)
-  Closes: 24-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Paschimanchal Vidyut Vitran Nigam Ltd./196/Meerut/26-27/50357
-  Material: 11 KV CT-PT DAMAGED Scrap
+• BHAKHRA BEAS MANAGEMENT BOARD (Main Store, BBMB (PW), Near Pong Power House)
+  Closes: 24-12-2026 15:00 | Chandigarh / Punjab / Haryana / HP / J&K [CDG]
+  Auction: MSTC/CDG/BHAKHRA BEAS MANAGEMENT BOARD /3/Main Store, BBMB (PW), Near Pong Power House/26-27/46612
+  Material: COPPER WIRE SCRAP WITH INSULATION Qty: 240 KG Location: Main Store PPH BBMB(PW) Sansarpur 
+• HPCL MITTAL ENERGY LIMITED (Bathinda)
+  Closes: 24-12-2026 15:00 | Chandigarh / Punjab / Haryana / HP / J&K [CDG]
+  Auction: MSTC/CDG/HPCL MITTAL ENERGY LIMITED/74/Bathinda/26-27/47735
+  Material: PP POWDER PETCHEM SAP Code:- 4000001187 HSN Code:- 39029000 Estimated QTY(±20%):- 100 MT A
+• National Institute of Solar Energy (Gurugram-Faridabad Road)
+  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/National Institute of Solar Energy/3/Gurugram-Faridabad Road/26-27/49341
+  Material: Misc & e-Waste Scrap Items, As Per Lot Annexure CLICK FOR ANNEXURE. CLICK FOR PHOTOS. 1 LO
+• NTPC SAIL POWER COMPANY LIMITED (Bhikaji cama Place)
+  Closes: 24-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/NTPC SAIL POWER COMPANY LIMITED/4/Bhikaji cama Place /26-27/50482
+  Material: Old, Used & Scrap Miscellaneous, As Per Annexure. Old, Used & Scrap Miscellaneous Items on
+• ASSAM POWER DISTRIBUTION COMPANY LIMITED (PANTAN BAZAR)
+  Closes: 24-12-2026 15:30 | North East (Assam aadi) [GHY]
+  Auction: MSTC/GHY/ASSAM POWER DISTRIBUTION COMPANY LIMITED/1/PANTAN BAZAR/26-27/46280
+  Material: End Of Life Vehicles 89 NOS OF CONDEMNED VEHICLES DETAILS
 
 🛃 CUSTOMS (first 5):
 • Assistant Commissioner Customs Division Guwahati (Guwahati)
