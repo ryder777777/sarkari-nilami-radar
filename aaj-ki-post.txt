@@ -1,42 +1,62 @@
-🚨 Today's Government Auctions — 25 Dec 2026
+🚨 Today's Government Auctions — 26 Dec 2026
 
 Old material from Police, Power, Roadways, BSNL and other departments is being auctioned. Today's fresh list:
 
-📊 Total open/upcoming auctions: 2564 (20 offices)
+📊 Total open/upcoming auctions: 2570 (20 offices)
 📍 Delhi / Uttarakhand: 92
-🛃 Customs: 23 | 🎖️ Defence: 34
-⏰ Closing in the next 48 hours: 8
-📅 Closing today: 4
+🛃 Customs: 22 | 🎖️ Defence: 34
+⏰ Closing in the next 48 hours: 37
+📅 Closing today: 3
 
 Search your city auctions on the page by typing your city name — the soonest-closing ones are on top.
 
 ⏰ CLOSING SOONEST (first 15):
-• EMPLOYEES PROVIDENT FUND ORGANISATION NOIDA (SECTOR 24)
-  Closes: 25-12-2026 15:30 | Uttar Pradesh [LKO]
-  Auction: MSTC/LKO/EMPLOYEES PROVIDENT FUND ORGANISATION NOIDA/1/SECTOR 24/26-27/48963
-• HSIIDC Limited (HARYANA)
-  Closes: 25-12-2026 16:00 | Chandigarh / Punjab / Haryana / HP / J&K [CDG]
-  Auction: MSTC/CDG/HSIIDC Limited/99/HARYANA/26-27/51875
-• COMMISSIONER OF CUSTOMS (P) PATNA (Patna)
-  Closes: 25-12-2026 16:00 | Bihar [PTN]
-  Auction: MSTC/PTN/COMMISSIONER OF CUSTOMS (P) PATNA/35/Patna/26-27/49984
-  Material: One lot of Misc goods One lot of Misc. goods CLICK HERE FOR ITEMS DETAILS Location:- Custo
-• KONE ELEVATOR INDIA PRIVATE LIMITED (Chakala, Andheri East,)
-  Closes: 25-12-2026 16:30 | Southern Region (Chennai, Tamil Nadu) [SRO]
-  Auction: MSTC/SRO/KONE ELEVATOR INDIA PRIVATE LIMITED/11/Chakala, Andheri East,/26-27/51632
 • HPGCL RGTPP KHEDAR HISAR (KHEDAR BARWALA)
   Closes: 26-12-2026 16:00 | Chandigarh / Punjab / Haryana / HP / J&K [CDG]
   Auction: MSTC/CDG/HPGCL RGTPP KHEDAR HISAR/3/KHEDAR BARWALA/26-27/50969
-• NORTH BIHAR POWER DISTRIBUTION COMPANY LIMITED (SAMASTIPUR)
-  Closes: 26-12-2026 17:00 | Bihar [PTN]
-  Auction: MSTC/PTN/NORTH BIHAR POWER DISTRIBUTION COMPANY LIMITED/1/SAMASTIPUR/26-27/45675
-  Material: Burnt and Defective Distribution Transformer (Aluminium wound) 16 KVA, Qty- 32 Nos 25 KVA,
 • IOCL - Barauni Refinery (Begusarai)
   Closes: 26-12-2026 17:00 | Bihar [PTN]
   Auction: MSTC/PTN/IOCL - Barauni Refinery/32/Begusarai/26-27/48920
 • IOCL - Barauni Refinery (Begusarai)
   Closes: 26-12-2026 17:00 | Bihar [PTN]
   Auction: MSTC/PTN/IOCL - Barauni Refinery/33/Begusarai/26-27/48926
+• O (1)
+  Closes: 27-12-2026 16:00 | Eastern Region (Kolkata, West Bengal) [ERO]
+  Auction: MSTC/ERO/O/o Deputy Chief Labour Commissioner Central Asansol/1/Kanyapur Asansol/26-27/43518
+• Department of Mines and Geology (DMG) Rajasthan (1)
+  Closes: 28-12-2026 12:00 | Rajasthan [JPR]
+  Auction: MSTC/JPR/Department of Mines and Geology (DMG) Rajasthan/ME BIJOLIYA/1/26-27/48241
+• Department of Mines and Geology (DMG) Rajasthan (18)
+  Closes: 28-12-2026 12:00 | Rajasthan [JPR]
+  Auction: MSTC/JPR/Department of Mines and Geology (DMG) Rajasthan/AME NIMBAHERA/18/26-27/49079
+• Department of Mines and Geology (DMG) Rajasthan (3)
+  Closes: 28-12-2026 12:00 | Rajasthan [JPR]
+  Auction: MSTC/JPR/Department of Mines and Geology (DMG) Rajasthan/AME Jhalawar/3/26-27/51714
+• DISTRICT FOREST OFFICER,THIRUVARUR (Near Collectorate Camp Office)
+  Closes: 28-12-2026 12:00 | Southern Region (Chennai, Tamil Nadu) [SRO]
+  Auction: MSTC/SRO/DISTRICT FOREST OFFICER,THIRUVARUR/41/Near Collectorate Camp Office/26-27/46970
+• DISTRICT FOREST OFFICER,THIRUVARUR (Near Collectorate Camp Office)
+  Closes: 28-12-2026 12:00 | Southern Region (Chennai, Tamil Nadu) [SRO]
+  Auction: MSTC/SRO/DISTRICT FOREST OFFICER,THIRUVARUR/42/Near Collectorate Camp Office/26-27/46971
+• GOVERMENT TIMBER DEPOT (NEAR RAILWAY STATION)
+  Closes: 28-12-2026 12:00 | Kerala [TVC]
+  Auction: MSTC/TVC/GOVERMENT TIMBER DEPOT/16/NEAR RAILWAY STATION/26-27/49575
+• GOVERNMENT TIMBER DEPOT ARYANKAVU (ARYANKAVU)
+  Closes: 28-12-2026 12:00 | Kerala [TVC]
+  Auction: MSTC/TVC/GOVERNMENT TIMBER DEPOT ARYANKAVU/16/ARYANKAVU/26-27/51530
+• DEPARTMENT OF MINES & GEOLOGY (5)
+  Closes: 28-12-2026 13:00 | Telangana [HYD]
+  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Nalgonda/5/26-27/41713
+• DEPARTMENT OF MINES & GEOLOGY (1)
+  Closes: 28-12-2026 13:00 | Telangana [HYD]
+  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Wanaparthy/1/26-27/41719
+• Department of Mines and Geology (DMG) Rajasthan (2)
+  Closes: 28-12-2026 13:00 | Rajasthan [JPR]
+  Auction: MSTC/JPR/Department of Mines and Geology (DMG) Rajasthan/ME BIJOLIYA/2/26-27/48245
+• Kanpur Electricity Supply Company Limited (Electricity House, Parade)
+  Closes: 28-12-2026 13:00 | Uttar Pradesh [LKO]
+  Auction: MSTC/LKO/Kanpur Electricity Supply Company Limited/7/Electricity House, Parade/26-27/48401
+  Material: Copper Wound Distribution Transformers Scrap
 
 📍 DELHI / UTTARAKHAND (first 15):
 • DELHI POLICE (Near Jantar Mantar, PS Parliament Street)
@@ -108,6 +128,7 @@ Search your city auctions on the page by typing your city name — the soonest-c
 • NARCOTICS CONTROL BUREAU, AHMEDABAD ZONAL UNIT (AHMEDABAD)
   Closes: 28-12-2026 13:00 | Gujarat [VAD]
   Auction: MSTC/VAD/NARCOTICS CONTROL BUREAU, AHMEDABAD ZONAL UNIT/5/AHMEDABAD/26-27/49235
+  Material: Hero Honda Splendor REG NO: GJ-01-GA-8417 Date of purchase : May 2009 PRE-BID EMD: Rs.2000
 • COMMANDENT 203 SAF BN (CRPF CAMP, TILLAIYA ROAD BARAHI)
   Closes: 28-12-2026 16:00 | Jharkhand [RNC]
   Auction: MSTC/RNC/COMMANDENT 203 SAF BN/8/CRPF CAMP, TILLAIYA ROAD BARAHI/26-27/44547
@@ -154,28 +175,27 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Auction: MSTC/LKO/UPSRTC/269/LUCKNOW/26-27/49610
 
 ⚡ POWER / ENERGY (first 5):
-• NORTH BIHAR POWER DISTRIBUTION COMPANY LIMITED (SAMASTIPUR)
-  Closes: 26-12-2026 17:00 | Bihar [PTN]
-  Auction: MSTC/PTN/NORTH BIHAR POWER DISTRIBUTION COMPANY LIMITED/1/SAMASTIPUR/26-27/45675
-  Material: Burnt and Defective Distribution Transformer (Aluminium wound) 16 KVA, Qty- 32 Nos 25 KVA,
 • Kanpur Electricity Supply Company Limited (Electricity House, Parade)
   Closes: 28-12-2026 13:00 | Uttar Pradesh [LKO]
   Auction: MSTC/LKO/Kanpur Electricity Supply Company Limited/7/Electricity House, Parade/26-27/48401
+  Material: Copper Wound Distribution Transformers Scrap
 • Power Grid Corporation of India Limited (Secunderabad)
   Closes: 28-12-2026 14:00 | Telangana [HYD]
   Auction: MSTC/HYD/Power Grid Corporation of India Limited/20/Secunderabad/26-27/50182
+  Material: 50 MVAR BHEL Make, 400KV ,3Ph Reactor (excluding insulating Oil, excluding Bushings), Alon
 • POWERGRID SOUTHERN INTERCONNECTOR TRANSMISSION SYSTEM LIMITED (TUNGAPADU, PALNADU DIST)
   Closes: 28-12-2026 14:00 | Telangana [HYD]
   Auction: MSTC/HYD/POWERGRID SOUTHERN INTERCONNECTOR TRANSMISSION SYSTEM LIMITED/2/TUNGAPADU, PALNADU DIST/26-27/50263
+  Material: Scrap - ACSR Conductor bits LOCATION: 765/400 KV CHILAKALURIPETA SUB STATION CONTACT: Shri
 • GUJARAT STATE ELECTRICITY CORPORATION LIMITED (KADANA HEP)
   Closes: 28-12-2026 14:00 | Gujarat [VAD]
   Auction: MSTC/VAD/GUJARAT STATE ELECTRICITY CORPORATION LIMITED/1/KADANA HEP/26-27/50521
+  Material: TATA Fire Tanker GJ-01-V-4759 1.Vehicle Registration Number : GJ-01-V-4759 2. Vehicle Make
+• HPCL MITTAL ENERGY LIMITED (Bathinda)
+  Closes: 28-12-2026 15:00 | Chandigarh / Punjab / Haryana / HP / J&K [CDG]
+  Auction: MSTC/CDG/HPCL MITTAL ENERGY LIMITED/76/Bathinda/26-27/49331
 
 🛃 CUSTOMS (first 5):
-• COMMISSIONER OF CUSTOMS (P) PATNA (Patna)
-  Closes: 25-12-2026 16:00 | Bihar [PTN]
-  Auction: MSTC/PTN/COMMISSIONER OF CUSTOMS (P) PATNA/35/Patna/26-27/49984
-  Material: One lot of Misc goods One lot of Misc. goods CLICK HERE FOR ITEMS DETAILS Location:- Custo
 • OFFICE OF THE COMMISSIONER OF CUSTOMS INLAND CONTAINER DEPOT (Main Pataudi)
   Closes: 28-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/OFFICE OF THE COMMISSIONER OF CUSTOMS INLAND CONTAINER DEPOT/3/Main Pataudi/26-27/50010
@@ -188,6 +208,9 @@ Search your city auctions on the page by typing your city name — the soonest-c
 • JAWAHARLAL NEHRU CUSTOMS HOUSE (RAIGAD)
   Closes: 29-12-2026 16:00 | Western Region (Mumbai, Maharashtra) [WRO]
   Auction: MSTC/WRO/JAWAHARLAL NEHRU CUSTOMS HOUSE/10/RAIGAD/26-27/47319
+• Commissioner of Customs Mundra, GOI (Mundra)
+  Closes: 29-12-2026 17:00 | Gujarat [VAD]
+  Auction: MSTC/VAD/Commissioner of Customs Mundra, GOI/61/Mundra/26-27/51393
 
 🎖️ DEFENCE (first 5):
 • Air Force Station Nal (Near Nal village)
