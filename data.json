@@ -1,74 +1,8 @@
 {
- "updated_at": "26-12-2026 14:22 IST",
+ "updated_at": "27-12-2026 14:38 IST",
  "source": "MSTC Limited https://www.mstcindia.co.in/content/Forthcoming_e_Auctions_for_All_regions.aspx",
  "total": 2570,
  "auctions": [
-  {
-   "id": "622637",
-   "n": "MSTC/CDG/HPGCL RGTPP KHEDAR HISAR/3/KHEDAR BARWALA/26-27/50969",
-   "p": "HPGCL RGTPP KHEDAR HISAR",
-   "city": "KHEDAR BARWALA",
-   "office_code": "CDG",
-   "office_name": "CHANDIGARH REGIONAL OFFICE",
-   "office_label": "Chandigarh / Punjab / Haryana / HP / J&K [CDG]",
-   "state": "Chandigarh / Punjab / Haryana / HP / J&K",
-   "opening": "26-12-2026::12:00:00",
-   "closing": "26-12-2026::16:00:00",
-   "open_disp": "26-12-2026 12:00",
-   "close_disp": "26-12-2026 16:00",
-   "general": "Yes",
-   "rvsf": "No",
-   "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
-   "cat": "Annya Vibhag / Company",
-   "du": false
-  },
-  {
-   "id": "620467",
-   "n": "MSTC/PTN/IOCL - Barauni Refinery/32/Begusarai/26-27/48920",
-   "p": "IOCL - Barauni Refinery",
-   "city": "Begusarai",
-   "office_code": "PTN",
-   "office_name": "BIHAR BRANCH OFFICE",
-   "office_label": "Bihar [PTN]",
-   "state": "Bihar",
-   "opening": "26-12-2026::12:00:00",
-   "closing": "26-12-2026::17:00:00",
-   "open_disp": "26-12-2026 12:00",
-   "close_disp": "26-12-2026 17:00",
-   "general": "Yes",
-   "rvsf": "No",
-   "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
-   "cat": "Annya Vibhag / Company",
-   "du": false
-  },
-  {
-   "id": "620473",
-   "n": "MSTC/PTN/IOCL - Barauni Refinery/33/Begusarai/26-27/48926",
-   "p": "IOCL - Barauni Refinery",
-   "city": "Begusarai",
-   "office_code": "PTN",
-   "office_name": "BIHAR BRANCH OFFICE",
-   "office_label": "Bihar [PTN]",
-   "state": "Bihar",
-   "opening": "26-12-2026::12:00:00",
-   "closing": "26-12-2026::17:00:00",
-   "open_disp": "26-12-2026 12:00",
-   "close_disp": "26-12-2026 17:00",
-   "general": "Yes",
-   "rvsf": "No",
-   "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
-   "cat": "Annya Vibhag / Company",
-   "du": false
-  },
   {
    "id": "614939",
    "n": "MSTC/ERO/O/o Deputy Chief Labour Commissioner Central Asansol/1/Kanyapur Asansol/26-27/43518",
@@ -903,9 +837,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "PP EXTRUDER - AGGLO, BALLS LUMP, SHEETS SAP Code:- 4000000077 HSN Code:- 39029000 Estimated QTY(±20%):- 135 MT Avai"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -1079,9 +1015,13 @@
    "general": "No",
    "rvsf": "Yes",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Various ELV Vehicles available at ANANTHARAM, BHONGIR 54 ELV Vehicles available at ANANTHARAM, BHONGIR as per Annex",
+    "Various ELV Vehicles available at FIRE STATION, CHOUTUPPAL 11 ELV Vehicles available at FIRE STATION, CHOUTUPPAL as",
+    "Various ELV Vehicles available at MODEL INSPECTION and CERTIFICATION CENTRE 4 ELV Vehicles available at MODEL INSPE"
+   ],
+   "lot_count": 3,
+   "insp": "26-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -1101,9 +1041,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAPPED CDOT LAGU NGN Equipment 1 LOT As Applicable / 18% As per Annexure State :Telangana Total No of Lots = 1 &n"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -1167,9 +1109,12 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP DIESEL BUS UP14ET-3554, MODEL: 2015 UP14ET-3556, MODEL: 2015 UP14ET-3906, MODEL: 2015 UP14ET-3910, MODEL: 201",
+    "SCRAP DIESEL BUS UP14ET-4234, MODEL: 2015 UP14ET-4147, MODEL: 2015 UP14ET-4126, MODEL: 2015 UP14ET-4107, MODEL: 201"
+   ],
+   "lot_count": 2,
+   "insp": "26-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -1189,9 +1134,11 @@
    "general": "No",
    "rvsf": "Yes",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "One Lot consisting of the following 04 ELVs on As Is Where Is basis UGI-9286 (Tipper) UP78B-0928 (Tipper) UP78-B-09"
+   ],
+   "lot_count": 1,
+   "insp": "26-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -1283,9 +1230,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP-GI EARTH WIRE Bits, etc SCRAP-GI EARTH WIRE Bits Contact Person / Site / Location Details : Shri Manpreet sin",
+    "Miscleneous GI Scrap, etc Miscleneous GI Scrap (Vibration demper, Sus clamp, scrap N&B, SF6 gas cylender, Grading r",
+    "SCRAP Polymer Insulator with Grading ring, etc SCRAP Polymer Insulator with Grading ring Contact Person / Site / Lo"
+   ],
+   "lot_count": 21,
+   "insp": "24-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -1305,9 +1256,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP AC SYSTEM/ CENTRAL AC, etc SCRAP AC SYSTEM/ CENTRAL AC ( Compressure,Hw Motor, Contact Person / Site / Locati",
+    "SCRAP NEUTRAL GROUNDING REACTOR, etc SCRAP NEUTRAL GROUNDING REACTOR(10KVAR) BHEL Make (Without Oil) Contact Person",
+    "Scrap relays, etc Scrap relays Contact Person / Site / Location Details : Shri Arpit Kumar Jain (Mgr) AC SS MAINT E"
+   ],
+   "lot_count": 32,
+   "insp": "24-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -1327,9 +1282,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Wooden Scrap , etc Wooden Scrap Contact Person / Site / Location Details : Shri Abhishek Lahiri, DGM, Mob-875090454"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -1373,9 +1330,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "08 Nos Container, Rags, As Per Lot Description. Rags Container Number HASU4131880 MRSU5291883 MRSU6117449 HLBU30951",
+    "02 Nos Container, Rags, As Per Lot Description. Rags Container Number HAMU1146735 HAMU1312728 Qty : 53890 kgs Conta",
+    "02 Nos Container, Rags, As Per Lot Description. Rags Container Number FANU1498213 HLBU2717042 Qty : 56910 kgs Conta"
+   ],
+   "lot_count": 3,
+   "insp": "24-12-2026",
    "cat": "Customs",
    "du": false
   },
@@ -1749,9 +1710,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Lakhtar, Rajkot, Bus station Category D Lakhtar, Rajkot, Bus station Category :- D [1] Shop-1 :- 13.28 ( AREA IN SQ"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -1837,9 +1800,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Transmission Line, Switchyard and Auxiliary Scrap (Details as per annexure) Contact Details: L. Zote, CM Ph No: +91"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -1903,32 +1868,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Old n Used 2-W Suzuki Access 125 Scooty Old & Used 2-W Suzuki Access 125 Scooty reg. No. AS-11AD-9769, Condition- G",
+    "Old n Used 2-W Suzuki Access 125 Scooty Old & Used 2-W Suzuki Access 125 Scooty, reg. No. AS-11Z-6912, ConditionGoo"
+   ],
+   "lot_count": 2,
+   "insp": "27-12-2026",
    "cat": "Customs",
-   "du": false
-  },
-  {
-   "id": "621795",
-   "n": "MSTC/GHY/BSNL/6/KAMAN CHOWMUHANI/26-27/50172",
-   "p": "BSNL",
-   "city": "KAMAN CHOWMUHANI",
-   "office_code": "GHY",
-   "office_name": "NORTH EAST BRANCH OFFICE",
-   "office_label": "North East (Assam aadi) [GHY]",
-   "state": "North East (Assam aadi)",
-   "opening": "28-12-2026::11:00:00",
-   "closing": "28-12-2026::15:30:00",
-   "open_disp": "28-12-2026 11:00",
-   "close_disp": "28-12-2026 15:30",
-   "general": "Yes",
-   "rvsf": "No",
-   "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
-   "cat": "BSNL / Telecom",
    "du": false
   },
   {
@@ -2211,9 +2157,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "CBL, CTRL, ARMRD, 14Cx2.5 sqmm, 1.1 KV, CU (Damage) Contact Person for Inspection: Er. Jagdish Prasad, Assistant En",
+    "CBL,CTRL, ARMRD, 14Cx2.5 sqmm, 1.1 KV, CU (Damage) Contact Person for Inspection: Er. Jagdish Prasad, Assistant Eng",
+    "CBL, POWER, ARM, 3.5 x 400 sqmm Contact Person for Inspection: Er. Jagdish Prasad, Assistant Engineer, Mob: 9696898"
+   ],
+   "lot_count": 8,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2233,9 +2183,12 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP DIESEL BUS UP75M-1174, Model: 2009 UP75M-1164, Model: 2010 UP75M-1173, Model: 2009 UP76K-1048, Model: 2010 UP",
+    "SCRAP DIESEL BUS UP84T-0698, Model: 2011 UP76K-1986, Model: 2011 UP76K-1910, Model: 2011 UP76K-1909, Model: 2011 UP"
+   ],
+   "lot_count": 2,
+   "insp": "26-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -2255,9 +2208,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP DIESEL BUS UP50AT-4403, Model: 2012 UP15BT-7737, Model: 2014 UP50AT-9960, Model: 2015 UP50AT-9959, Model: 201",
+    "SCRAP DIESEL BUS UP50AT-9874, Model: 2015 UP50AT-9916, Model: 2015 UP11T-8429, Model: 2013 UP50AT-8047, Model: 2014",
+    "SCRAP DIESEL BUS UP50AT-9880, Model: 2015 UP50AT-9958, Model: 2015 UP50AT-9873, Model: 2015 UP11T-8423, Model: 2013"
+   ],
+   "lot_count": 6,
+   "insp": "26-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -2277,9 +2234,12 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP DIESEL BUS UP14FT-3264, Model: 2016 UP14FT-3489, Model: 2016 UP14FT-3543 , Model: 2016 UP14FT-3493, Model: 20",
+    "SCRAP DIESEL BUS UP70ET-5277, Model: 2016 UP72T-9752, Model: 2016 UP14FT-2975 , Model: 2016 UP14FT-3492, Model: 201"
+   ],
+   "lot_count": 2,
+   "insp": "26-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -2299,9 +2259,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP DIESEL BUS UP43T-5944, Model: 2014 UP40T-3908 , Model: 2014 UP43T-5759, Model: 2014 UP43T-5760, Model: 2014 U",
+    "SCRAP DIESEL BUS UP40T-2915, Model: 2013 UP40T-2955, Model: 2013 UP40T-3753, Model: 2014 UP40T-3906, Model: 2014 UP",
+    "SCRAP DIESEL BUS UP47T-1936, Model: 2014 UP40T-3947, Model: 2014 UP40T-3950, Model: 2014 UP40T-3952, Model: 2014 UP"
+   ],
+   "lot_count": 4,
+   "insp": "26-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -2321,9 +2285,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP DIESEL BUS UP70CT-7739, Model: 2012 UP63T-4410, Model: 2012 UP70CT-9485, Model: 2012 UP70BT-9324, Model: 2011",
+    "SCRAP DIESEL BUS UP93T-7562, Model: 2011 UP11T-6234, Model: 2011 UP11T-6261, Model: 2011 UP11T-6063, Model: 2011 UP",
+    "SCRAP DIESEL BUS UP72T-4095, Model: 2012 UP72T-8404, Model: 2015 UP72T-5358, Model: 2013 UP72T-3872, Model: 2012 UP"
+   ],
+   "lot_count": 12,
+   "insp": "26-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -2343,9 +2311,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Conductor & Earthwire etc As Per Lot Description Details Conductor & Earthwire etc. As Per Lot Annexure 1 LOT As Ap"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2365,9 +2335,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "TWR S/C Type Panther 145 KV Damaged Matrial Code: 4300000401 Contact Person: Sri Chandra shekhar azad, SDO-I Mob: 9",
+    "Cell Battery, Lead Acid, 48V, 200AH Matrial Code: 4000000168 Contact Person: Sri Chandra shekhar azad, SDO-I Mob: 9",
+    "ENERGY METER,3-PHASE,4-WIRE,NON ABT Matrial Code: 4200000643 Contact Person: Sri Chandra shekhar azad, SDO-I Mob: 9"
+   ],
+   "lot_count": 15,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2409,9 +2383,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "100 MVA POWER TRANSFORMER BHEL MAKE 100 MVA, 220/132/11KV VOLT, POWER TRANSFORMER (BHEL MAKE, Sl No. 6004357) (WITH"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2431,9 +2407,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "FITTING,SINGLE TENSION,ZEBRA Material Code: 4200002219 5 NO As Applicable / 18% 220 KV S/S Jaunpur Store State :Utt",
+    "TURN TABLE Material Code: 9100000606 1 NO As Applicable / 18% 220 KV S/S Jaunpur Store State :Uttar Pradesh Lot No:",
+    "ACCESSORIES,WAVE TRAP,145KV_SCRP Material Code: 9300000332 5 NO As Applicable / 18% 220 KV S/S Jaunpur Store State"
+   ],
+   "lot_count": 30,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2453,9 +2433,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "CROSS ARM,V TYPE,36KV,MS Material Code: 4000000028 Batch: DAMAGED 21 NO As Applicable / 18% 220KV S/S JAUNPUR State",
+    "CROSS ARM,36KV Material Code: 4000001382 Batch: DAMAGED 6 NO As Applicable / 18% 220KV S/S JAUNPUR State :Uttar Pra",
+    "CYLINDER,SF6 GAS,9KGS,EMPTY Material Code: 4000001418 Batch: DAMAGED 1 NO As Applicable / 18% 220KV S/S JAUNPUR Sta"
+   ],
+   "lot_count": 30,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2475,9 +2459,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "D-SPANNER SET Material Code: 9100000235 Batch: DAMAGED 1 NO As Applicable / 18% 220KV S/S JAUNPUR State :Uttar Prad",
+    "SPANNER,D,OFF SIZE Material Code: 9100000307 Batch: DAMAGED 2 NO As Applicable / 18% 220KV S/S JAUNPUR State :Uttar",
+    "HAMMER Material Code: 9100000333 Batch: DAMAGED 2 NO As Applicable / 18% 220KV S/S JAUNPUR State :Uttar Pradesh Lot"
+   ],
+   "lot_count": 30,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2497,9 +2485,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "ROUND TAPER FILE,200MM Material Code: 9100000686 Batch: DAMAGED 1 NO As Applicable / 18% 220KV S/S JAUNPUR State :U",
+    "SPANNER,D,24X26 Material Code: 9100000702 Batch: DAMAGED 1 NO As Applicable / 18% 220KV S/S JAUNPUR State :Uttar Pr",
+    "CHAIN TACKLE/PULLEY 05 TON CAPACITY Material Code: 9100000719 Batch: DAMAGED 1 NO As Applicable / 18% 220KV S/S JAU"
+   ],
+   "lot_count": 30,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2519,9 +2511,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "RELAY,BUCHOLZ,OLTC_SCRP Material Code: 9300000557 1 NO As Applicable / 18% 220KV S/S JAUNPUR State :Uttar Pradesh L",
+    "DENSITY MONITOR,SF6 CB_SCRP Material Code: 9300000725 1 NO As Applicable / 18% 220KV S/S JAUNPUR State :Uttar Prade",
+    "MOTOR,AC,3HP,3PH_SCRP Material Code: 9300000789 1 NO As Applicable / 18% 220KV S/S JAUNPUR State :Uttar Pradesh Lot"
+   ],
+   "lot_count": 19,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2541,9 +2537,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "CT,145KV and CT, 36KV etc As Per Lot Description Details CT,145KV and CT, 36KV etc. As Per Lot Annexure Contact Per"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -2563,9 +2561,12 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP DIESEL BUS UP33T-9645, Model: 2013 UP33T-9325, Model: 2013 UP33AT-0803, Model: 2014 UP33T-7707, Model: 2012 U",
+    "SCRAP DIESEL BUS UP33T-9601, Model: 2013 UP33T-9609, Model: 2013 UP33AT-0806, Model: 2014 UP33AT-2814, Model: 2015"
+   ],
+   "lot_count": 2,
+   "insp": "26-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -2695,9 +2696,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Chuda, Rajkot, Bus station Category D Chuda, Rajkot, Bus station Category :- D [1] Cantin :- 35.14 ( AREA IN SQ MTR"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -3025,9 +3028,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "VRLA Battery (As per Annexure) Contact Person: 1. SANJAY DADEL AGM BB PLG Mob no.9432000107 2. ABHISHEK BANERJEE SD"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -3333,9 +3338,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Scrap -Damaged safety belts Scrap-Damaged safety belts location: Kurnool 765 kV SS, near 23 km milestone, Contact:",
+    "Scrap -Refregirator 80 Ltrs location: Kurnool 765 kV SS, near 23 km milestone, Contact: Shri Rajendra Dunga, Mgr, 8",
+    "Scrap - Printer Cartridge location: Kurnool 765 kV SS, near 23 km milestone, Contact: Shri Rajendra Dunga, Mgr, 833"
+   ],
+   "lot_count": 30,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -3563,9 +3572,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Battery Set And Power Plant, As Per Lot Description 1 : Battery set 600AH of TE IOCL Sec 01 (HBL) Qty : 1 Set 2 : P"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -3637,9 +3648,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Battery Cells Without Container, As Per Lot Annexure Battery Cells Without Container, As Per Annexure CLICK FOR ANN"
+   ],
+   "lot_count": 2,
+   "insp": "24-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -3659,9 +3672,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Electronic Scrap Items As Per Lot Description Electronic Scrap Items Clip Phones, Qty : 2644 PBT Phones, Qty : 2008"
+   ],
+   "lot_count": 1,
+   "insp": "25-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -3705,9 +3720,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "e-Waste Scrap Items, As Per Lot Annexure. e-Waste Scrap Items As Per Lot Annexure. &nbsp; Contact No : 9416500515,"
+   ],
+   "lot_count": 1,
+   "insp": "26-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -3727,9 +3744,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Battery Scrap Items As Per Lot Annexure Battery Scrap Items As Per Lot Annexure. Contact No : Kavita Bansal, JTO Sh"
+   ],
+   "lot_count": 1,
+   "insp": "26-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -3925,9 +3944,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Generator set Generator Set 5/ 7.5 KVA Item details are attached as per annexure. Contact 06543- 267346 , Mob.- 947"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -3991,9 +4012,12 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "DG sets",
+    "Battery sets"
+   ],
+   "lot_count": 2,
+   "insp": "24-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -4343,9 +4367,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "ELECTRICAL, ELECTRONICS AND OTHER OFFICE EQUIPMENTS Click here for Annexure 1 LOT As Applicable / 18% As per Annexu"
+   ],
+   "lot_count": 1,
+   "insp": "26-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -4519,9 +4545,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Miscellaneous scrap MARR TOWER SEGMENTS, UHF RADIO ANTENNA"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -4585,9 +4613,12 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAPING OF E WASTE E WASTE MATERIAL 425 KG Locations:- CNTX WEST OFC BSNL STATAION SANGLI 416416 Contact person:-S",
+    "IRON JUNK MATERIAL Scrap material misc iron junk material 1500 kg Locations:- CNTX WEST OFC BSNL STATAION SANGLI 41"
+   ],
+   "lot_count": 2,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -4629,9 +4660,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Battery Cells Locations:- as per annexure Prospective bidders inspect the material before bidding No complaints wil"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -4651,9 +4684,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "15KVA DG Set without battery as per annexure Locations:- as per annexure Contact person:-Shri Santosh Yadav Mob No"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -4717,9 +4752,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "MOULDED CASSETTE WITH NOTCH FOR OFTB ETC MOULDED CASSETTE WITH NOTCH FOR OFTB 15660 Nos. MOULDED CASSETTE COVER FOR",
+    "BASE FOR 5PR IDC MODULE OF DP BOX etc BASE FOR 5PR IDC MODULE OF DP BOX 46407 NOS. COVER OF 5PR IDC MODULE OF DP BO",
+    "COVER OF MODULE 2 8 P FOR MDF COVER OF MODULE 2/8 P FOR MDF 10000 Nos HSN Code:- 39153090 Location:- BSNL, Telecom"
+   ],
+   "lot_count": 4,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -4827,9 +4866,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Sale of Bottom Ash/Pond Ash For 1 Year (Approx. In MT) considering 65% PLF:- 1800000 MT Period of Sale:- 1 Year Pre"
+   ],
+   "lot_count": 1,
+   "insp": "11-10-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -4849,9 +4890,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "624 kV LA stack 624 kV LA stack, Qty- 01 No Location:- 765/400/KV POWERGRID Gaya S/s, Bara, Gaya Dobhi Road, Near M",
+    "Miscellaneous AL scrap Miscellaneous AL scrap, Qty- 1.5 MT Location:- 765/400/KV POWERGRID Gaya S/s, Bara, Gaya Dob",
+    "420kV CVT 420kV CVT, Qty- 03 Nos Location:- 765/400/KV POWERGRID Gaya S/s, Bara, Gaya Dobhi Road, Near Matiyani Cam"
+   ],
+   "lot_count": 12,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -4893,9 +4938,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Iron Steel Scrap (Pieces of Rail Pole, H-Beam, R.S. Joist,Sheet Scrap & Misc. Scrap) Remark : Unserviceable 40 MT A",
+    "33 KV CTs Unit U/S Without oil (Scrap) Remark : Unserviceable 10 NO As Applicable / 18% Area Store Guna State :Madh",
+    "DPC Alluminium wire Scrap Remark : Unserviceable 5 MT As Applicable / 18% Area Store Guna State :Madhya Pradesh 63,"
+   ],
+   "lot_count": 14,
+   "insp": "24-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -4959,9 +5008,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Condemned Govt Store-List attached Condemned Govt. Store-List attached Contact person : Shri Munna Ram Bharati, Mob"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -5047,9 +5098,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "GI Pipes as per list attached Contact person : - SDE (Opration) Dhar OA, O/o BA Indore- 9425946606, Email : deplggm"
+   ],
+   "lot_count": 2,
+   "insp": "25-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -5113,9 +5166,11 @@
    "general": "No",
    "rvsf": "Yes",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "U/s Departmental vehicle : INDICA VISTA MP02 AV 2785- Details attached Contact person : Shri Rajesh Nagale, Mob. no"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -5179,9 +5234,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Scrapped Battery Items As Per Annexure 1 LOT As Applicable / 18% GULBARGA OA State :Karnataka Total No of Lots = 1"
+   ],
+   "lot_count": 1,
+   "insp": "28-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -5553,9 +5610,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Iron scrap including GI wire scrap (NBR-1) LOCATION: Sub Regional Store, Nilambur, 33kV Sub Station compound, Thatt",
+    "Iron box and DTR box scrap-10000kg (TRR-1) Iron box and DTR box scrap-10000kg(manjeri) (TRR-1) LOCATION: RS Manjeri",
+    "Iron scrap (PNR-1) LOCATION: Panniyar,Vellathooval PO,Idukki pin 685563 CONTACT PERSON FOR SCRAP :Asst Engineer(SEO"
+   ],
+   "lot_count": 10,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -5729,9 +5790,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Group of unclaimed vehicles at Mannchery PS Detailed list as per annexure given in special terms and condition",
+    "Group of unclaimed vehicles at Mararikulam Detailed list as per annexure given in special terms and condition",
+    "Group of unclaimed vehicles at Chengannur Detailed list as per annexure given in special terms and condition"
+   ],
+   "lot_count": 7,
+   "insp": "27-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -5839,9 +5904,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "RICOH Model No MP 2501L RICOH,Model No.MP 2501L,Serial No.E 355M 150150,Year of manufactuaring :2015 - 1 Numbers TH"
+   ],
+   "lot_count": 1,
+   "insp": "26-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -5861,9 +5928,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SPARE PARTS (scrap) Detailed list as per annexure given in special terms and condition",
+    "WASTE OIL Detailed list as per annexure given in special terms and condition",
+    "TYRES (scrap) Detailed list as per annexure given in special terms and condition"
+   ],
+   "lot_count": 3,
+   "insp": "27-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -5905,9 +5976,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SOIL in KEPA SOIL - 10412.175 m3 approx. in KEPA BIDDERS ARE REQUIRED TO INSPECT THE SITE/ITEMS BEFORE QUOTING THE"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -5949,9 +6022,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Un-Serviceable MT Spare Parts, Tools, M/Gypsy Top Deck Hood, etc - List attached Un-Serviceable MT Spare Parts, Too",
+    "U/S Tyre/Tubes/Flaps - List attached Contact person - Shri Swayam Shakya / 8450899168 / diggcnmh@crpf.gov.in Altern",
+    "U/S MT Tarpaulins - List attached Contact person - Shri Swayam Shakya / 8450899168 / diggcnmh@crpf.gov.in Alternate"
+   ],
+   "lot_count": 3,
+   "insp": "26-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -5971,9 +6048,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "U/s Batteries- Details as per list attached Contact person : Shri Digvijay Singh Mob. No. 9425201620, Email : bhopa"
+   ],
+   "lot_count": 1,
+   "insp": "26-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -5993,9 +6072,12 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "CDOT MBM-XL (Only structural frame and available rack) (Cables & other Accessories not included) Contact: Sh. Jiten",
+    "U/s Misc. materials- List attached Contact: Sh. Santosh Khare , Mob. No. 9425001130 1 LOT As Applicable / 18% Arera"
+   ],
+   "lot_count": 3,
+   "insp": "26-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -6037,9 +6119,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Disposal of Old Cable/Conductor of O&M and E&MR DIVISION, BHUBANESWAR The LOT will be sold on As is where is basis",
+    "Types of Copper cable as per Annexure Different Types of Copper cable as per Annexure uploaded in the Lot Documents",
+    "Aluminium power cable as per Annexure Aluminum power cable as per Annexure uploaded in the Lot Documents. The LOT w"
+   ],
+   "lot_count": 3,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -6059,9 +6145,11 @@
    "general": "No",
    "rvsf": "Yes",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "CONDEMNED/UN-SERVICEABLE VEHICLE Chevrolet Tavera 2010 Vehicle Registration no: OR-02BG-9310 Engine no: 3EK108095 C"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -6081,9 +6169,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Dismantling of old Police buildings of Sundargarh District Dismantling of old Police buildings of Sundargarh Distri"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -6103,9 +6193,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "10 KVA 11./04KV without oil Copper wound fail Un-economical Scrap Remark : Unserviceable 20 NO As Applicable / 18%",
+    "25 KVA 11./04KV without oil & without stud Al. wound fail Un-economical Scrap Remark : Unserviceable 40 NO As Appli",
+    "63 KVA 11./04KV without oil & without stud Al. wound fail Un-economical Scrap Remark : Unserviceable 40 NO As Appli"
+   ],
+   "lot_count": 5,
+   "insp": "24-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -6411,9 +6505,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Battery set BATTERY SET 600AH - 2 Nos BATTERY SET 400AH 1 Nos Contact person- 9413395626 1 LOT As Applicable / 18%"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -6433,9 +6529,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Scrap U/s Allu. wound dist. T/F 160 KVA SCRAP/UNSERVICEABLE ALLUMINIUM WOUND 11/0.4 KV DIST. TRANSFORMERS 160 KVA 2",
+    "Scrap U/s Allu. wound dist. T/F 63 KVA SCRAP/UNSERVICEABLE ALLUMINIUM WOUND 11/0.4 KV DIST. TRANSFORMERS 63 KVA 65",
+    "Scrap U/s Allu. wound dist. T/F 16 KVA SCRAP/UNSERVICEABLE ALLUMINIUM WOUND 11/0.4 KV DIST. TRANSFORMERS 16 KVA 19"
+   ],
+   "lot_count": 24,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -6455,9 +6555,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Scrap 5 KVA Cu wound dist. T/F SCRAP/UNSERVICEABLE COPPER WOUND 6.34/.240 KV DIST. TRANSFORMERS 5 KVA 207 NO As App",
+    "SCRAP 3 PHASE DIST T/F 16 KVA DAMAGED COPPER WOUND 6 NO As Applicable / 18% Ajmer,Sh. Satish sharma 9413365485 Stat",
+    "SCRAP 315 KVA CU WOUND DIST. T/F (3 PHASE) 1 NO As Applicable / 18% Ajmer,Sh. Satish sharma 9413365485 State :Rajas"
+   ],
+   "lot_count": 12,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -6477,9 +6581,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Scrap U/s Power T/F 3.15 MVA SCRAP/UNSERVICEABLE POWER TRANSFORMERS 3.15 MVA 1 NO As Applicable / 18% Ajmer, Sh. Sa"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -6499,9 +6605,13 @@
    "general": "No",
    "rvsf": "Yes",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Scrap motor cycle Hero Honda CD Dawn (RJ01 SF 4637) for Cutting SCRAP MOTOR CYCLE HERO HONDA CD DAWN (RJ01 SF 4637,",
+    "Scrap Motor Cycle Hero Honda CD Dawn (RJ01 SF 4638) for Cutting SCRAP MOTOR CYCLE HERO HONDA CD DAWN (RJ01 SF 4638,",
+    "Scrap CAR for Cutting RJ01-1C-3536 RC Surrendred 1 LOT As Applicable / 18% Ajmer,Sh. Satish sharma 9413365485 State"
+   ],
+   "lot_count": 14,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -6521,9 +6631,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "E-WASTE Miscellaneous E-waste Contact no-SDE(SKJ) 9413395815 Details as per annexure 1 LOT As Applicable / 18% As p"
+   ],
+   "lot_count": 2,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -6543,9 +6655,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP 11 KV VCB Scrap 11 kv VCB - 8No. 1 LOT As Applicable / 18% Ajmer,Sh. Satish sharma 9413365485 State :Rajastha",
+    "SCRAP METERS Scrap 1-ph Prepaid meter-88No. Scrap 1-ph pushfit static meter-121250No. Scrap 1-ph static meter-37No.",
+    "SCRAP CAPACITOR BANK CELL SCRAP CAPACITOR BANK CELL-3Set 1 LOT As Applicable / 18% Ajmer,Sh. Satish sharma 94133654"
+   ],
+   "lot_count": 25,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -6609,9 +6725,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Miscellaneous Items Details as per annexure 1 LOT As Applicable / 18% As per annexure State :Rajasthan Total No of"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -6726,28 +6844,6 @@
    "du": false
   },
   {
-   "id": "621500",
-   "n": "MSTC/NRO/Nxtra Data Limited/47/Maharashtra/26-27/49901",
-   "p": "Nxtra Data Limited",
-   "city": "Maharashtra",
-   "office_code": "NRO",
-   "office_name": "Northern Regional Office(NRO)",
-   "office_label": "Delhi / Uttarakhand / Northern Region [NRO]",
-   "state": "Delhi / Uttarakhand / Northern Region",
-   "opening": "28-12-2026::13:00:00",
-   "closing": "28-12-2026::17:00:00",
-   "open_disp": "28-12-2026 13:00",
-   "close_disp": "28-12-2026 17:00",
-   "general": "No",
-   "rvsf": "No",
-   "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
-   "cat": "Annya Vibhag / Company",
-   "du": false
-  },
-  {
    "id": "618672",
    "n": "MSTC/RPR/POST MASTER HEAD POST OFFICE JAGDALPUR/2/Jagdalpur/26-27/47158",
    "p": "POST MASTER HEAD POST OFFICE JAGDALPUR",
@@ -6785,9 +6881,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Empty Oil Drums (209 Ltr) Empty Oil drums (209 ltrs.) Location: Power Grid Corporation of India Ltd 765/400 Kv subs",
+    "765KV BUSHING (Make: Trench) Location: Power Grid Corporation of India Ltd 765/400 Kv substation , urga bhaisma Roa",
+    "765KV Circuit Breaker Interrupter (with PIR) Location: Power Grid Corporation of India Ltd 765/400 Kv substation ,"
+   ],
+   "lot_count": 16,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -6851,9 +6951,11 @@
    "general": "No",
    "rvsf": "Yes",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Tata Ambulance Model No. 2010 (LP 410 EX) Type 4x2 Vehicle Reg. No. :- UP 70 AG-0862 Contact Person (Mobile No) :-"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -6873,9 +6975,12 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Unserviceable MDF and Misc Items etc Unserviceable MDF and Misc Items Etc As per Annexure",
+    "Unserviceable Batteries As per Annexure"
+   ],
+   "lot_count": 4,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -6961,9 +7066,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "BARDOLI S J NAKA, SURAT, Bus station Category A BARDOLI S.J.NAKA, SURAT, Bus station Category:- A [1] CANTEEN :- 59"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -6983,9 +7090,11 @@
    "general": "No",
    "rvsf": "Yes",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "OLD, USED AND CONDEMNED VEHICLES - 21 NOS OLD, USED & CONDEMNED VEHICLES - 21 NOS (M. Bolero 20 Nos, Truck-01 No) V"
+   ],
+   "lot_count": 1,
+   "insp": "25-12-2026",
    "cat": "Police / Suraksha",
    "du": false
   },
@@ -7005,9 +7114,12 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "PVC fills, Acrylic, FRP Scrap AUTHORISED PCB APPROVED BUYER REQUIRED. QUANTITY (APPROX.): 25 MT CONTRACT VALIDITY:",
+    "W&S Wire Drawing powder with jumbo bag W&S WIRE DRAWING POWDER WITH JUMBO BAG QUANTITY (APPROX.): 25 MT CONTRACT VA"
+   ],
+   "lot_count": 2,
+   "insp": "26-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -7181,9 +7293,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "CRGO MELTING SCRAP IN BLOCK AND LOOSE CONDITION AND MS FABRACTION SCRAP CRGO MELTING SCRAP IN BLOCK & LOOSE CONDITI"
+   ],
+   "lot_count": 1,
+   "insp": "25-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -7225,9 +7339,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Scrap All Conductor Scrap All Conductor, Qty- 06 MT Location:- Central Sore, Saharsa ** LOT WILL BE SOLD AS IS WHER",
+    "Iron Scrap (Ferrous Materials), Qty- 58 MT Location:- Central Sore, Saharsa ** LOT WILL BE SOLD AS IS WHERE IS AND",
+    "Empty body Dist Transformer All Dist Transformer (Empty Body) 16 KVA, Qty- 161 Nos 25 KVA, Qty- 42 Nos Total:- 203"
+   ],
+   "lot_count": 4,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -7247,9 +7365,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Misc Iron scrap Misc Iron scrap, Qty- 43.230 MT CLICK HERE FOR ITEMS DETAILS Location:-"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -7269,9 +7389,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Empty Drums of Transformer oil capacity 205/210 Ltrs Empty Drums of Transformer oil capacity 205/210 Ltrs- 4443 Nos"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -7291,9 +7413,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "20 MVA, 132/33KV Power Transformer including accessories (Without Transformer Oil), Qty- 01 No Location:- GSS Karmn"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -7313,9 +7437,12 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "ONE LOT OF BATTERY CLICK HERE FOR ITEMS DETAILS Location:-",
+    "E-Waste ITEMS CLICK HERE FOR ITEMS DETAILS Location:-"
+   ],
+   "lot_count": 2,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -7401,9 +7528,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Battery VRLA Battery with container Details as per annexure Location as per annexure. 1 LOT As Applicable / 18% As"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "BSNL / Telecom",
    "du": false
   },
@@ -7621,9 +7750,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Rubber Scrap Containing Various Rubber Articles including Leather Items and All type of Asbestos/Champion Gaskets,",
+    "Shredded/Waste Paper/Packing Material of assorted quality. 4 MT As Applicable / 5% NPCIL KOTA State :Rajasthan Lot",
+    "Scrap Aluminium Conductor Cable/Wires Cut Length Coil Uncoil form of Diff. Size and Types Including Armoured/Unarmo"
+   ],
+   "lot_count": 21,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -7643,9 +7776,13 @@
    "general": "No",
    "rvsf": "Yes",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Hero Honda Splendor Motor Cycles Hero Honda Splendor Motor Cycles, Registration No. RJ20-AA-5456, RJ20-AA-5459, RJ2",
+    "Pick N Carry (Hydra Crane) Pick N Carry (Hydra Crane), Registration No. RJ-20/EA-0747",
+    "Honda Civic Honda Civic, Registration No. RJ-20/CB-6562"
+   ],
+   "lot_count": 5,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -7687,9 +7824,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Used and waste Oil - as per annexure 1 LOT As Applicable / As Applicable 46WG, AF NAL (Bikaner) State :Rajasthan 10"
+   ],
+   "lot_count": 2,
+   "insp": "27-12-2026",
    "cat": "Defence",
    "du": false
   },
@@ -7731,9 +7870,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "ANKOLVADI, JUNAGADH, BUS STATION CATEGORY :- D ANKOLVADI,JUNAGADH,BUS STATION CATEGORY:-D GROUND FLOOR CANTEEN:- 23"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -7775,9 +7916,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Aluminium Scrap (Ladder), QTY- 60 Kgs Location:- POWERGRID Pusauli SS Contact Person : Sh. Rajesh Kumar Saini, GM ,"
+   ],
+   "lot_count": 1,
+   "insp": "27-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -7841,9 +7984,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "TULSHISHYAM, AMRELI, BUS STATION CATEGORY D TULSHISHYAM, AMRELI, BUS STATION CATEGORY :- D [1] CANTIN :- 29.05( ARE"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -7929,9 +8074,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "KUNKAVAV, AMRELI, BUS STATION CATEGORY :- D [1] CANTIN :- 54.26 ( AREA IN SQ MTRS) [2] STALL-1 :- 8.27 ( AREA IN SQ"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -7951,9 +8098,11 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SATELLITE, RAJKOT, BUS STATION CATEGORY D SATELLITE, RAJKOT, BUS STATION CATEGORY :- D [1] CANTEEN :- 62.27 ( AREA"
+   ],
+   "lot_count": 1,
+   "insp": "24-12-2026",
    "cat": "Roadways / Transport",
    "du": false
   },
@@ -8195,9 +8344,11 @@
    "general": "No",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "Electric Vehicles Chargers Contact person : Ajresh Kumar mobile: 8800871938 Email: ajreshk@eesl.co.in 1 LOT As Appl"
+   ],
+   "lot_count": 1,
+   "insp": "28-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -8217,9 +8368,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP: MSB, ACDB, ELDB, NLDB,DCDB and colony ACDB etc Contact details: Sh. Sammaiah, Mobile: 9449599012 Location: V",
+    "SCRAP: BATTERIES(12V, 26Ah) SCRAP: BATTERIES (12V, 26Ah) Contact details: Sh. Sammaiah, Mobile: 9449599012 Location",
+    "SCRAP: ISOLATOR BPI stacks Contact details: Sh. Sammaiah, Mobile: 9449599012 Location: Vijayawada 400/220 kV Substa"
+   ],
+   "lot_count": 6,
+   "insp": "28-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -8531,9 +8686,13 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "Yes",
-   "lots": [],
-   "lot_count": 0,
-   "insp": "",
+   "lots": [
+    "SCRAP CONVEYOR BELT (NYLON) PIECES Scrap Conveyor Belt (nylon) Pieces -As is where is basis QTY :- 05 MT [+/-20%] H",
+    "MS SCRAP MS Scrap-As is where is basis QTY :- 25 MT [+/-10%] HSN CODE : 72044900 25 MT As Applicable / 18% Sikka TP",
+    "Scrap PVC wire/ cable (copper) Scrap PVC wire/ cable (copper)-As is where is basis QTY :- 01 MT [+/-20%] HSN CODE :"
+   ],
+   "lot_count": 5,
+   "insp": "28-12-2026",
    "cat": "Bijli / Energy",
    "du": false
   },
@@ -14560,6 +14719,28 @@
    "du": false
   },
   {
+   "id": "623683",
+   "n": "MSTC/BBR/JSW STEEL LIMITED/11/Barbil/26-27/51981",
+   "p": "JSW STEEL LIMITED",
+   "city": "Barbil",
+   "office_code": "BBR",
+   "office_name": "ODISHA REGIONAL OFFICE",
+   "office_label": "Odisha [BBR]",
+   "state": "Odisha",
+   "opening": "29-12-2026::14:00:00",
+   "closing": "29-12-2026::17:00:00",
+   "open_disp": "29-12-2026 14:00",
+   "close_disp": "29-12-2026 17:00",
+   "general": "Yes",
+   "rvsf": "No",
+   "haz": "No",
+   "lots": [],
+   "lot_count": 0,
+   "insp": "",
+   "cat": "Annya Vibhag / Company",
+   "du": false
+  },
+  {
    "id": "622562",
    "n": "MSTC/BPL/Tata Communications Ltd/3/Indore/26-27/50896",
    "p": "Tata Communications Ltd",
@@ -15521,6 +15702,28 @@
    "general": "Yes",
    "rvsf": "No",
    "haz": "No",
+   "lots": [],
+   "lot_count": 0,
+   "insp": "",
+   "cat": "Annya Vibhag / Company",
+   "du": false
+  },
+  {
+   "id": "621500",
+   "n": "MSTC/NRO/Nxtra Data Limited/47/Maharashtra/26-27/49901",
+   "p": "Nxtra Data Limited",
+   "city": "Maharashtra",
+   "office_code": "NRO",
+   "office_name": "Northern Regional Office(NRO)",
+   "office_label": "Delhi / Uttarakhand / Northern Region [NRO]",
+   "state": "Delhi / Uttarakhand / Northern Region",
+   "opening": "29-12-2026::13:00:00",
+   "closing": "29-12-2026::17:00:00",
+   "open_disp": "29-12-2026 13:00",
+   "close_disp": "29-12-2026 17:00",
+   "general": "No",
+   "rvsf": "No",
+   "haz": "Yes",
    "lots": [],
    "lot_count": 0,
    "insp": "",
@@ -41863,6 +42066,28 @@
    "du": false
   },
   {
+   "id": "623097",
+   "n": "MSTC/WRO/DEPARTMENT OF POSTS RMS BM DIVISION MIRAJ/3/MIRAJ/26-27/51412",
+   "p": "DEPARTMENT OF POSTS RMS BM DIVISION MIRAJ",
+   "city": "MIRAJ",
+   "office_code": "WRO",
+   "office_name": "Western Regional Office(WRO)",
+   "office_label": "Western Region (Mumbai, Maharashtra) [WRO]",
+   "state": "Western Region (Mumbai, Maharashtra)",
+   "opening": "05-01-2027::12:00:00",
+   "closing": "05-01-2027::16:00:00",
+   "open_disp": "05-01-2027 12:00",
+   "close_disp": "05-01-2027 16:00",
+   "general": "Yes",
+   "rvsf": "No",
+   "haz": "No",
+   "lots": [],
+   "lot_count": 0,
+   "insp": "",
+   "cat": "Annya Vibhag / Company",
+   "du": false
+  },
+  {
    "id": "623171",
    "n": "MSTC/WRO/HINDUSTAN PETROLEUM CORPORATION LIMITED/27/MUMBAI/26-27/51486",
    "p": "HINDUSTAN PETROLEUM CORPORATION LIMITED",
@@ -44961,6 +45186,28 @@
    "close_disp": "06-01-2027 16:00",
    "general": "No",
    "rvsf": "Yes",
+   "haz": "No",
+   "lots": [],
+   "lot_count": 0,
+   "insp": "",
+   "cat": "Annya Vibhag / Company",
+   "du": false
+  },
+  {
+   "id": "623422",
+   "n": "MSTC/ERO/HINDUSTAN PETROLEUM CORPORATION LIMITED/8/Kolkata/26-27/51729",
+   "p": "HINDUSTAN PETROLEUM CORPORATION LIMITED",
+   "city": "Kolkata",
+   "office_code": "ERO",
+   "office_name": "Eastern Regional Office(ERO)",
+   "office_label": "Eastern Region (Kolkata, West Bengal) [ERO]",
+   "state": "Eastern Region (Kolkata, West Bengal)",
+   "opening": "06-01-2027::12:00:00",
+   "closing": "06-01-2027::16:00:00",
+   "open_disp": "06-01-2027 12:00",
+   "close_disp": "06-01-2027 16:00",
+   "general": "Yes",
+   "rvsf": "No",
    "haz": "No",
    "lots": [],
    "lot_count": 0,
@@ -49856,6 +50103,28 @@
    "lot_count": 0,
    "insp": "",
    "cat": "Annya Vibhag / Company",
+   "du": false
+  },
+  {
+   "id": "621795",
+   "n": "MSTC/GHY/BSNL/6/KAMAN CHOWMUHANI/26-27/50172",
+   "p": "BSNL",
+   "city": "KAMAN CHOWMUHANI",
+   "office_code": "GHY",
+   "office_name": "NORTH EAST BRANCH OFFICE",
+   "office_label": "North East (Assam aadi) [GHY]",
+   "state": "North East (Assam aadi)",
+   "opening": "08-01-2027::11:00:00",
+   "closing": "08-01-2027::15:30:00",
+   "open_disp": "08-01-2027 11:00",
+   "close_disp": "08-01-2027 15:30",
+   "general": "No",
+   "rvsf": "No",
+   "haz": "Yes",
+   "lots": [],
+   "lot_count": 0,
+   "insp": "",
+   "cat": "BSNL / Telecom",
    "du": false
   },
   {
