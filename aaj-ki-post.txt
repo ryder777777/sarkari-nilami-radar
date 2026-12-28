@@ -1,98 +1,64 @@
-🚨 Today's Government Auctions — 27 Dec 2026
+🚨 Today's Government Auctions — 28 Dec 2026
 
 Old material from Police, Power, Roadways, BSNL and other departments is being auctioned. Today's fresh list:
 
-📊 Total open/upcoming auctions: 2570 (20 offices)
+📊 Total open/upcoming auctions: 2629 (20 offices)
 📍 Delhi / Uttarakhand: 92
-🛃 Customs: 22 | 🎖️ Defence: 34
-⏰ Closing in the next 48 hours: 384
-📅 Closing today: 1
+🛃 Customs: 22 | 🎖️ Defence: 36
+⏰ Closing in the next 48 hours: 789
+📅 Closing today: 233
 
 Search your city auctions on the page by typing your city name — the soonest-closing ones are on top.
 
 ⏰ CLOSING SOONEST (first 15):
-• O (1)
-  Closes: 27-12-2026 16:00 | Eastern Region (Kolkata, West Bengal) [ERO]
-  Auction: MSTC/ERO/O/o Deputy Chief Labour Commissioner Central Asansol/1/Kanyapur Asansol/26-27/43518
-• Department of Mines and Geology (DMG) Rajasthan (1)
-  Closes: 28-12-2026 12:00 | Rajasthan [JPR]
-  Auction: MSTC/JPR/Department of Mines and Geology (DMG) Rajasthan/ME BIJOLIYA/1/26-27/48241
-• Department of Mines and Geology (DMG) Rajasthan (18)
-  Closes: 28-12-2026 12:00 | Rajasthan [JPR]
-  Auction: MSTC/JPR/Department of Mines and Geology (DMG) Rajasthan/AME NIMBAHERA/18/26-27/49079
-• Department of Mines and Geology (DMG) Rajasthan (3)
-  Closes: 28-12-2026 12:00 | Rajasthan [JPR]
-  Auction: MSTC/JPR/Department of Mines and Geology (DMG) Rajasthan/AME Jhalawar/3/26-27/51714
-• DISTRICT FOREST OFFICER,THIRUVARUR (Near Collectorate Camp Office)
-  Closes: 28-12-2026 12:00 | Southern Region (Chennai, Tamil Nadu) [SRO]
-  Auction: MSTC/SRO/DISTRICT FOREST OFFICER,THIRUVARUR/41/Near Collectorate Camp Office/26-27/46970
-• DISTRICT FOREST OFFICER,THIRUVARUR (Near Collectorate Camp Office)
-  Closes: 28-12-2026 12:00 | Southern Region (Chennai, Tamil Nadu) [SRO]
-  Auction: MSTC/SRO/DISTRICT FOREST OFFICER,THIRUVARUR/42/Near Collectorate Camp Office/26-27/46971
-• GOVERMENT TIMBER DEPOT (NEAR RAILWAY STATION)
-  Closes: 28-12-2026 12:00 | Kerala [TVC]
-  Auction: MSTC/TVC/GOVERMENT TIMBER DEPOT/16/NEAR RAILWAY STATION/26-27/49575
-• GOVERNMENT TIMBER DEPOT ARYANKAVU (ARYANKAVU)
-  Closes: 28-12-2026 12:00 | Kerala [TVC]
-  Auction: MSTC/TVC/GOVERNMENT TIMBER DEPOT ARYANKAVU/16/ARYANKAVU/26-27/51530
-• DEPARTMENT OF MINES & GEOLOGY (5)
-  Closes: 28-12-2026 13:00 | Telangana [HYD]
-  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Nalgonda/5/26-27/41713
-• DEPARTMENT OF MINES & GEOLOGY (1)
-  Closes: 28-12-2026 13:00 | Telangana [HYD]
-  Auction: MSTC/HYD/DEPARTMENT OF MINES & GEOLOGY/Wanaparthy/1/26-27/41719
-• Department of Mines and Geology (DMG) Rajasthan (2)
-  Closes: 28-12-2026 13:00 | Rajasthan [JPR]
-  Auction: MSTC/JPR/Department of Mines and Geology (DMG) Rajasthan/ME BIJOLIYA/2/26-27/48245
-• Kanpur Electricity Supply Company Limited (Electricity House, Parade)
-  Closes: 28-12-2026 13:00 | Uttar Pradesh [LKO]
-  Auction: MSTC/LKO/Kanpur Electricity Supply Company Limited/7/Electricity House, Parade/26-27/48401
-  Material: Copper Wound Distribution Transformers Scrap
-• DELHI POLICE (Near Jantar Mantar, PS Parliament Street)
-  Closes: 28-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/DELHI POLICE/7/Near Jantar Mantar, PS Parliament Street/26-27/49932
-  Material: e-Waste Scrap Items (Printer, Desktop CPU, & Other Scrap items) As Per Annexure e- Waste S
-• NARCOTICS CONTROL BUREAU, AHMEDABAD ZONAL UNIT (AHMEDABAD)
-  Closes: 28-12-2026 13:00 | Gujarat [VAD]
-  Auction: MSTC/VAD/NARCOTICS CONTROL BUREAU, AHMEDABAD ZONAL UNIT/5/AHMEDABAD/26-27/49235
-  Material: Hero Honda Splendor REG NO: GJ-01-GA-8417 Date of purchase : May 2009 PRE-BID EMD: Rs.2000
-• ODISHA MINING CORPORATION LIMITED (BHUBANESWAR)
-  Closes: 28-12-2026 14:00 | Odisha [BBR]
-  Auction: MSTC/BBR/ODISHA MINING CORPORATION LIMITED/19/BHUBANESWAR/26-27/51157
+• FOOD CORPORATION OF INDIA (UNKAL)
+  Closes: 28-12-2026 16:00 | Karnataka [BLR]
+  Auction: MSTC/BLR/FOOD CORPORATION OF INDIA/1/UNKAL/26-27/48520
+• NEW MANGALORE PORT AUTHORITY (Mangalore,Karnataka)
+  Closes: 28-12-2026 16:00 | Karnataka [BLR]
+  Auction: MSTC/BLR/NEW MANGALORE PORT AUTHORITY/1/Mangalore,Karnataka/26-27/49016
+• Indian Institute of Science (IISc Campus)
+  Closes: 28-12-2026 16:00 | Karnataka [BLR]
+  Auction: MSTC/BLR/Indian Institute of Science /13/IISc Campus/26-27/49994
+• Tissue Culture and Biotechnology Division (Mysore)
+  Closes: 28-12-2026 16:00 | Karnataka [BLR]
+  Auction: MSTC/BLR/ Tissue Culture and Biotechnology Division/1/Mysore/26-27/50097
+• Office of the Additional Commissioner  of Commercial Taxes (VTK 2 B Block  Koramangala)
+  Closes: 28-12-2026 16:00 | Karnataka [BLR]
+  Auction: MSTC/BLR/Office of the Additional Commissioner  of Commercial Taxes/3/VTK 2 B Block  Koramangala/26-27/50152
+• JOINT COMMISSIONER OF COMMERCIAL TAXES (VIGILANCE) BENGALURU (NEAR NATIONAL VILLAGE GAMES)
+  Closes: 28-12-2026 16:00 | Karnataka [BLR]
+  Auction: MSTC/BLR/JOINT COMMISSIONER OF COMMERCIAL TAXES (VIGILANCE) BENGALURU/29/NEAR NATIONAL VILLAGE GAMES /26-27/50645
+• MAHINDRA MSTC RECYCLING PRIVATE LIMITED (Bengaluru Rural)
+  Closes: 28-12-2026 16:00 | Karnataka [BLR]
+  Auction: MSTC/BLR/MAHINDRA MSTC RECYCLING PRIVATE LIMITED/31/ Bengaluru Rural/26-27/50885
+• THE SANDUR MANGANESE & IRON ORES LIMITED (SANDUR)
+  Closes: 28-12-2026 16:00 | Karnataka [BLR]
+  Auction: MSTC/BLR/THE SANDUR MANGANESE & IRON ORES LIMITED/31/SANDUR/26-27/51698
+• THE SANDUR MANGANESE & IRON ORES LIMITED (SANDUR MAGNESE)
+  Closes: 28-12-2026 16:00 | Karnataka [BLR]
+  Auction: MSTC/BLR/THE SANDUR MANGANESE & IRON ORES LIMITED/26/SANDUR MAGNESE/26-27/51706
+• BRIDGE AND ROOF CO. (INDIA) LIMITED. (KANKARIA CENTRE, 5TH FLOOR)
+  Closes: 28-12-2026 16:00 | Eastern Region (Kolkata, West Bengal) [ERO]
+  Auction: MSTC/ERO/BRIDGE AND ROOF CO. (INDIA) LIMITED./39/ KANKARIA CENTRE, 5TH FLOOR/26-27/47755
+• BRIDGE AND ROOF CO. (INDIA) LIMITED. (KANKARIA CENTRE, 5TH FLOOR)
+  Closes: 28-12-2026 16:00 | Eastern Region (Kolkata, West Bengal) [ERO]
+  Auction: MSTC/ERO/BRIDGE AND ROOF CO. (INDIA) LIMITED./5/ KANKARIA CENTRE, 5TH FLOOR/26-27/47809
+• YANTRA INDIA LIMITED (METAL STEEL FACTORY ISHAPORE)
+  Closes: 28-12-2026 16:00 | Eastern Region (Kolkata, West Bengal) [ERO]
+  Auction: MSTC/ERO/YANTRA INDIA LIMITED/57/METAL STEEL FACTORY ISHAPORE/26-27/47876
+• Supply Company ASC Panagarh, c (5)
+  Closes: 28-12-2026 16:00 | Eastern Region (Kolkata, West Bengal) [ERO]
+  Auction: MSTC/ERO/Supply Company ASC Panagarh, c/o 271 Coy ASC (Sup) Type C/5/Panagarh/26-27/48779
+• CALCUTTA TELEPHONES, BSNL (KOLKATA)
+  Closes: 28-12-2026 16:00 | Eastern Region (Kolkata, West Bengal) [ERO]
+  Auction: MSTC/ERO/CALCUTTA TELEPHONES, BSNL/131/KOLKATA/26-27/49097
+  Material: VRLA Battery (As per Annexure) Contact Person: 1. SANJAY DADEL AGM BB PLG Mob no.943200010
+• INDIAN OIL CORPORATION LTD., HALDIA REFINERY (HALDIA)
+  Closes: 28-12-2026 16:00 | Eastern Region (Kolkata, West Bengal) [ERO]
+  Auction: MSTC/ERO/INDIAN OIL CORPORATION LTD., HALDIA REFINERY/30/HALDIA/26-27/50031
 
 📍 DELHI / UTTARAKHAND (first 15):
-• DELHI POLICE (Near Jantar Mantar, PS Parliament Street)
-  Closes: 28-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/DELHI POLICE/7/Near Jantar Mantar, PS Parliament Street/26-27/49932
-  Material: e-Waste Scrap Items (Printer, Desktop CPU, & Other Scrap items) As Per Annexure e- Waste S
-• 412 AF Station (New Delhi)
-  Closes: 28-12-2026 14:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/412 AF Station/3/New Delhi/26-27/49376
-  Material: ELV Maruti Gypsy BA No. .03B 085672Y Maruti Gypsy (BA No. .03B 085672Y) Contact Person Aru
-• 412 AF Station (New Delhi)
-  Closes: 28-12-2026 14:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/412 AF Station/3/New Delhi/26-27/49386
-  Material: Waste Oil (With Barrel) As Per Lot Description Waste Oil (With Barrel), Qty : 1437.650 Ltr
-• INDRAPRASTHA GAS LIMITED (NEW DELHI)
-  Closes: 28-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/INDRAPRASTHA GAS LIMITED/3/NEW DELHI/26-27/48198
-  Material: SULZER COMP. 600 SCMH (MD), Sr. No. 80307, etc SULZER COMP. 600 SCMH (MD), Sr. No. 80307 (
-• Indraprastha Power Generation Co Ltd (Delhi)
-  Closes: 28-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/Indraprastha Power Generation Co Ltd/8/Delhi/26-27/49049
-  Material: e-Waste Scrap Items, As Per Lot Annexure e-Waste Scrap Items, As Per Lot Annexure. Contact
-• HANS RAJ COLLEGE DELHI (MALKA GANJ)
-  Closes: 28-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/HANS RAJ COLLEGE DELHI/1/MALKA GANJ /26-27/49507
-  Material: Mixed Scrap Waste (Electrical & Misc Items Mixed Scrap Waste (Electrical & Misc Items), [R
-• TATA COMMUNICATIONS  LTD (Chhattarpur, New Delhi)
-  Closes: 28-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/TATA COMMUNICATIONS  LTD/17/Chhattarpur, New Delhi/26-27/50339
-  Material: General-Waste Scrap Empty Racks Items As Per Lot Annexure Start Price : 29000/- Bid Increm
-• CUSTODIAN OF ENEMY PROPERTY FOR INDIA (New Delhi)
-  Closes: 28-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/CUSTODIAN OF ENEMY PROPERTY FOR INDIA/6/New Delhi/26-27/45556
-  Material: EP,Area-157 Sq. Mtr.,Khasra/Gata/House No-40,at-Vill-Rasoolpur, Dist-Unnao Vested Enemy Pr
 • CENTRAL BUREAU OF INVESTIGATION SPECIAL CRIME-II CGO COMPLEX LODHI ROAD NEW DELHI (CGO COMPLEX)
   Closes: 28-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/CENTRAL BUREAU OF INVESTIGATION SPECIAL CRIME-II CGO COMPLEX LODHI ROAD NEW DELHI/1/CGO COMPLEX/26-27/48439
@@ -120,17 +86,36 @@ Search your city auctions on the page by typing your city name — the soonest-c
 • DELHI POLICE (Near Jantar Mantar, PS Parliament Street)
   Closes: 29-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/DELHI POLICE/5/Near Jantar Mantar, PS Parliament Street/26-27/50288
-  Material: 117 Nos of Seized & Confiscated ELVs Police Impounded Vehicles, As Per Lot Annex 117 Nos o
+• AVIATION RESEARCH CENTRE (NEAR GATE No.-5, CGO COMPLEX, NEW DELHI)
+  Closes: 29-12-2026 14:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/AVIATION RESEARCH CENTRE/6/NEAR GATE No.-5, CGO COMPLEX, NEW DELHI/26-27/50299
+  Material: Aero Engine , As Per Description. Aero Engine (B-200 Aircraft) Qty : 02 EA Contact No : 79
+• HINDUSTAN PETROLEUM CORPORATION LIMITED (UTTARAKHAND)
+  Closes: 29-12-2026 14:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/HINDUSTAN PETROLEUM CORPORATION LIMITED/1/UTTARAKHAND/26-27/50543
+• Deputy Commissioner Of Police South East (DELHI)
+  Closes: 29-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/Deputy Commissioner Of Police South East/2/DELHI/26-27/47472
+  Material: 29 Nos of Seized, Confiscated Police Impounded Vehicles As Per Annexure 29 Nos of Seized, 
+• POWERGRID CORPORATION OF INDIA LIMITED (POWERGRID Roorkee Sub Station)
+  Closes: 29-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/POWERGRID CORPORATION OF INDIA LIMITED/3/POWERGRID Roorkee Sub Station/26-27/49069
+• EMPLOYEES PROVIDENT FUND ORGANISATION RO DELHI NORTH (WAZIRPUR INDUSTRIAL AREA DELHI)
+  Closes: 29-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/EMPLOYEES PROVIDENT FUND ORGANISATION RO DELHI NORTH/1/WAZIRPUR INDUSTRIAL AREA DELHI/26-27/49526
+• DELHI JAL BOARD EE En M HP II (6)
+  Closes: 29-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/DELHI JAL BOARD EE En M HP II/HAIDERPUR WATER TREATMENT PLANT PH II/6/HAIDERPUR WATER TREATMENT PLANT PHASE II/26-27/50622
+  Material: Stainless Steel (Kg)
+• TATA COMMUNICATIONS  LTD (Chhattarpur, New Delhi)
+  Closes: 29-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/TATA COMMUNICATIONS  LTD/18/Chhattarpur, New Delhi/26-27/50729
+• SUPERINTENDENT OF POLICE CBI, DEHRADUN (DEHRADUN)
+  Closes: 29-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/SUPERINTENDENT OF POLICE CBI, DEHRADUN/8/DEHRADUN/25-26/59785
+  Material: Old, used, Miscellaneous Office e-Waste Scrap Items, As Per Lot Annexure. Old, used, Waste
 
 🚔 POLICE / SECURITY (first 5):
-• DELHI POLICE (Near Jantar Mantar, PS Parliament Street)
-  Closes: 28-12-2026 13:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/DELHI POLICE/7/Near Jantar Mantar, PS Parliament Street/26-27/49932
-  Material: e-Waste Scrap Items (Printer, Desktop CPU, & Other Scrap items) As Per Annexure e- Waste S
-• NARCOTICS CONTROL BUREAU, AHMEDABAD ZONAL UNIT (AHMEDABAD)
-  Closes: 28-12-2026 13:00 | Gujarat [VAD]
-  Auction: MSTC/VAD/NARCOTICS CONTROL BUREAU, AHMEDABAD ZONAL UNIT/5/AHMEDABAD/26-27/49235
-  Material: Hero Honda Splendor REG NO: GJ-01-GA-8417 Date of purchase : May 2009 PRE-BID EMD: Rs.2000
 • COMMANDENT 203 SAF BN (CRPF CAMP, TILLAIYA ROAD BARAHI)
   Closes: 28-12-2026 16:00 | Jharkhand [RNC]
   Auction: MSTC/RNC/COMMANDENT 203 SAF BN/8/CRPF CAMP, TILLAIYA ROAD BARAHI/26-27/44547
@@ -139,16 +124,19 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Closes: 28-12-2026 16:30 | Madhya Pradesh [BPL]
   Auction: MSTC/BPL/CRPF/9/GROUP CENTRE, CRPF, NEEMUCH/26-27/48641
   Material: Condemned Govt Store-List attached Condemned Govt. Store-List attached Contact person : Sh
-• District & Sessions Court Burhanpur (Burhanpur)
-  Closes: 28-12-2026 16:30 | Madhya Pradesh [BPL]
-  Auction: MSTC/BPL/District & Sessions Court Burhanpur/3/Burhanpur/26-27/50797
-  Material: U/s Departmental vehicle : INDICA VISTA MP02 AV 2785- Details attached Contact person : Sh
+• District Police Office, Alappuzha (Alappuzha)
+  Closes: 28-12-2026 16:30 | Kerala [TVC]
+  Auction: MSTC/TVC/District Police Office, Alappuzha/16/Alappuzha/26-27/49520
+• Special Court for SC (2)
+  Closes: 28-12-2026 16:30 | Kerala [TVC]
+  Auction: MSTC/TVC/Special Court for SC/ST(POA)Act Cases,Kottarakkara/2/Near Mini Civil Station , Kottarakkara/26-27/50019
+  Material: RICOH Model No MP 2501L RICOH,Model No.MP 2501L,Serial No.E 355M 150150,Year of manufactua
+• DISTRIC POLICE OFFICE KOZHIKODE RURAL (PUDUPPANAM)
+  Closes: 28-12-2026 16:30 | Kerala [TVC]
+  Auction: MSTC/TVC/DISTRIC POLICE OFFICE KOZHIKODE RURAL/5/PUDUPPANAM/26-27/50262
+  Material: SPARE PARTS (scrap) Detailed list as per annexure given in special terms and condition
 
 📞 BSNL / TELECOM (first 5):
-• BSNL (Warangal)
-  Closes: 28-12-2026 15:00 | Telangana [HYD]
-  Auction: MSTC/HYD/BSNL/17/Warangal/26-27/49144
-  Material: SCRAPPED CDOT LAGU NGN Equipment 1 LOT As Applicable / 18% As per Annexure State :Telangan
 • CALCUTTA TELEPHONES, BSNL (KOLKATA)
   Closes: 28-12-2026 16:00 | Eastern Region (Kolkata, West Bengal) [ERO]
   Auction: MSTC/ERO/CALCUTTA TELEPHONES, BSNL/131/KOLKATA/26-27/49097
@@ -165,69 +153,71 @@ Search your city auctions on the page by typing your city name — the soonest-c
   Closes: 28-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
   Auction: MSTC/NRO/BSNL, Jind (Haryana)/9/Old Hansi Road, Jind/26-27/50511
   Material: Battery Cells Without Container, As Per Lot Annexure Battery Cells Without Container, As P
+• MAHANAGAR TELEPHONE NIGAM LIMITED (Nehru Place)
+  Closes: 28-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/MAHANAGAR TELEPHONE NIGAM LIMITED/5/Nehru Place/26-27/50573
+  Material: Electronic Scrap Items As Per Lot Description Electronic Scrap Items Clip Phones, Qty : 26
 
 🚌 ROADWAYS / TRANSPORT (first 5):
-• DISTRICT TRANSPORT OFFICE-YADADRI BHUVANAGIRI (yadadri-bhuvanagiri)
-  Closes: 28-12-2026 15:00 | Telangana [HYD]
-  Auction: MSTC/HYD/DISTRICT TRANSPORT OFFICE-YADADRI BHUVANAGIRI/2/yadadri-bhuvanagiri/26-27/46251
-  Material: Various ELV Vehicles available at ANANTHARAM, BHONGIR 54 ELV Vehicles available at ANANTHA
-• UPSRTC (LUCKNOW)
-  Closes: 28-12-2026 15:00 | Uttar Pradesh [LKO]
-  Auction: MSTC/LKO/UPSRTC/271/LUCKNOW/26-27/49622
-  Material: SCRAP DIESEL BUS UP14ET-3554, MODEL: 2015 UP14ET-3556, MODEL: 2015 UP14ET-3906, MODEL: 201
+• GUJARAT STATE ROAD TRANSPORT CORPORATION (SURAT)
+  Closes: 28-12-2026 17:00 | Gujarat [VAD]
+  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANSPORT CORPORATION/20/SURAT/26-27/46339
+  Material: BARDOLI S J NAKA, SURAT, Bus station Category A BARDOLI S.J.NAKA, SURAT, Bus station Categ
+• gujarat state road transport corporation (JUNAGADH)
+  Closes: 28-12-2026 18:00 | Gujarat [VAD]
+  Auction: MSTC/VAD/gujarat state road transport corporation/31/JUNAGADH/26-27/46373
+• GUJARAT STATE ROAD TRANSPORT CORPORATION (AMRELI)
+  Closes: 28-12-2026 18:30 | Gujarat [VAD]
+  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANSPORT CORPORATION/32/AMRELI/26-27/46381
+  Material: TULSHISHYAM, AMRELI, BUS STATION CATEGORY D TULSHISHYAM, AMRELI, BUS STATION CATEGORY :- D
+• GUJARAT STATE ROAD TRANSPORT CORPORATION (AMRELI)
+  Closes: 28-12-2026 19:00 | Gujarat [VAD]
+  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANSPORT CORPORATION/33/AMRELI/26-27/46390
 • GUJARAT STATE ROAD TRANSPORT CORPORATION (RAJKOT)
-  Closes: 28-12-2026 15:00 | Gujarat [VAD]
-  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANSPORT CORPORATION/93/RAJKOT/26-27/46258
-  Material: Lakhtar, Rajkot, Bus station Category D Lakhtar, Rajkot, Bus station Category :- D [1] Sho
-• UPSRTC (LUCKNOW)
-  Closes: 28-12-2026 15:30 | Uttar Pradesh [LKO]
-  Auction: MSTC/LKO/UPSRTC/268/LUCKNOW/26-27/49609
-  Material: SCRAP DIESEL BUS UP75M-1174, Model: 2009 UP75M-1164, Model: 2010 UP75M-1173, Model: 2009 U
-• UPSRTC (LUCKNOW)
-  Closes: 28-12-2026 15:30 | Uttar Pradesh [LKO]
-  Auction: MSTC/LKO/UPSRTC/269/LUCKNOW/26-27/49610
-  Material: SCRAP DIESEL BUS UP50AT-4403, Model: 2012 UP15BT-7737, Model: 2014 UP50AT-9960, Model: 201
+  Closes: 28-12-2026 19:30 | Gujarat [VAD]
+  Auction: MSTC/VAD/GUJARAT STATE ROAD TRANSPORT CORPORATION/95/RAJKOT/26-27/46427
 
 ⚡ POWER / ENERGY (first 5):
-• Kanpur Electricity Supply Company Limited (Electricity House, Parade)
-  Closes: 28-12-2026 13:00 | Uttar Pradesh [LKO]
-  Auction: MSTC/LKO/Kanpur Electricity Supply Company Limited/7/Electricity House, Parade/26-27/48401
-  Material: Copper Wound Distribution Transformers Scrap
 • Power Grid Corporation of India Limited (Secunderabad)
-  Closes: 28-12-2026 14:00 | Telangana [HYD]
-  Auction: MSTC/HYD/Power Grid Corporation of India Limited/20/Secunderabad/26-27/50182
-  Material: 50 MVAR BHEL Make, 400KV ,3Ph Reactor (excluding insulating Oil, excluding Bushings), Alon
-• POWERGRID SOUTHERN INTERCONNECTOR TRANSMISSION SYSTEM LIMITED (TUNGAPADU, PALNADU DIST)
-  Closes: 28-12-2026 14:00 | Telangana [HYD]
-  Auction: MSTC/HYD/POWERGRID SOUTHERN INTERCONNECTOR TRANSMISSION SYSTEM LIMITED/2/TUNGAPADU, PALNADU DIST/26-27/50263
-  Material: Scrap - ACSR Conductor bits LOCATION: 765/400 KV CHILAKALURIPETA SUB STATION CONTACT: Shri
-• GUJARAT STATE ELECTRICITY CORPORATION LIMITED (KADANA HEP)
-  Closes: 28-12-2026 14:00 | Gujarat [VAD]
-  Auction: MSTC/VAD/GUJARAT STATE ELECTRICITY CORPORATION LIMITED/1/KADANA HEP/26-27/50521
-  Material: TATA Fire Tanker GJ-01-V-4759 1.Vehicle Registration Number : GJ-01-V-4759 2. Vehicle Make
-• HPCL MITTAL ENERGY LIMITED (Bathinda)
-  Closes: 28-12-2026 15:00 | Chandigarh / Punjab / Haryana / HP / J&K [CDG]
-  Auction: MSTC/CDG/HPCL MITTAL ENERGY LIMITED/76/Bathinda/26-27/49331
-  Material: PP EXTRUDER - AGGLO, BALLS LUMP, SHEETS SAP Code:- 4000000077 HSN Code:- 39029000 Estimate
+  Closes: 28-12-2026 16:00 | Telangana [HYD]
+  Auction: MSTC/HYD/Power Grid Corporation of India Limited/21/Secunderabad/26-27/50224
+  Material: Scrap -Damaged safety belts Scrap-Damaged safety belts location: Kurnool 765 kV SS, near 2
+• EXECUTIVE ENGINEER ELECTRICAL MECHANICAL (Jhansi)
+  Closes: 28-12-2026 16:00 | Uttar Pradesh [LKO]
+  Auction: MSTC/LKO/EXECUTIVE ENGINEER ELECTRICAL MECHANICAL/2/Jhansi/26-27/50577
+  Material: One Lot consisting of the following 04 ELVs on As Is Where Is basis UGI-9286 (Tipper) UP78
+• PRAGATI POWER CORPORATION LIMITED (NEW DELHI)
+  Closes: 28-12-2026 16:00 | Delhi / Uttarakhand / Northern Region [NRO]
+  Auction: MSTC/NRO/PRAGATI POWER CORPORATION LIMITED/8/NEW DELHI/26-27/50065
+  Material: Damaged M.S ERW pipe line of 50NB, 65NB, 80NB, 100NB,125NB, 150NB, 200NB,250NB,300NB size 
+• SJVN THERMAL PRIVATE LIMITED (CHAUSA, BUXAR)
+  Closes: 28-12-2026 16:00 | Bihar [PTN]
+  Auction: MSTC/PTN/SJVN THERMAL PRIVATE LIMITED/2/CHAUSA, BUXAR/26-27/27555
+• POWERGRID CORPORATION OF INDIA LTD. (PATNA)
+  Closes: 28-12-2026 16:00 | Bihar [PTN]
+  Auction: MSTC/PTN/POWERGRID CORPORATION OF INDIA LTD./49/PATNA/26-27/49885
+  Material: 624 kV LA stack 624 kV LA stack, Qty- 01 No Location:- 765/400/KV POWERGRID Gaya S/s, Bara
 
 🛃 CUSTOMS (first 5):
-• OFFICE OF THE COMMISSIONER OF CUSTOMS INLAND CONTAINER DEPOT (Main Pataudi)
-  Closes: 28-12-2026 15:00 | Delhi / Uttarakhand / Northern Region [NRO]
-  Auction: MSTC/NRO/OFFICE OF THE COMMISSIONER OF CUSTOMS INLAND CONTAINER DEPOT/3/Main Pataudi/26-27/50010
-  Material: 08 Nos Container, Rags, As Per Lot Description. Rags Container Number HASU4131880 MRSU5291
-• CUSTOMS DIVISION KARIMGANJ (SRIBHUMI)
-  Closes: 28-12-2026 15:30 | North East (Assam aadi) [GHY]
-  Auction: MSTC/GHY/CUSTOMS DIVISION KARIMGANJ/7/SRIBHUMI/26-27/50121
-  Material: Old n Used 2-W Suzuki Access 125 Scooty Old & Used 2-W Suzuki Access 125 Scooty reg. No. A
 • Assistant Commissioner Customs Division Guwahati (Guwahati)
   Closes: 29-12-2026 15:30 | North East (Assam aadi) [GHY]
   Auction: MSTC/GHY/Assistant Commissioner Customs Division Guwahati/27/Guwahati/26-27/48960
+  Material: Seized Bicycles Bicycles
+• CUSTOMS DIVISION KARIMGANJ (SRIBHUMI)
+  Closes: 29-12-2026 15:30 | North East (Assam aadi) [GHY]
+  Auction: MSTC/GHY/CUSTOMS DIVISION KARIMGANJ/7/SRIBHUMI/26-27/50121
+  Material: Old n Used 2-W Suzuki Access 125 Scooty Old & Used 2-W Suzuki Access 125 Scooty reg. No. A
 • JAWAHARLAL NEHRU CUSTOMS HOUSE (RAIGAD)
   Closes: 29-12-2026 16:00 | Western Region (Mumbai, Maharashtra) [WRO]
   Auction: MSTC/WRO/JAWAHARLAL NEHRU CUSTOMS HOUSE/10/RAIGAD/26-27/47319
+  Material: Red Sanders Grade A Red Sanders Grade-A Consisting of 13 logs. Unit of Measurement (UOM) i
 • Commissioner of Customs Mundra, GOI (Mundra)
   Closes: 29-12-2026 17:00 | Gujarat [VAD]
   Auction: MSTC/VAD/Commissioner of Customs Mundra, GOI/61/Mundra/26-27/51393
+• Commissioner of Customs Mundra, GOI (Mundra)
+  Closes: 29-12-2026 17:00 | Gujarat [VAD]
+  Auction: MSTC/VAD/Commissioner of Customs Mundra, GOI/62/Mundra/26-27/51394
+  Material: Toothpaste Dispenser, Metal Tape (3M), Metal Tape (5M), (As per Description)) TOOTHPASTE D
 
 🎖️ DEFENCE (first 5):
 • Air Force Station Nal (Near Nal village)
@@ -237,15 +227,19 @@ Search your city auctions on the page by typing your city name — the soonest-c
 • Yantra India Limited ( Ordnance Factory Katni) (Ordnace Factory Katni)
   Closes: 29-12-2026 16:30 | Madhya Pradesh [BPL]
   Auction: MSTC/BPL/Yantra India Limited ( Ordnance Factory Katni)/6/Ordnace Factory Katni/26-27/50387
+  Material: NF SCRAP BURNT METAL LF : 0899992000 Contact Person:- 1) Shri Nandkishor Gomkale, AWM/Stor
 • YANTRA INDIA LIMITED (ORDNANCE FACTORY MURADNAGAR)
   Closes: 29-12-2026 17:00 | Uttar Pradesh [LKO]
   Auction: MSTC/LKO/YANTRA INDIA LIMITED/6/ORDNANCE FACTORY MURADNAGAR/26-27/47045
+  Material: Transformer 300 KVA ETS OFM No.: 3590, 3591 Date of Installation at OFM: 01.09.1996 2 NO A
 • Yantra India Limited ( Ordnance Factory Katni) (Ordnace Factory Katni)
   Closes: 29-12-2026 17:30 | Madhya Pradesh [BPL]
   Auction: MSTC/BPL/Yantra India Limited ( Ordnance Factory Katni)/7/Ordnace Factory Katni/26-27/50388
+  Material: NF SCRAP BURNT METAL LF : 0899992000 Contact Person:- 1) Shri Nandkishor Gomkale, AWM/Stor
 • Yantra India Limited ( Ordnance Factory Katni) (Ordnace Factory Katni)
   Closes: 29-12-2026 18:00 | Madhya Pradesh [BPL]
   Auction: MSTC/BPL/Yantra India Limited ( Ordnance Factory Katni)/8/Ordnace Factory Katni/26-27/50389
+  Material: CAST IRON SCRAP Gr-I LF : 0490200000 Contact Person:- 1) Shri Nandkishor Gomkale, AWM/Stor
 
 
 
